@@ -3,7 +3,7 @@ const STAR_PATH = 'M458.232 95.7345C485.651 92.1471 505.284 121.537 491.455 145.
 export function GoldStar({ size = 16 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
-      <path fill="#f5c400" d="M12 1.6 14.9 8.4 22.2 9.1 16.6 14.1 18.4 21.3 12 17.4 5.6 21.3 7.4 14.1 1.8 9.1 9.1 8.4 12 1.6Z" />
+      <path fill="#e5b83a" d="M12 1.6 14.9 8.4 22.2 9.1 16.6 14.1 18.4 21.3 12 17.4 5.6 21.3 7.4 14.1 1.8 9.1 9.1 8.4 12 1.6Z" />
     </svg>
   )
 }

@@ -93,7 +93,7 @@ function PresaleForm() {
             Preventa
           </p>
           <h2>Aparta tu tarjeta en preventa.</h2>
-          <p>Déjanos tus datos y te escribimos por WhatsApp para armar tu tarjeta personalizada. La consulta es gratis.</p>
+          <p className="section-sub">Déjanos tus datos y te escribimos por WhatsApp para armar tu tarjeta personalizada. La consulta es gratis.</p>
         </div>
 
         <div className="form-card">
