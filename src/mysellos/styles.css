@@ -123,6 +123,8 @@ svg {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
+  padding-top: 14px;
+  padding-bottom: 14px;
 }
 
 .brand {
@@ -147,15 +149,30 @@ svg {
 
 .brand-lockup {
   gap: 10px;
+  line-height: 1;
 }
 
 .brand-star {
-  width: 26px;
-  height: 27px;
   flex: none;
 }
 
-.brand-lockup .brand-neza,
+.brand-lockup .brand-star {
+  width: 22px;
+  height: 22px;
+}
+
+.footer-brand .brand-star {
+  width: 28px;
+  height: 29px;
+}
+
+.brand-lockup .brand-neza {
+  font-weight: 700;
+  color: #111;
+  font-size: 20px;
+  letter-spacing: -0.4px;
+}
+
 .footer-brand .brand-neza {
   font-weight: 700;
   color: #111;
@@ -163,21 +180,21 @@ svg {
   letter-spacing: -0.44px;
 }
 
-.brand-product {
+.brand-lockup .brand-product {
   font-weight: 700;
   color: #111;
   font-size: 18px;
-  letter-spacing: -0.54px;
+  letter-spacing: -0.36px;
 }
 
 .brand-my {
   font-weight: 900;
 }
 
-.brand-rule {
-  width: 1.5px;
-  height: 20px;
-  background: #ccc;
+.brand-lockup .brand-rule {
+  width: 1px;
+  height: 18px;
+  background: #ddd;
   flex: none;
 }
 
@@ -188,7 +205,8 @@ svg {
 .nav a {
   text-decoration: none;
   font-weight: 500;
-  font-size: 15px;
+  font-size: 14px;
+  line-height: 1;
   color: #737373;
 }
 
@@ -258,9 +276,10 @@ svg {
 
 .btn-nav {
   min-height: 0;
-  padding: 12px 18px;
+  padding: 10px 20px;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
+  line-height: 1;
 }
 
 .btn-ghost {
@@ -1046,38 +1065,23 @@ legend {
   }
 
   .header-inner {
-    min-height: 0;
-    padding-top: 24px;
-    padding-bottom: 24px;
+    min-height: 64px;
+    padding-top: 14px;
+    padding-bottom: 14px;
   }
 
-  .brand-lockup {
-    gap: 14px;
-  }
-
-  .brand-star {
+  .footer-brand .brand-star {
     width: 34px;
     height: 35px;
   }
 
-  .brand-lockup .brand-neza,
   .footer-brand .brand-neza {
     font-size: 30px;
     letter-spacing: -0.6px;
   }
 
-  .brand-product {
-    font-size: 26px;
-    letter-spacing: -0.78px;
-  }
-
-  .brand-rule {
-    width: 1.5px;
-    height: 28px;
-  }
-
   .header-actions {
-    gap: 36px;
+    gap: 28px;
   }
 
   .nav,
@@ -1085,7 +1089,7 @@ legend {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 36px;
+    gap: 28px;
     position: static;
     background: transparent;
     border: 0;
@@ -1093,13 +1097,15 @@ legend {
   }
 
   .nav a {
-    font-size: 15px;
+    font-size: 14px;
+    font-weight: 500;
     color: #737373;
   }
 
   .btn-nav {
-    padding: 16px 28px;
-    font-size: 16px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
   }
 
   .hero {
