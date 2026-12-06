@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { GoldStar, Icon, NezaStar, QrMark } from './icons.jsx'
+import { GoldStar, Icon } from './icons.jsx'
 import PresaleForm, { WHATSAPP_URL } from './PresaleForm.jsx'
 
 const NAV = [
@@ -19,7 +19,7 @@ const STEPS = [
   },
   {
     title: 'Gana su premio',
-    body: 'Al completar su tarjeta recibe su recompensa y empieza de nuevo.',
+    body: 'Al completar la tarjeta recibe su recompensa y regresa por más.',
   },
 ]
 
@@ -37,12 +37,12 @@ const BENEFITS = [
   {
     icon: 'eye',
     title: 'Ve quién regresa',
-    body: 'Panel simple con visitas, sellos y clientes activos.',
+    body: 'Panel simple con visitas, sellos y premios canjeados.',
   },
   {
     icon: 'bell',
     title: 'Promos y recordatorios',
-    body: 'Le llega directo a su celular: sellos, recompensas y los “te falta 1 sello”.',
+    body: 'Le llegan directo a su celular: promos, días especiales y “¡te falta 1 sello!”',
   },
 ]
 
@@ -93,10 +93,10 @@ function Header() {
     <header className="header" id="inicio">
       <div className="wrap header-inner">
         <a className="brand brand-lockup" href="#inicio">
-          <NezaStar size={34} />
+          <img className="brand-star" src="/mysellos/figma/nav-star.svg" alt="" width="34" height="35" />
           <span className="brand-neza">Neza</span>
           <span className="brand-rule" aria-hidden="true" />
-          <span className="brand-product">mySellos</span>
+          <span className="brand-product"><span className="brand-my">my</span>Sellos</span>
         </a>
         <div className="header-actions">
           <nav className={open ? 'nav open' : 'nav'} id="site-menu" aria-label="Secciones">
@@ -124,49 +124,16 @@ function Header() {
   )
 }
 
-function HeroStamp({ filled }) {
-  if (!filled) return <span className="hero-stamp empty" />
-  return (
-    <span className="hero-stamp filled">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path fill="#f5c400" d="M12 1.6 14.9 8.4 22.2 9.1 16.6 14.1 18.4 21.3 12 17.4 5.6 21.3 7.4 14.1 1.8 9.1 9.1 8.4 12 1.6Z" />
-      </svg>
-    </span>
-  )
-}
-
 function Phone() {
-  const filled = 7
   return (
     <div className="phone-wrap">
-      <div className="phone" aria-hidden="true">
-        <div className="phone-screen">
-          <p className="phone-hello">Hola, Ana</p>
-          <p className="phone-title">Tu tarjeta</p>
-          <article className="pass">
-            <div className="pass-top">
-              <h3>Café Luna</h3>
-              <p>7 / 10</p>
-            </div>
-            <div className="stamp-grid">
-              {Array.from({ length: 10 }, (_, index) => (
-                <HeroStamp key={index} filled={index < filled} />
-              ))}
-            </div>
-            <p className="pass-note">¡3 sellos más y tu café es gratis!</p>
-          </article>
-          <div className="sheet qr-sheet">
-            <div className="qr-box">
-              <QrMark />
-            </div>
-            <p>
-              <strong>Muestra tu QR</strong>
-              <span>y suma un sello en caja</span>
-            </p>
-          </div>
-          <p className="sheet reward-sheet">Recompensa: café gratis</p>
-        </div>
-      </div>
+      <img
+        className="hero-phone"
+        src="/mysellos/hero-phone.svg"
+        width="340"
+        height="640"
+        alt="Tarjeta de lealtad digital de Café Luna en un celular"
+      />
     </div>
   )
 }
@@ -180,30 +147,22 @@ function App() {
         <section className="hero">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <p className="hero-kicker">
-                <GoldStar size={14} />
-                <strong>mySellos</strong>
-                <span className="sep" aria-hidden="true">·</span>
-                <span>Tarjetas de lealtad digitales</span>
-                <span className="preventa-chip">Preventa</span>
-              </p>
-              <h1>
-                <span>Haz que tus</span>
-                <span>clientes regresen.</span>
-              </h1>
+              <div className="hero-tags">
+                <p className="hero-kicker">
+                  <GoldStar size={14} />
+                  <strong>mySellos</strong>
+                  <span> · Tarjetas de lealtad digitales</span>
+                </p>
+                <p className="preventa-chip">Preventa</p>
+              </div>
+              <h1>Haz que tus clientes regresen.</h1>
               <p className="lede">Para cafeterías, taquerías, panaderías, barberías, restaurantes y negocios locales.</p>
               <p className="hero-body">Olvídate de las tarjetas de papel que se pierden. Tus clientes juntan sellos desde su celular y tú ves quién regresa y cuándo. Todo personalizado con tu marca.</p>
               <div className="hero-actions">
                 <a className="btn btn-primary" href="#preventa">Quiero mi tarjeta</a>
                 <a className="btn btn-ghost" href="#como-funciona">Ver cómo funciona</a>
               </div>
-              <p className="fine">
-                Sin app que descargar
-                <span aria-hidden="true"> · </span>
-                Compatible con Apple Wallet y Google Wallet
-                <span aria-hidden="true"> · </span>
-                Precio regular $229 MXN/mes
-              </p>
+              <p className="fine">Sin app que descargar · Funciona con un QR · Compatible con Wallet</p>
             </div>
             <Phone />
           </div>
@@ -212,7 +171,7 @@ function App() {
         <section className="section band" id="como-funciona">
           <div className="wrap">
             <div className="section-head">
-              <p className="section-pill"><GoldStar size={16} />Cómo funciona</p>
+              <p className="section-pill"><GoldStar size={14} />Cómo funciona</p>
               <h2>Tres pasos y listo.</h2>
             </div>
             <ol className="steps">
@@ -230,7 +189,7 @@ function App() {
         <section className="section" id="beneficios">
           <div className="wrap">
             <div className="section-head">
-              <p className="section-pill"><GoldStar size={16} />Beneficios</p>
+              <p className="section-pill"><GoldStar size={14} />Beneficios</p>
               <h2>Más visitas, menos papel.</h2>
             </div>
             <ul className="benefits">
@@ -248,7 +207,7 @@ function App() {
         <section className="section examples-section" id="ejemplos">
           <div className="wrap">
             <div className="section-head">
-              <p className="section-pill"><GoldStar size={16} />Ejemplos</p>
+              <p className="section-pill"><GoldStar size={14} />Ejemplos</p>
               <h2>Una tarjeta para cada negocio.</h2>
             </div>
             <ul className="examples">
@@ -281,8 +240,8 @@ function App() {
       </main>
       <footer className="footer">
         <div className="wrap footer-inner">
-          <a className="brand" href="https://www.nezastartup.com">
-            <NezaStar />
+          <a className="brand footer-brand" href="https://www.nezastartup.com">
+            <img className="brand-star" src="/mysellos/figma/nav-star.svg" alt="" width="34" height="35" />
             <span className="brand-neza">Neza</span>
           </a>
           <p>

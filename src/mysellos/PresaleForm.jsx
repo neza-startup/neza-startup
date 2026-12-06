@@ -1,16 +1,6 @@
 import { useId, useRef, useState } from 'react'
-import { GoldStar, Icon } from './icons.jsx'
+import { ChipIcon, GoldStar, Icon } from './icons.jsx'
 import { BUSINESS_TYPES, MESSAGES, validateLead } from './lead.js'
-
-const ICONS = {
-  Cafetería: 'coffee',
-  Taquería: 'taco',
-  Panadería: 'bread',
-  Barbería: 'scissors',
-  Restaurante: 'utensils',
-  Estética: 'spark',
-  Otro: 'store',
-}
 
 const EMPTY = {
   businessType: '',
@@ -89,7 +79,7 @@ function PresaleForm() {
       <div className="presale-wrap">
         <div className="presale-intro">
           <p className="section-pill">
-            <GoldStar size={16} />
+            <GoldStar size={14} />
             Preventa
           </p>
           <h2>Aparta tu tarjeta en preventa.</h2>
@@ -119,7 +109,7 @@ function PresaleForm() {
                           checked={selected}
                           onChange={onChange}
                         />
-                        <Icon name={ICONS[type]} />
+                        <ChipIcon name={type} />
                         <span>{type}</span>
                       </label>
                     )
