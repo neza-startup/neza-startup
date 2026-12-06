@@ -47,9 +47,9 @@ const BENEFITS = [
 ]
 
 const EXAMPLES = [
-  { name: 'Café Luna', reward: '8 sellos = 1 gratis', total: 8, filled: 4, theme: 'cafe' },
-  { name: 'Barbería Norte', reward: '6 cortes = 1 gratis', total: 6, filled: 2, theme: 'barber' },
-  { name: 'Tacos Doña Mary', reward: '10 órdenes = 1 gratis', total: 10, filled: 7, theme: 'tacos' },
+  { name: 'Café Luna', reward: '6 cafés = 1 gratis', total: 6, filled: 4, theme: 'cafe' },
+  { name: 'Barbería Norte', reward: '6 cortes = 1 gratis', total: 6, filled: 4, theme: 'barber' },
+  { name: 'Tacos Doña Mary', reward: '6 órdenes = 1 gratis', total: 6, filled: 4, theme: 'tacos' },
   { name: 'Estética Bella', reward: '6 visitas = 20% off', total: 6, filled: 4, theme: 'beauty' },
 ]
 
