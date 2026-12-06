@@ -1,5 +1,5 @@
 import { useId, useRef, useState } from 'react'
-import { Icon } from './icons.jsx'
+import { GoldStar, Icon } from './icons.jsx'
 import { BUSINESS_TYPES, MESSAGES, validateLead } from './lead.js'
 
 const ICONS = {
@@ -88,8 +88,8 @@ function PresaleForm() {
     <section className="section presale" id="preventa">
       <div className="presale-wrap">
         <div className="presale-intro">
-          <p className="center-kicker">
-            <span className="gold-star" aria-hidden="true">★</span>
+          <p className="section-pill">
+            <GoldStar size={16} />
             Preventa
           </p>
           <h2>Aparta tu tarjeta en preventa.</h2>

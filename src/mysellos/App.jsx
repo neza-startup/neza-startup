@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Icon, NezaStar, QrMark } from './icons.jsx'
+import { GoldStar, Icon, NezaStar, QrMark } from './icons.jsx'
 import PresaleForm, { WHATSAPP_URL } from './PresaleForm.jsx'
 
 const NAV = [
@@ -92,19 +92,20 @@ function Header() {
   return (
     <header className="header" id="inicio">
       <div className="wrap header-inner">
-        <a className="brand" href="#inicio">
-          <NezaStar />
+        <a className="brand brand-lockup" href="#inicio">
+          <NezaStar size={34} />
           <span className="brand-neza">Neza</span>
+          <span className="brand-rule" aria-hidden="true" />
           <span className="brand-product">mySellos</span>
         </a>
-        <nav className={open ? 'nav open' : 'nav'} id="site-menu" aria-label="Secciones">
-          {NAV.map((item, index) => (
-            <a key={item.href} href={item.href} onClick={close} ref={index === 0 ? firstLinkRef : undefined}>
-              {item.label}
-            </a>
-          ))}
-        </nav>
         <div className="header-actions">
+          <nav className={open ? 'nav open' : 'nav'} id="site-menu" aria-label="Secciones">
+            {NAV.map((item, index) => (
+              <a key={item.href} href={item.href} onClick={close} ref={index === 0 ? firstLinkRef : undefined}>
+                {item.label}
+              </a>
+            ))}
+          </nav>
           <button
             type="button"
             className="menu-btn"
@@ -116,31 +117,54 @@ function Header() {
             <Icon name={open ? 'close' : 'menu'} />
             <span className="sr-only">{open ? 'Cerrar menú' : 'Abrir menú'}</span>
           </button>
-          <a className="btn btn-primary btn-small" href="#preventa">Prueba gratis</a>
+          <a className="btn btn-primary btn-nav" href="#preventa">Prueba gratis</a>
         </div>
       </div>
     </header>
   )
 }
 
+function HeroStamp({ filled }) {
+  if (!filled) return <span className="hero-stamp empty" />
+  return (
+    <span className="hero-stamp filled">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="#f5c400" d="M12 1.6 14.9 8.4 22.2 9.1 16.6 14.1 18.4 21.3 12 17.4 5.6 21.3 7.4 14.1 1.8 9.1 9.1 8.4 12 1.6Z" />
+      </svg>
+    </span>
+  )
+}
+
 function Phone() {
+  const filled = 7
   return (
     <div className="phone-wrap">
       <div className="phone" aria-hidden="true">
         <div className="phone-screen">
-          <div className="island" />
-          <p className="phone-label">Tu tarjeta</p>
-          <article className="wallet-card">
-            <h3>Café Luna</h3>
-            <Stamps total={8} filled={4} />
-            <p className="wallet-progress">4 sellos · te faltan 4</p>
-            <div className="qr-block">
-              <QrMark />
-              <span>Muestra tu QR</span>
+          <p className="phone-hello">Hola, Ana</p>
+          <p className="phone-title">Tu tarjeta</p>
+          <article className="pass">
+            <div className="pass-top">
+              <h3>Café Luna</h3>
+              <p>7 / 10</p>
             </div>
-            <p className="wallet-reward">Recompensa: café gratis</p>
+            <div className="stamp-grid">
+              {Array.from({ length: 10 }, (_, index) => (
+                <HeroStamp key={index} filled={index < filled} />
+              ))}
+            </div>
+            <p className="pass-note">¡3 sellos más y tu café es gratis!</p>
           </article>
-          <div className="home-bar" />
+          <div className="sheet qr-sheet">
+            <div className="qr-box">
+              <QrMark />
+            </div>
+            <p>
+              <strong>Muestra tu QR</strong>
+              <span>y suma un sello en caja</span>
+            </p>
+          </div>
+          <p className="sheet reward-sheet">Recompensa: café gratis</p>
         </div>
       </div>
     </div>
@@ -157,6 +181,7 @@ function App() {
           <div className="wrap hero-grid">
             <div className="hero-copy">
               <p className="hero-kicker">
+                <GoldStar size={14} />
                 <strong>mySellos</strong>
                 <span className="sep" aria-hidden="true">·</span>
                 <span>Tarjetas de lealtad digitales</span>
@@ -187,7 +212,7 @@ function App() {
         <section className="section band" id="como-funciona">
           <div className="wrap">
             <div className="section-head">
-              <p className="kicker"><span className="gold-dot" aria-hidden="true" />Cómo funciona</p>
+              <p className="section-pill"><GoldStar size={16} />Cómo funciona</p>
               <h2>Tres pasos y listo.</h2>
             </div>
             <ol className="steps">
@@ -205,7 +230,7 @@ function App() {
         <section className="section" id="beneficios">
           <div className="wrap">
             <div className="section-head">
-              <p className="kicker"><span className="gold-dot" aria-hidden="true" />Beneficios</p>
+              <p className="section-pill"><GoldStar size={16} />Beneficios</p>
               <h2>Más visitas, menos papel.</h2>
             </div>
             <ul className="benefits">
@@ -223,7 +248,7 @@ function App() {
         <section className="section examples-section" id="ejemplos">
           <div className="wrap">
             <div className="section-head">
-              <p className="kicker"><span className="gold-dot" aria-hidden="true" />Ejemplos</p>
+              <p className="section-pill"><GoldStar size={16} />Ejemplos</p>
               <h2>Una tarjeta para cada negocio.</h2>
             </div>
             <ul className="examples">
