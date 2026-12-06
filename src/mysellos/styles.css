@@ -162,8 +162,8 @@ svg {
 }
 
 .footer-brand .brand-star {
-  width: 28px;
-  height: 29px;
+  width: 22px;
+  height: 22px;
 }
 
 .brand-lockup .brand-neza {
@@ -176,8 +176,8 @@ svg {
 .footer-brand .brand-neza {
   font-weight: 700;
   color: #111;
-  font-size: 22px;
-  letter-spacing: -0.44px;
+  font-size: 20px;
+  letter-spacing: -0.4px;
 }
 
 .brand-lockup .brand-product {
@@ -253,13 +253,15 @@ svg {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 46px;
-  padding: 0 18px;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 12px 24px;
   border-radius: 999px;
   border: 1px solid transparent;
   text-decoration: none;
   font-weight: 600;
   font-size: 15px;
+  line-height: 1;
   letter-spacing: -0.01em;
   cursor: pointer;
   background: transparent;
@@ -388,13 +390,6 @@ svg {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-}
-
-.hero-actions .btn {
-  min-height: 0;
-  padding: 14px 22px;
-  font-size: 16px;
-  font-weight: 700;
 }
 
 .btn-ghost {
@@ -937,11 +932,6 @@ legend {
 
 .form-footer .btn {
   width: 100%;
-  min-height: 0;
-  padding: 18px 36px;
-  border-radius: 999px;
-  font-size: 17px;
-  font-weight: 700;
 }
 
 .success {
@@ -975,36 +965,34 @@ legend {
 .cta {
   background: #000;
   color: #fff;
-  border-radius: 32px;
-  padding: 48px 20px;
+  border-radius: 28px;
+  padding: 36px 24px;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 12px;
 }
 
 .cta h2 {
-  font-size: clamp(32px, 4vw, 44px);
+  font-size: 36px;
+  letter-spacing: -0.03em;
 }
 
 .cta p {
   color: #bfbfbf;
   margin: 0;
-  font-size: 18px;
+  font-size: 16px;
+  font-weight: 400;
   max-width: none;
 }
 
 .cta .btn {
-  min-height: 0;
-  padding: 16px 28px;
   border: 1.5px solid #000;
-  font-size: 16px;
-  font-weight: 700;
 }
 
 .footer {
-  padding: 8px 0 28px;
+  padding: 0;
 }
 
 .footer-inner {
@@ -1013,13 +1001,14 @@ legend {
   align-items: center;
   gap: 12px 20px;
   flex-wrap: wrap;
-  padding-top: 18px;
+  padding: 24px 0;
   border-top: 1px solid #d9d9d9;
 }
 
 .footer p {
   color: #737373;
   font-size: 14px;
+  font-weight: 400;
 }
 
 .footer a {
@@ -1068,16 +1057,6 @@ legend {
     min-height: 64px;
     padding-top: 14px;
     padding-bottom: 14px;
-  }
-
-  .footer-brand .brand-star {
-    width: 34px;
-    height: 35px;
-  }
-
-  .footer-brand .brand-neza {
-    font-size: 30px;
-    letter-spacing: -0.6px;
   }
 
   .header-actions {
@@ -1131,10 +1110,6 @@ legend {
     font-size: 19px;
   }
 
-  .hero-actions .btn {
-    padding: 16px 28px;
-  }
-
   .hero h1 {
     font-size: 64px;
   }
@@ -1151,10 +1126,6 @@ legend {
   .benefits,
   .examples {
     gap: 24px;
-  }
-
-  .cta {
-    padding: 64px;
   }
 
   .section.presale {
