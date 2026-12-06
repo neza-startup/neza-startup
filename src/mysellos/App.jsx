@@ -147,14 +147,13 @@ function App() {
         <section className="hero">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <div className="hero-tags">
-                <p className="hero-kicker">
-                  <GoldStar size={14} />
-                  <strong>mySellos</strong>
-                  <span> · Tarjetas de lealtad digitales</span>
-                </p>
-                <p className="preventa-chip">Preventa</p>
-              </div>
+              <p className="hero-kicker">
+                <GoldStar size={14} />
+                <strong>mySellos</strong>
+                <span className="hero-dot" aria-hidden="true" />
+                <span>Tarjetas de lealtad digitales</span>
+                <span className="preventa-chip">Preventa</span>
+              </p>
               <h1>Haz que tus clientes regresen.</h1>
               <p className="lede">Para cafeterías, taquerías, panaderías, barberías, restaurantes y negocios locales.</p>
               <p className="hero-body">Olvídate de las tarjetas de papel que se pierden. Tus clientes juntan sellos desde su celular y tú ves quién regresa y cuándo. Todo personalizado con tu marca.</p>

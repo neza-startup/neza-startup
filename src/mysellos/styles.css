@@ -318,15 +318,9 @@ svg {
   align-items: start;
 }
 
-.hero-tags {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-}
-
 .hero-kicker {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   width: fit-content;
@@ -334,10 +328,10 @@ svg {
   background: #f2f2f2;
   color: #111;
   border-radius: 999px;
-  padding: 8px 14px;
+  padding: 4px 4px 4px 12px;
   font-size: 13px;
-  font-weight: 500;
-  line-height: normal;
+  font-weight: 400;
+  line-height: 1;
   margin: 0;
 }
 
@@ -345,14 +339,22 @@ svg {
   font-weight: 700;
 }
 
+.hero-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 99px;
+  background: #c8c8c8;
+  flex: none;
+}
+
 .preventa-chip {
   background: #000;
   color: #fff;
   border-radius: 999px;
-  padding: 8px 14px;
+  padding: 6px 12px;
   font-size: 13px;
   font-weight: 700;
-  line-height: normal;
+  line-height: 1;
   margin: 0;
 }
 
