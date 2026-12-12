@@ -258,7 +258,7 @@ export default function App() {
           </div>
           <div className="v4-panel">
             <div className="v4-ph">
-              <b>Alice · Bar</b>
+              <b>Your nightclub</b>
               <span>Tonight</span>
             </div>
             <div className="v4-pg">
@@ -287,7 +287,7 @@ export default function App() {
               </div>
             </div>
             <div className="v4-box">
-              <h4>Sales tonight · example</h4>
+              <h4>Sales dashboard</h4>
               <div className="v4-chart">
                 {CHART.map((height, index) => (
                   <i key={`${index}-${height}`} className={height >= 80 ? 'hi' : undefined} style={{ height: `${height}%` }} />

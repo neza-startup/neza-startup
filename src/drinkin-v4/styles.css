@@ -837,6 +837,31 @@ ul {
   z-index: 1;
 }
 
+/* Same light as .lit. Only the placement changes. */
+.how.lit::before {
+  top: 310px;
+  left: 3.5%;
+  transform: translateX(-50%);
+}
+
+.benefits.lit::before {
+  top: 36px;
+  left: 78%;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 860px) {
+  .how.lit::before {
+    top: 350px;
+    left: 0;
+  }
+
+  .benefits.lit::before {
+    top: 50px;
+    left: 97%;
+  }
+}
+
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
