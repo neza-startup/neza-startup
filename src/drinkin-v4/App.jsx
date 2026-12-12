@@ -158,7 +158,10 @@ export default function App() {
           <img className="brand-star" src="/mysellos/figma/nav-star.svg" alt="" width="34" height="35" />
           <span className="brand-neza">Neza</span>
           <span className="brand-rule" aria-hidden="true" />
-          <span className="brand-product">DrinkIn</span>
+          <span className="brand-product">
+            <MartiniIcon />
+            <span>DrinkIn</span>
+          </span>
         </a>
         <nav className="nav-links" aria-label="Sections">
           <a href="#guests">Guests</a>
