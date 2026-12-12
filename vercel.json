@@ -1,16 +1,5 @@
 {
-  "redirects": [
-    {
-      "source": "/mysellos/",
-      "destination": "/mysellos",
-      "permanent": false
-    }
-  ],
   "rewrites": [
-    {
-      "source": "/mysellos",
-      "destination": "/mysellos.html"
-    },
     {
       "source": "/",
       "has": [{ "type": "host", "value": "mysellos.nezastartup.com" }],
