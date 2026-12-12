@@ -187,7 +187,7 @@ export default function App() {
             src="/drinkin-v4/hero-phones.png"
             width="1280"
             height="620"
-            alt="DrinkIn on three phones: a table order, the bottle menu with happy hour, and an order being prepared for table 7."
+            alt="DrinkIn on three phones: order summary, bottle menu and order status at Nightclub"
           />
         </div>
       </section>
