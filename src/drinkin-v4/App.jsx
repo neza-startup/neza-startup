@@ -188,12 +188,26 @@ export default function App() {
         </div>
         <p className="subline">No app to download · Just scan the QR on your table · 18+</p>
         <div className="phones">
-          <img
-            src="/drinkin-v4/hero-phones.png"
-            width="1280"
-            height="620"
-            alt="DrinkIn on three phones: order summary, bottle menu and order status at Nightclub"
-          />
+          <picture>
+            <source
+              type="image/avif"
+              srcSet="/drinkin-v4/hero-phones.avif 1280w, /drinkin-v4/hero-phones@2x.avif 2560w"
+              sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 160px), 1280px"
+            />
+            <source
+              type="image/webp"
+              srcSet="/drinkin-v4/hero-phones.webp 1280w, /drinkin-v4/hero-phones@2x.webp 2560w"
+              sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 160px), 1280px"
+            />
+            <img
+              src="/drinkin-v4/hero-phones.png"
+              srcSet="/drinkin-v4/hero-phones.png 1280w"
+              sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 160px), 1280px"
+              width="1280"
+              height="620"
+              alt="DrinkIn on three phones: order summary, bottle menu and order status at Nightclub"
+            />
+          </picture>
         </div>
       </section>
 
