@@ -108,12 +108,11 @@ const GUEST_FEATURES = [
 const BAR_POINTS = [
   {
     title: 'Staff order screen',
-    body: 'Incoming orders by table, with their status, so staff know what to prepare and where to take it.',
+    body: 'Orders come in by table with their status, so staff know what to prepare and where to take it.',
   },
   {
     title: 'Promos & happy hours',
-    body: 'Schedule happy hours and promotions, like 2×1 on rum bottles, and show them to guests right in the menu.',
-    priority: true,
+    body: 'Schedule promos like 2×1 on rum bottles and show them right in the menu.',
   },
   {
     title: 'Owner sales dashboard',
@@ -122,9 +121,9 @@ const BAR_POINTS = [
 ]
 
 const ORDERS = [
-  { table: 'Table 7', detail: '1× Bacardí Blanco · 2 mixers', status: 'New' },
-  { table: 'Table 3', detail: '1× Maestro Dobel Diamante', status: 'Preparing' },
-  { table: 'Table 12', detail: '2× Smirnoff', status: 'Preparing' },
+  { table: 'Table 7', detail: '1× Bacardí Blanco · 2 mixers', status: 'NEW', fresh: true },
+  { table: 'Table 3', detail: '1× Maestro Dobel Diamante', status: 'PREPARING', fresh: false },
+  { table: 'Table 12', detail: '2× Smirnoff', status: 'PREPARING', fresh: false },
 ]
 
 const CHART = [30, 42, 38, 55, 70, 92, 80, 60, 35]
@@ -239,61 +238,58 @@ export default function App() {
         </div>
       </section>
 
-      <section className="night lit" id="bar-night">
-        <div className="night-grid">
+      <section className="v4-run" id="bar-night">
+        <div className="v4-run-grid">
           <div>
-            <h2>Run the night from one place</h2>
-            <p className="section-lead">Orders arrive at the bar with the table number, and owners manage the menu, prices, stock and promos from one admin panel.</p>
-            <div className="night-points">
+            <h2>
+              Run the night
+              <br />
+              from one place.
+            </h2>
+            <p className="benefits-sub">Orders arrive at the bar with the table number, and owners manage the menu, prices, stock and promos from one admin panel.</p>
+            <ul className="v4-feats">
               {BAR_POINTS.map((point) => (
-                <div key={point.title}>
-                  <h3>
-                    {point.title}
-                    {point.priority ? <span className="priority">Priority</span> : null}
-                  </h3>
+                <li key={point.title}>
+                  <h3>{point.title}</h3>
                   <p>{point.body}</p>
-                </div>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
-          <div className="dashboard">
-            <div className="dashboard-head">
-              <strong>Alice · Bar</strong>
-              <span>Tonight</span>
-            </div>
-            <div className="dashboard-grid">
-              <div className="dashboard-box">
+          <div className="v4-panel">
+            <div className="v4-pg">
+              <div className="v4-box">
                 <h4>Live orders</h4>
                 {ORDERS.map((order) => (
-                  <div className="order-row" key={order.table}>
+                  <div className="v4-order" key={order.table}>
                     <div>
                       <b>{order.table}</b>
                       <small>{order.detail}</small>
                     </div>
-                    <span className={order.status === 'New' ? 'status is-new' : 'status'}>{order.status}</span>
+                    <span className={order.fresh ? 'v4-st new' : 'v4-st'}>{order.status}</span>
                   </div>
                 ))}
               </div>
-              <div className="dashboard-box">
+              <div className="v4-box">
                 <h4>Promos & happy hours</h4>
-                <div className="promo-card">
+                <div className="v4-promo on">
                   <b>Happy hour · 2×1 rum bottles</b>
                   <small>Until 11 PM · Active</small>
                 </div>
-                <div className="promo-card is-off">
+                <div className="v4-promo">
                   <b>Friday welcome promo</b>
                   <small>Scheduled</small>
                 </div>
               </div>
             </div>
-            <div className="dashboard-box">
-              <h4>Sales dashboard · illustrative</h4>
-              <div className="chart">
+            <div className="v4-box">
+              <h4>Sales tonight · example</h4>
+              <div className="v4-chart">
                 {CHART.map((height, index) => (
-                  <i key={`${index}-${height}`} className={height >= 80 ? 'is-hi' : undefined} style={{ height: `${height}%` }} />
+                  <i key={`${index}-${height}`} className={height >= 80 ? 'hi' : undefined} style={{ height: `${height}%` }} />
                 ))}
               </div>
-              <div className="chart-axis">
+              <div className="v4-cx">
                 <span>9 PM</span>
                 <span>11 PM</span>
                 <span>1 AM</span>
