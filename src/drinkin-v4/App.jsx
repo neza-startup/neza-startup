@@ -256,44 +256,44 @@ export default function App() {
               ))}
             </ul>
           </div>
-          <div className="dashboard">
-            <div className="dashboard-head">
-              <strong>Alice · Bar</strong>
+          <div className="v4-panel">
+            <div className="v4-ph">
+              <b>Alice · Bar</b>
               <span>Tonight</span>
             </div>
-            <div className="dashboard-grid">
-              <div className="dashboard-box">
+            <div className="v4-pg">
+              <div className="v4-box">
                 <h4>Live orders</h4>
                 {ORDERS.map((order) => (
-                  <div className="order-row" key={order.table}>
+                  <div className="v4-order" key={order.table}>
                     <div>
                       <b>{order.table}</b>
                       <small>{order.detail}</small>
                     </div>
-                    <span className={order.status === 'New' ? 'status is-new' : 'status'}>{order.status}</span>
+                    <span className={order.status === 'New' ? 'v4-st new' : 'v4-st'}>{order.status}</span>
                   </div>
                 ))}
               </div>
-              <div className="dashboard-box">
+              <div className="v4-box">
                 <h4>Promos & happy hours</h4>
-                <div className="promo-card">
+                <div className="v4-promo on">
                   <b>Happy hour · 2×1 rum bottles</b>
                   <small>Until 11 PM · Active</small>
                 </div>
-                <div className="promo-card is-off">
+                <div className="v4-promo">
                   <b>Friday welcome promo</b>
                   <small>Scheduled</small>
                 </div>
               </div>
             </div>
-            <div className="dashboard-box">
-              <h4>Sales dashboard · illustrative</h4>
-              <div className="chart">
+            <div className="v4-box">
+              <h4>Sales tonight · example</h4>
+              <div className="v4-chart">
                 {CHART.map((height, index) => (
-                  <i key={`${index}-${height}`} className={height >= 80 ? 'is-hi' : undefined} style={{ height: `${height}%` }} />
+                  <i key={`${index}-${height}`} className={height >= 80 ? 'hi' : undefined} style={{ height: `${height}%` }} />
                 ))}
               </div>
-              <div className="chart-axis">
+              <div className="v4-cx">
                 <span>9 PM</span>
                 <span>11 PM</span>
                 <span>1 AM</span>
