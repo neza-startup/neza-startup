@@ -39,6 +39,11 @@ function mysellosLeadDevPlugin() {
   const attach = (middlewares, mode) => {
     middlewares.use((req, res, next) => {
       const path = (req.url || '').split('?')[0]
+      if (path === '/drinkin' || path === '/drinkin/') {
+        const query = (req.url || '').includes('?') ? req.url.slice(req.url.indexOf('?')) : ''
+        req.url = `/drinkin.html${query}`
+        return next()
+      }
       if (path === '/mysellos' || path === '/mysellos/') {
         req.url = '/mysellos.html'
         return next()
@@ -94,6 +99,7 @@ export default defineConfig({
       input: {
         main: resolve(root, 'index.html'),
         mysellos: resolve(root, 'mysellos.html'),
+        drinkin: resolve(root, 'drinkin.html'),
       },
     },
   },
