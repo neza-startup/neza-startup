@@ -158,12 +158,12 @@ ul {
 .brand-lockup .brand-product {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-weight: 700;
   color: var(--white);
-  font-size: 22px;
-  line-height: 27px;
-  letter-spacing: 0.01em;
+  font-size: 18px;
+  line-height: 1;
+  letter-spacing: -0.36px;
 }
 
 .brand-lockup .brand-rule {
@@ -819,10 +819,6 @@ ul {
   }
 
   .logo {
-    font-size: 20px;
-  }
-
-  .brand-lockup .brand-product {
     font-size: 20px;
   }
 }
