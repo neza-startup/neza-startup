@@ -23,22 +23,22 @@
     {
       "source": "/",
       "has": [{ "type": "host", "value": "drinkin.nezastartup.com" }],
-      "destination": "/drinkin.html"
+      "destination": "/drinkin-v4.html"
     },
     {
       "source": "/",
       "has": [{ "type": "host", "value": "www.drinkin.nezastartup.com" }],
-      "destination": "/drinkin.html"
+      "destination": "/drinkin-v4.html"
     },
     {
       "source": "/:path((?!assets/|api/|drinkin/).*)",
       "has": [{ "type": "host", "value": "drinkin.nezastartup.com" }],
-      "destination": "/drinkin.html"
+      "destination": "/drinkin-v4.html"
     },
     {
       "source": "/:path((?!assets/|api/|drinkin/).*)",
       "has": [{ "type": "host", "value": "www.drinkin.nezastartup.com" }],
-      "destination": "/drinkin.html"
+      "destination": "/drinkin-v4.html"
     },
     {
       "source": "/api/(.*)",
