@@ -136,6 +136,7 @@ const Contact = () => {
       <header>
         <h1>Contact Us</h1>
         <h2>Everything starts here</h2>
+        <p>Cuernavaca · CDMX</p>
       </header>
 
       <form className={styles.contactForm} ref={formRef} onSubmit={handleSubmit}>

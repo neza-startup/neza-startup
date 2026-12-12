@@ -30,7 +30,7 @@ const QnA = () => {
     },
     {
       question: "Where is Neza Startup located?",
-      answer: "Neza Startup was founded in Monterrey N.L., Mexico. However, we are currently based in Mexico City, Mexico and we serve clients from various locations and offer remote services."
+      answer: "Neza Startup comenzó en Cuernavaca y se expandió a CDMX. Estamos en Cuernavaca y CDMX. Atendemos clientes de distintos lugares y también ofrecemos servicios remotos."
     },
     {
       question: "Why choose Neza Startup over other companies?",
