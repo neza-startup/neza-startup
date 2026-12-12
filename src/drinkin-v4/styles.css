@@ -131,6 +131,42 @@ ul {
   letter-spacing: 0.01em;
 }
 
+.logo.brand-lockup {
+  gap: 10px;
+  width: auto;
+  min-width: 0;
+  line-height: 1;
+  color: var(--white);
+}
+
+.brand-lockup .brand-star {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  filter: invert(1);
+}
+
+.brand-lockup .brand-neza {
+  font-weight: 700;
+  color: var(--white);
+  font-size: 20px;
+  letter-spacing: -0.4px;
+}
+
+.brand-lockup .brand-product {
+  font-weight: 700;
+  color: var(--white);
+  font-size: 18px;
+  letter-spacing: -0.36px;
+}
+
+.brand-lockup .brand-rule {
+  width: 1px;
+  height: 18px;
+  background: var(--border);
+  flex: none;
+}
+
 .nav-links {
   position: absolute;
   left: 554.5px;
