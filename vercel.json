@@ -1,5 +1,36 @@
 {
+  "redirects": [
+    {
+      "source": "/mysellos/",
+      "destination": "/mysellos",
+      "permanent": false
+    }
+  ],
   "rewrites": [
+    {
+      "source": "/mysellos",
+      "destination": "/mysellos.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "mysellos.nezastartup.com" }],
+      "destination": "/mysellos.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.mysellos.nezastartup.com" }],
+      "destination": "/mysellos.html"
+    },
+    {
+      "source": "/:path((?!assets/|api/|mysellos/).*)",
+      "has": [{ "type": "host", "value": "mysellos.nezastartup.com" }],
+      "destination": "/mysellos.html"
+    },
+    {
+      "source": "/:path((?!assets/|api/|mysellos/).*)",
+      "has": [{ "type": "host", "value": "www.mysellos.nezastartup.com" }],
+      "destination": "/mysellos.html"
+    },
     {
       "source": "/api/(.*)",
       "destination": "https://neza-startup-backend.vercel.app/api/$1"
