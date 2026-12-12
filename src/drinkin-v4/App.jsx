@@ -131,10 +131,10 @@ const CHART = [30, 42, 38, 55, 70, 92, 80, 60, 35]
 const SWATCHES = [
   { name: 'Gold champagne', color: '#c9a961', ink: '#000' },
   { name: 'Wine', color: '#8e2436', ink: '#fff' },
-  { name: 'Emerald', color: '#157a5b', ink: '#fff' },
+  { name: 'Mojito', color: '#157a5b', ink: '#fff' },
   { name: 'Midnight blue', color: '#2f4a8a', ink: '#fff' },
   { name: 'Purple', color: '#6b3fa0', ink: '#fff' },
-  { name: 'Silver', color: '#c0c0c0', ink: '#000' },
+  { name: 'Tequila', color: '#c0c0c0', ink: '#000' },
 ]
 
 function CheckList({ items }) {
