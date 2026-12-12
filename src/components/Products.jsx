@@ -30,7 +30,7 @@ const Products = () => {
           <h3>{/* —  */}mySellos{/*  — */}</h3>
           <span>“Digital loyalty cards"</span>
           <p>Reward your customers and keep your business connected with the community.</p>
-          <a href="#contact"/* "https://mycustomlinks.nezastartup.com" target="_blank" rel="noopener noreferrer" */>More info{/* Visit myCustomLinks */}</a>
+          <a href="https://mysellos.nezastartup.com" target="_blank" rel="noopener noreferrer">More info{/* Visit mySellos */}</a>
         </div>
         <div className={styles.productItem}>
           <h3>{/* —  */}DrinkIn{/*  — */}</h3>
