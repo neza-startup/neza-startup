@@ -16,6 +16,8 @@ footer.footer {
 
   background-color: var(--primary-color);
   padding: 1rem 2rem;
+  gap: 1rem;
+  text-align: center;
   /* background-color: #121212;
   color: #ffffff;
   text-align: center;

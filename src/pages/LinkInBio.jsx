@@ -45,12 +45,13 @@ function LinkInBio() {
         <a href='https://github.com/neza-startup' className={styles.link}>
           <FontAwesomeIcon icon={faGithub} className={styles.icon} />&nbsp;github.com/neza-startup
         </a>
-        <a href="https://maps.app.goo.gl/h4DQfpnc3zvRMSuf7" target="_blank" rel="noopener noreferrer" className={styles.link}>
-          <FontAwesomeIcon icon={faLocationDot} className={styles.icon} />&nbsp;Ubicaci&oacute;n
+        <a href="https://www.google.com/maps/search/?api=1&query=Cuernavaca%20y%20CDMX" target="_blank" rel="noopener noreferrer" className={styles.link}>
+          <FontAwesomeIcon icon={faLocationDot} className={styles.icon} />&nbsp;Cuernavaca · CDMX
         </a>
       </div>
       <footer>
         <p>&copy; 2026 Neza Startup. All rights reserved.</p>
+        <p>Cuernavaca · CDMX</p>
       </footer>
     </div>
   )
