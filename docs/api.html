@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documentación de la API de Neza Startup: endpoints, parámetros, ejemplos y respuestas.">
+  <title>API de Neza Startup</title>
+  <link rel="stylesheet" href="api.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Neza Startup API, inicio">
+      <span class="brand-mark">N</span><span>NEZA <span class="brand-light">STARTUP</span></span>
+    </a>
+    <div class="topbar-note"><span class="status-dot"></span> Referencia de API <span class="version">v1</span></div>
+  </header>
+
+  <div class="layout" id="inicio">
+    <aside class="sidebar" aria-label="Navegación de la documentación">
+      <p class="nav-label">DOCUMENTACIÓN</p>
+      <a href="#introduccion">Introducción</a>
+      <a href="#endpoints">Endpoints</a>
+      <p class="nav-label nav-gap">RECURSOS</p>
+      <a href="#articulos">Artículos <span class="nav-count">5</span></a>
+      <a href="#contacto">Contacto <span class="nav-count">1</span></a>
+      <a href="#solicitud">Solicitud de servicio <span class="nav-count">1</span></a>
+      <a href="#boletin">Boletín <span class="nav-count">1</span></a>
+      <p class="nav-label nav-gap">REFERENCIA</p>
+      <a href="#errores">Errores</a>
+      <a href="#configuracion">Configuración</a>
+      <div class="sidebar-foot">Hecho para construir<br>algo que importe.</div>
+    </aside>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="eyebrow-line"></span> DOCUMENTACIÓN PARA DESARROLLADORES</div>
+        <h1>API de<br><span>Neza Startup.</span></h1>
+        <p class="hero-copy">Conecta con los servicios de Neza: consulta artículos, envía solicitudes y administra suscripciones.</p>
+        <div class="base-card">
+          <div><span class="base-label">BASE URL · DESARROLLO</span><code>http://localhost:3000</code></div>
+          <span class="method-chip">REST · JSON</span>
+        </div>
+        <div class="base-card production">
+          <div><span class="base-label">BASE URL · PRODUCCIÓN</span><code>https://neza-startup-backend.vercel.app</code></div>
+          <span class="method-chip">VERCEL</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="introduccion">
+        <div class="section-kicker">01 — PRIMEROS PASOS</div>
+        <h2>Una API simple para<br>construir con Neza.</h2>
+        <p>El backend usa Express y MongoDB. Todas las rutas bajo <code>/api</code> aceptan y responden JSON. La raíz <code>GET /</code> devuelve texto plano. CORS está habilitado y no hay autenticación configurada.</p>
+      </section>
+
+      <section class="content-section" id="endpoints">
+        <div class="section-kicker">02 — REFERENCIA</div>
+        <h2>Endpoints</h2>
+        <div class="endpoint-list">
+          <a href="#articulos"><span class="method get">GET</span><code>/api/article</code><span>Artículos</span></a>
+          <a href="#articulos"><span class="method get">GET</span><code>/api/article/:id</code><span>Un artículo</span></a>
+          <a href="#articulos"><span class="method post">POST</span><code>/api/article</code><span>Crear artículo</span></a>
+          <a href="#articulos"><span class="method put">PUT</span><code>/api/article/:id</code><span>Actualizar artículo</span></a>
+          <a href="#articulos"><span class="method delete">DELETE</span><code>/api/article/:id</code><span>Eliminar artículo</span></a>
+          <a href="#contacto"><span class="method post">POST</span><code>/api/contact</code><span>Contacto</span></a>
+          <a href="#solicitud"><span class="method post">POST</span><code>/api/form</code><span>Solicitud de servicio</span></a>
+          <a href="#boletin"><span class="method post">POST</span><code>/api/newsletter</code><span>Suscripción</span></a>
+        </div>
+      </section>
+
+      <section class="content-section resource" id="articulos">
+        <div class="section-kicker">RECURSO · CONTENIDO</div>
+        <h2>Artículos</h2>
+        <article class="endpoint-card">
+          <div class="endpoint-head"><span class="method get">GET</span><code>/api/article</code><span class="endpoint-desc">Lista artículos</span></div>
+          <div class="endpoint-body"><p>Devuelve <code>200</code> y un arreglo de artículos.</p></div>
+        </article>
+        <article class="endpoint-card">
+          <div class="endpoint-head"><span class="method get">GET</span><code>/api/article/:id</code><span class="endpoint-desc">Consulta por ID</span></div>
+          <div class="endpoint-body"><p>Busca por el campo <code>id</code> (string), no por el <code>_id</code> de MongoDB.</p><p><span class="response-code">200</span> objeto del artículo · <span class="response-code error-code">404</span> artículo no encontrado · <span class="response-code error-code">500</span> error al consultar.</p></div>
+        </article>
+        <article class="endpoint-card">
+          <div class="endpoint-head"><span class="method post">POST</span><code>/api/article</code><span class="endpoint-desc">Crea un artículo</span></div>
+          <div class="endpoint-body">
+            <p><code>id</code> es obligatorio y único. El modelo asigna valores predeterminados a imagen, autores, fecha, vistas y estados.</p>
+            <pre><code>{
+  "id": "mi-primer-articulo",
+  "title": "Título del artículo",
+  "authors": [{ "name": "Nombre", "image": "/author.png" }],
+  "description": "Resumen",
+  "image": "/design.png",
+  "alt": "Descripción de imagen",
+  "content": "Contenido del artículo en Markdown o texto",
+  "date": "2026-10-23T12:00:00.000Z",
+  "hashtags": ["tecnología", "neza"],
+  "readTime": "5 min",
+  "views": 0,
+  "trending": false,
+  "featured": false
+}</code></pre>
+            <p><span class="response-code">201</span> devuelve el artículo creado · <span class="response-code error-code">500</span> error de creación o validación.</p>
+            <div class="notice"><strong>Campo de imagen:</strong> el controlador recibe <code>alt</code>, pero el esquema de MongoDB define <code>imageAlt</code>. Usa <code>imageAlt</code> para que la descripción se persista.</div>
+          </div>
+        </article>
+        <article class="endpoint-card">
+          <div class="endpoint-head"><span class="method put">PUT</span><code>/api/article/:id</code><span class="endpoint-desc">Actualiza artículo</span></div>
+          <div class="endpoint-body">
+            <p>El controlador toma únicamente <code>title</code>, <code>content</code>, <code>authors</code> y <code>publishedDate</code> del cuerpo.</p>
+            <pre><code>{
+  "title": "Título actualizado",
+  "content": "Contenido actualizado",
+  "authors": [{ "name": "Nombre", "image": "/author.png" }],
+  "publishedDate": "2026-10-23T12:00:00.000Z"
+}</code></pre>
+            <p><span class="response-code">200</span> objeto actualizado · <span class="response-code error-code">404</span> no encontrado · <span class="response-code error-code">500</span> error de actualización.</p>
+            <div class="notice"><strong>Diferencia en el código:</strong> el esquema define <code>date</code>, pero el controlador usa <code>publishedDate</code>. Este último no se guarda como fecha con el esquema actual.</div>
+          </div>
+        </article>
+        <article class="endpoint-card">
+          <div class="endpoint-head"><span class="method delete">DELETE</span><code>/api/article/:id</code><span class="endpoint-desc">Elimina artículo</span></div>
+          <div class="endpoint-body"><p><span class="response-code">200</span> <code>{ "message": "Article deleted successfully" }</code> · <span class="response-code error-code">404</span> no encontrado · <span class="response-code error-code">500</span> error al eliminar.</p></div>
+        </article>
+      </section>
+
+      <section class="content-section resource" id="contacto">
+        <div class="section-kicker">RECURSO · COMUNICACIÓN</div>
+        <h2>Contacto</h2>
+        <article class="endpoint-card">
+          <div class="endpoint-head"><span class="method post">POST</span><code>/api/contact</code><span class="endpoint-desc">Envía un mensaje</span></div>
+          <div class="endpoint-body">
+            <p>Envía notificaciones por correo y WhatsApp al equipo y al cliente, y guarda el envío. Los cinco campos se leen del cuerpo; el número se normaliza con el helper de teléfono mexicano.</p>
+            <pre><code>{
+  "subject": "Consulta sobre servicios",
+  "name": "Ana Pérez",
+  "email": "ana@example.com",
+  "phone": "+525512345678",
+  "message": "Me gustaría recibir información."
+}</code></pre>
+            <p><span class="response-code">201</span> envío guardado · <span class="response-code error-code">500</span> error de procesamiento.</p>
+            <div class="notice"><strong>Nota:</strong> el mensaje de respuesta menciona SMS, pero el envío SMS está comentado; el código activa correo y WhatsApp.</div>
+          </div>
+        </article>
+      </section>
+
+      <section class="content-section resource" id="solicitud">
+        <div class="section-kicker">RECURSO · PROYECTOS</div>
+        <h2>Solicitud de servicio</h2>
+        <article class="endpoint-card">
+          <div class="endpoint-head"><span class="method post">POST</span><code>/api/form</code><span class="endpoint-desc">Envía una solicitud</span></div>
+          <div class="endpoint-body">
+            <p>Campos obligatorios: <code>type</code>, <code>name</code>, <code>email</code>, <code>phone</code>, <code>subject</code>, <code>message</code> y <code>timeline</code>. El teléfono se normaliza antes de guardar.</p>
+            <pre><code>{
+  "type": "business",
+  "name": "Ana Pérez",
+  "email": "ana@example.com",
+  "phone": "+525512345678",
+  "subject": "Desarrollo de sitio web",
+  "interest": "software",
+  "message": "Necesito un sitio para mi negocio.",
+  "budget": "30000 MXN",
+  "timeline": "between_1_and_3_months",
+  "modality": "remote",
+  "link": "https://example.com",
+  "channel": "referral",
+  "comments": "Prefiero contacto por la tarde.",
+  "notify": true
+}</code></pre>
+            <div class="enum-grid">
+              <div><strong>type</strong><code>individuals · business</code></div>
+              <div><strong>interest</strong><code>marketing · software · both · ""</code></div>
+              <div><strong>timeline</strong><code>up_to_1_month · between_1_and_3_months · from_3_to_6_months · around_6_to_12_months · over_1_year</code></div>
+              <div><strong>modality</strong><code>remote · on_site · hybrid · ""</code></div>
+              <div><strong>channel</strong><code>social_media · referral · search_engine · advertisement · contacted_by_us · other · ""</code></div>
+              <div><strong>notify</strong><code>boolean</code></div>
+            </div>
+            <p>Siempre se notificará al equipo. Si <code>notify</code> es <code>true</code>, se envía además una confirmación al cliente.</p>
+            <p><span class="response-code">201</span> <code>{ "FormSubmission": "Form submission saved successfully", "notify": true }</code> · <span class="response-code error-code">500</span> error al guardar.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="content-section resource" id="boletin">
+        <div class="section-kicker">RECURSO · ACTUALIZACIONES</div>
+        <h2>Boletín</h2>
+        <article class="endpoint-card">
+          <div class="endpoint-head"><span class="method post">POST</span><code>/api/newsletter</code><span class="endpoint-desc">Suscribe un correo</span></div>
+          <div class="endpoint-body">
+            <p><code>email</code> es obligatorio y único en la colección.</p>
+            <pre><code>{ "email": "ana@example.com" }</code></pre>
+            <p><span class="response-code">201</span> <code>{ "message": "Email added to newsletter successfully" }</code> · <span class="response-code error-code">500</span> error de validación, correo duplicado u otro error.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="content-section" id="errores">
+        <div class="section-kicker">03 — RESPUESTAS</div>
+        <h2>Errores y códigos HTTP</h2>
+        <p>Los errores controlados devuelven JSON con <code>message</code>; algunos incluyen también <code>error</code>. Los errores de validación de Mongoose y de integraciones se responden como <code>500</code>. El backend no usa todavía un formato uniforme de errores.</p>
+        <div class="status-list"><span><b class="response-code">200</b> Solicitud correcta</span><span><b class="response-code">201</b> Recurso creado</span><span><b class="response-code error-code">404</b> Recurso no encontrado</span><span><b class="response-code error-code">500</b> Error del servidor</span></div>
+      </section>
+
+      <section class="content-section" id="ejemplos">
+        <div class="section-kicker">04 — EJEMPLOS</div>
+        <h2>Prueba una solicitud</h2>
+        <div class="code-label">LISTAR ARTÍCULOS</div>
+        <pre><code>curl http://localhost:3000/api/article</code></pre>
+        <div class="code-label">AGREGAR CORREO AL BOLETÍN</div>
+        <pre><code>curl -X POST http://localhost:3000/api/newsletter \
+  -H 'Content-Type: application/json' \
+  -d '{"email":"ana@example.com"}'</code></pre>
+        <div class="code-label">ENVIAR UN MENSAJE DE CONTACTO</div>
+        <pre><code>curl -X POST http://localhost:3000/api/contact \
+  -H 'Content-Type: application/json' \
+  -d '{"subject":"Consulta","name":"Ana Pérez","email":"ana@example.com","phone":"+525512345678","message":"Hola"}'</code></pre>
+      </section>
+
+      <section class="content-section" id="configuracion">
+        <div class="section-kicker">05 — ENTORNO</div>
+        <h2>Configuración</h2>
+        <p>El backend carga variables desde `.env` y se conecta a MongoDB al iniciar.</p>
+        <div class="config-row"><code>MONGODB_URI</code><span>Cadena de conexión de MongoDB. La base seleccionada es <code>Neza</code>.</span></div>
+        <div class="config-row"><code>Notificaciones</code><span>Configura en el entorno de backend las credenciales de correo y WhatsApp que consume <code>backend/services/notifications.js</code>. No las envíes en el cuerpo de las solicitudes.</span></div>
+      </section>
+
+      <footer class="footer"><span>NEZA STARTUP · API</span><a href="#inicio">Volver arriba ↑</a></footer>
+    </main>
+  </div>
+</body>
+</html>
