@@ -161,7 +161,7 @@ function App() {
                 <a className="btn btn-primary" href="#preventa">Quiero mi tarjeta</a>
                 <a className="btn btn-ghost" href="#como-funciona">Ver cómo funciona</a>
               </div>
-              <p className="fine">Sin app que descargar · Funciona con un QR · Compatible con Wallet</p>
+              <p className="fine">Sin app que descargar • Compatible con Apple Wallet y Google Wallet • Precio regular $229 MXN/mes</p>
             </div>
             <Phone />
           </div>
