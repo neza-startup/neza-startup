@@ -650,8 +650,10 @@ ul {
   }
 
   .subline {
+    max-width: 34ch;
     font-size: 14px;
     letter-spacing: 0;
+    text-wrap: balance;
   }
 
   .hero-actions {
@@ -1077,38 +1079,66 @@ ul {
   border-radius: 999px;
 }
 
-.cta.lit::before {
-  top: 0;
-  height: 180px;
-  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.16), transparent 70%);
+.cta-band.v4-cta {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #0d0d0d, #050505);
+  border: 1px solid var(--surface);
+  color: var(--white);
+  box-shadow: none;
 }
 
-.cta-band {
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 24px 80px rgba(255, 255, 255, 0.05);
+.cta-band.v4-cta::before {
+  content: '';
+  position: absolute;
+  top: -150px;
+  left: 50%;
+  width: 760px;
+  height: 300px;
+  transform: translateX(-50%);
+  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.1), transparent);
+  pointer-events: none;
 }
 
-.cta-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 16px;
+.cta-band.v4-cta > * {
+  position: relative;
+  z-index: 1;
 }
 
-.cta-links a {
-  display: inline-flex;
-  align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border: 1px solid #d4d4d8;
-  border-radius: 999px;
+.v4-cta .cta-copy {
+  max-width: 560px;
+}
+
+.v4-cta .cta-copy h2 {
+  color: var(--white);
+}
+
+.v4-cta .cta-copy p {
+  color: var(--muted);
+}
+
+.v4-cta-btn {
+  height: 53px;
+  margin-top: 28px;
+  padding: 0 26px;
+  background: var(--white);
   color: var(--black);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
-  line-height: 18px;
+  line-height: 19px;
 }
 
-.cta-links a:hover {
-  border-color: #71717a;
+.v4-cta-btn:hover {
+  background: #f4f4f5;
+}
+
+.v4-cta .qr-card {
+  background: var(--card);
+  border: 1px solid var(--surface);
+}
+
+.v4-cta :focus-visible {
+  outline-color: var(--white);
 }
 
 @media (max-width: 1100px) {
@@ -1149,8 +1179,8 @@ ul {
     min-height: 0;
   }
 
-  .cta-links a {
-    height: 44px;
+  .v4-cta-btn {
+    height: 52px;
   }
 }
 

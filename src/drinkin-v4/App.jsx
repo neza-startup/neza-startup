@@ -15,8 +15,6 @@ import {
 } from './icons.jsx'
 
 const CONTACT_HREF = 'https://www.nezastartup.com/#contact'
-const SITE_HREF = 'https://www.nezastartup.com'
-const INSTAGRAM_HREF = 'https://instagram.com/neza.startup'
 
 const STEPS = [
   {
@@ -188,7 +186,7 @@ export default function App() {
           <a className="btn btn-primary" href={CONTACT_HREF}>Bring DrinkIn to your bar</a>
           <a className="btn btn-ghost btn-ghost-tall" href="#how-it-works">See how it works</a>
         </div>
-        <p className="subline">No app to download · Just scan the QR on your table</p>
+        <p className="subline">No app to download · Just scan the QR on your table · 18+</p>
         <div className="phones">
           <img
             src="/drinkin/hero-phones.png"
@@ -347,20 +345,16 @@ export default function App() {
         </div>
       </section>
 
-      <section className="cta lit">
-        <div className="cta-band">
+      <section className="cta">
+        <div className="cta-band v4-cta">
           <div className="cta-copy">
             <h2>
               Put DrinkIn
               <br />
               on every table.
             </h2>
-            <p>We set it up with your menu and your colors. Let your guests order from their phone, straight from the table.</p>
-            <a className="btn btn-dark" href={CONTACT_HREF}>Bring DrinkIn to your bar</a>
-            <p className="cta-links">
-              <a href={SITE_HREF} target="_blank" rel="noopener noreferrer">nezastartup.com</a>
-              <a href={INSTAGRAM_HREF} target="_blank" rel="noopener noreferrer">Instagram @neza.startup</a>
-            </p>
+            <p>Let your guests order drinks from their phone, straight from the table. We set it up with your menu and your colors.</p>
+            <a className="btn v4-cta-btn" href={CONTACT_HREF}>Bring DrinkIn to your bar</a>
           </div>
           <div className="qr-card">
             <QrMark />
