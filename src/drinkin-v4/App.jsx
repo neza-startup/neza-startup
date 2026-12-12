@@ -132,8 +132,8 @@ const SWATCHES = [
   { name: 'Gold champagne', color: '#c9a961', ink: '#000' },
   { name: 'Wine', color: '#8e2436', ink: '#fff' },
   { name: 'Mojito', color: '#157a5b', ink: '#fff' },
-  { name: 'Midnight blue', color: '#2f4a8a', ink: '#fff' },
-  { name: 'Purple', color: '#6b3fa0', ink: '#fff' },
+  { name: 'Azulito', color: '#2f4a8a', ink: '#fff' },
+  { name: 'Tinto', color: '#6b3fa0', ink: '#fff' },
   { name: 'Tequila', color: '#c0c0c0', ink: '#000' },
 ]
 
@@ -184,7 +184,7 @@ export default function App() {
         <p className="subline">No app to download · Just scan the QR on your table · 18+</p>
         <div className="phones">
           <img
-            src="/drinkin/hero-phones.png"
+            src="/drinkin-v4/hero-phones.png"
             width="1280"
             height="620"
             alt="DrinkIn on three phones: a table order, the bottle menu with happy hour, and an order being prepared for table 7."
@@ -258,7 +258,7 @@ export default function App() {
           </div>
           <div className="v4-panel">
             <div className="v4-ph">
-              <b>Your nightclub</b>
+              <b>Nightclub</b>
               <span>Tonight</span>
             </div>
             <div className="v4-pg">
@@ -321,7 +321,11 @@ export default function App() {
       <section className="look lit" id="your-look">
         <div className="look-panel">
           <div>
-            <h2>A neutral base, your accent</h2>
+            <h2>
+              A neutral base,
+              <br />
+              your brand essence
+            </h2>
             <p className="section-lead">DrinkIn starts in black and white, so every bar can add its own accent color and feel at home in its own venue.</p>
           </div>
           <div className="swatches">
