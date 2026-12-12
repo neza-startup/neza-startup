@@ -121,9 +121,9 @@ const BAR_POINTS = [
 ]
 
 const ORDERS = [
-  { table: 'Table 7', detail: '1× Bacardí Blanco · 2 mixers', status: 'NEW', fresh: true },
-  { table: 'Table 3', detail: '1× Maestro Dobel Diamante', status: 'PREPARING', fresh: false },
-  { table: 'Table 12', detail: '2× Smirnoff', status: 'PREPARING', fresh: false },
+  { table: 'Table 7', detail: '1× Bacardí Blanco · 2 mixers', status: 'New' },
+  { table: 'Table 3', detail: '1× Maestro Dobel Diamante', status: 'Preparing' },
+  { table: 'Table 12', detail: '2× Smirnoff', status: 'Preparing' },
 ]
 
 const CHART = [30, 42, 38, 55, 70, 92, 80, 60, 35]
@@ -238,7 +238,7 @@ export default function App() {
         </div>
       </section>
 
-      <section className="v4-run" id="bar-night">
+      <section className="v4-run lit" id="bar-night">
         <div className="v4-run-grid">
           <div>
             <h2>
@@ -256,40 +256,44 @@ export default function App() {
               ))}
             </ul>
           </div>
-          <div className="v4-panel">
-            <div className="v4-pg">
-              <div className="v4-box">
+          <div className="dashboard">
+            <div className="dashboard-head">
+              <strong>Alice · Bar</strong>
+              <span>Tonight</span>
+            </div>
+            <div className="dashboard-grid">
+              <div className="dashboard-box">
                 <h4>Live orders</h4>
                 {ORDERS.map((order) => (
-                  <div className="v4-order" key={order.table}>
+                  <div className="order-row" key={order.table}>
                     <div>
                       <b>{order.table}</b>
                       <small>{order.detail}</small>
                     </div>
-                    <span className={order.fresh ? 'v4-st new' : 'v4-st'}>{order.status}</span>
+                    <span className={order.status === 'New' ? 'status is-new' : 'status'}>{order.status}</span>
                   </div>
                 ))}
               </div>
-              <div className="v4-box">
+              <div className="dashboard-box">
                 <h4>Promos & happy hours</h4>
-                <div className="v4-promo on">
+                <div className="promo-card">
                   <b>Happy hour · 2×1 rum bottles</b>
                   <small>Until 11 PM · Active</small>
                 </div>
-                <div className="v4-promo">
+                <div className="promo-card is-off">
                   <b>Friday welcome promo</b>
                   <small>Scheduled</small>
                 </div>
               </div>
             </div>
-            <div className="v4-box">
-              <h4>Sales tonight · example</h4>
-              <div className="v4-chart">
+            <div className="dashboard-box">
+              <h4>Sales dashboard · illustrative</h4>
+              <div className="chart">
                 {CHART.map((height, index) => (
-                  <i key={`${index}-${height}`} className={height >= 80 ? 'hi' : undefined} style={{ height: `${height}%` }} />
+                  <i key={`${index}-${height}`} className={height >= 80 ? 'is-hi' : undefined} style={{ height: `${height}%` }} />
                 ))}
               </div>
-              <div className="v4-cx">
+              <div className="chart-axis">
                 <span>9 PM</span>
                 <span>11 PM</span>
                 <span>1 AM</span>
