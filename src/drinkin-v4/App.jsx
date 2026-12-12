@@ -132,8 +132,8 @@ const SWATCHES = [
   { name: 'Gold champagne', color: '#c9a961', ink: '#000' },
   { name: 'Wine', color: '#8e2436', ink: '#fff' },
   { name: 'Mojito', color: '#157a5b', ink: '#fff' },
-  { name: 'Midnight blue', color: '#2f4a8a', ink: '#fff' },
-  { name: 'Purple', color: '#6b3fa0', ink: '#fff' },
+  { name: 'Azulito', color: '#2f4a8a', ink: '#fff' },
+  { name: 'Tinto', color: '#6b3fa0', ink: '#fff' },
   { name: 'Tequila', color: '#c0c0c0', ink: '#000' },
 ]
 
