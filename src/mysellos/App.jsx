@@ -244,6 +244,10 @@ function App() {
             <span className="brand-neza">Neza</span>
           </a>
           <p>
+            Cuernavaca
+            <span aria-hidden="true"> · </span>
+            CDMX
+            <span aria-hidden="true"> · </span>
             <a href="https://www.nezastartup.com">nezastartup.com</a>
             <span aria-hidden="true"> · </span>
             <a href="https://www.instagram.com/neza.startup/">@neza.startup</a>
