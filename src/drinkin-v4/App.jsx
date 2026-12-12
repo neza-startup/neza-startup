@@ -236,7 +236,7 @@ export default function App() {
             <CheckList items={GUEST_ITEMS} />
           </article>
           <article className="audience-card is-light">
-            <p className="eyebrow">For bars</p>
+            <p className="eyebrow">For nightclubs</p>
             <h2>Sell more on busy nights.</h2>
             <CheckList items={BAR_ITEMS} />
           </article>
