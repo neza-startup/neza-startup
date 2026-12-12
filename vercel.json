@@ -21,6 +21,26 @@
       "destination": "/mysellos.html"
     },
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "drinkin.nezastartup.com" }],
+      "destination": "/drinkin-v4.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.drinkin.nezastartup.com" }],
+      "destination": "/drinkin-v4.html"
+    },
+    {
+      "source": "/:path((?!assets/|api/|drinkin/).*)",
+      "has": [{ "type": "host", "value": "drinkin.nezastartup.com" }],
+      "destination": "/drinkin-v4.html"
+    },
+    {
+      "source": "/:path((?!assets/|api/|drinkin/).*)",
+      "has": [{ "type": "host", "value": "www.drinkin.nezastartup.com" }],
+      "destination": "/drinkin-v4.html"
+    },
+    {
       "source": "/api/(.*)",
       "destination": "https://neza-startup-backend.vercel.app/api/$1"
     },

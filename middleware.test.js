@@ -1,6 +1,13 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import middleware, { mysellosHiddenOnMainSite, mysellosRewritePath } from './middleware.js'
+import middleware, {
+  drinkinHiddenOnMainSite,
+  drinkinRewritePath,
+  drinkinV4Hidden,
+  drinkinV4RewritePath,
+  mysellosHiddenOnMainSite,
+  mysellosRewritePath,
+} from './middleware.js'
 
 const MAIN_HOSTS = [
   'www.nezastartup.com',
@@ -66,4 +73,132 @@ test('the subdomain still rewrites to the landing', () => {
   }))
   assert.equal(file.headers.get('x-middleware-next'), '1')
   assert.equal(file.headers.get('x-middleware-rewrite'), null)
+})
+
+test('drinkin host serves the landing and leaves other hosts alone', () => {
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com:443', '/index.html'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin/'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin.html'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin-v4'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin-v4/'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('www.drinkin.nezastartup.com', '/menu'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('nezastartup.com', '/'), null)
+  assert.equal(drinkinRewritePath('www.nezastartup.com', '/link-in-bio'), null)
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/assets/app.js'), null)
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/api/contact'), null)
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin/og.png'), null)
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/favicon.svg'), null)
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin-v4.html'), null)
+  assert.equal(drinkinRewritePath('mysellos.nezastartup.com', '/'), null)
+  assert.equal(mysellosRewritePath('drinkin.nezastartup.com', '/'), null)
+})
+
+test('main-site hosts hide /drinkin and preview hosts expose it', () => {
+  for (const host of MAIN_HOSTS) {
+    if (host.endsWith('.vercel.app')) {
+      assert.equal(drinkinHiddenOnMainSite(host, '/drinkin'), false)
+      assert.equal(drinkinHiddenOnMainSite(host, '/drinkin.html'), false)
+      assert.equal(drinkinRewritePath(host, '/drinkin'), '/drinkin.html')
+      assert.equal(drinkinRewritePath(host, '/drinkin/'), '/drinkin.html')
+      assert.equal(drinkinRewritePath(host, '/drinkin.html'), null)
+      assert.equal(drinkinRewritePath(host, '/'), null)
+    } else {
+      assert.equal(drinkinHiddenOnMainSite(host, '/drinkin'), true)
+      assert.equal(drinkinHiddenOnMainSite(`${host}:443`, '/drinkin.html'), true)
+      assert.equal(drinkinHiddenOnMainSite(host, '/drinkin/'), true)
+      assert.equal(drinkinRewritePath(host, '/drinkin'), null)
+      assert.equal(drinkinRewritePath(host, '/drinkin.html'), null)
+    }
+    assert.equal(drinkinHiddenOnMainSite(host, '/'), false)
+    assert.equal(drinkinHiddenOnMainSite(host, '/drinkin/og.png'), false)
+  }
+  assert.equal(drinkinHiddenOnMainSite('drinkin.nezastartup.com', '/drinkin'), false)
+  assert.equal(drinkinHiddenOnMainSite('www.drinkin.nezastartup.com', '/'), false)
+})
+
+test('main hosts 404 /drinkin without redirecting, preview hosts serve the page', () => {
+  for (const host of ['www.nezastartup.com', 'nezastartup.com']) {
+    for (const path of ['/drinkin', '/drinkin/', '/drinkin.html']) {
+      const response = middleware(new Request(`https://${host}${path}?ref=nav`, { headers: { host } }))
+      assert.equal(response.status, 404, `${host} ${path}`)
+      assert.equal(response.headers.get('location'), null)
+      const target = response.headers.get('x-middleware-rewrite')
+      assert.equal(new URL(target).pathname, '/index.html')
+    }
+  }
+
+  const preview = middleware(new Request('https://neza-startup-git-develop.vercel.app/drinkin', {
+    headers: { host: 'neza-startup-git-develop.vercel.app' },
+  }))
+  assert.equal(preview.status, 200)
+  assert.equal(preview.headers.get('location'), null)
+  assert.equal(preview.headers.get('x-middleware-rewrite'), '/drinkin.html')
+
+  const previewFile = middleware(new Request('https://neza-startup-git-develop.vercel.app/drinkin.html', {
+    headers: { host: 'neza-startup-git-develop.vercel.app' },
+  }))
+  assert.equal(previewFile.headers.get('x-middleware-next'), '1')
+
+  const live = middleware(new Request('https://drinkin.nezastartup.com/?ref=nav', {
+    headers: { host: 'drinkin.nezastartup.com' },
+  }))
+  assert.equal(live.status, 200)
+  assert.equal(live.headers.get('location'), null)
+  assert.equal(live.headers.get('x-middleware-rewrite'), '/drinkin-v4.html')
+})
+
+test('drinkin v4 is the drinkin host landing and stays hidden on the main site', () => {
+  const hiddenHosts = [
+    'nezastartup.com',
+    'www.nezastartup.com',
+  ]
+  for (const host of hiddenHosts) {
+    for (const path of ['/drinkin-v4', '/drinkin-v4/', '/drinkin-v4.html']) {
+      assert.equal(drinkinV4Hidden(host, path), true)
+      assert.equal(drinkinV4RewritePath(host, path), null)
+      assert.equal(drinkinRewritePath(host, path), null)
+      const response = middleware(new Request(`https://${host}${path}`, { headers: { host } }))
+      assert.equal(response.status, 404, `${host} ${path}`)
+      assert.equal(response.headers.get('location'), null)
+      assert.equal(new URL(response.headers.get('x-middleware-rewrite')).pathname, '/index.html')
+    }
+  }
+
+  for (const host of ['drinkin.nezastartup.com', 'www.drinkin.nezastartup.com']) {
+    for (const path of ['/drinkin-v4', '/drinkin-v4/']) {
+      assert.equal(drinkinV4Hidden(host, path), false)
+      assert.equal(drinkinRewritePath(host, path), '/drinkin-v4.html')
+      const response = middleware(new Request(`https://${host}${path}`, { headers: { host } }))
+      assert.equal(response.status, 200, `${host} ${path}`)
+      assert.equal(response.headers.get('location'), null)
+      assert.equal(response.headers.get('x-middleware-rewrite'), '/drinkin-v4.html')
+    }
+    assert.equal(drinkinV4Hidden(host, '/drinkin-v4.html'), false)
+    const file = middleware(new Request(`https://${host}/drinkin-v4.html`, { headers: { host } }))
+    assert.equal(file.headers.get('x-middleware-next'), '1')
+    assert.equal(file.headers.get('x-middleware-rewrite'), null)
+  }
+
+  const previewHost = 'neza-startup-git-develop.vercel.app'
+  assert.equal(drinkinV4RewritePath(previewHost, '/drinkin-v4'), '/drinkin-v4.html')
+  assert.equal(drinkinV4RewritePath(previewHost, '/drinkin-v4/'), '/drinkin-v4.html')
+  assert.equal(drinkinV4RewritePath(previewHost, '/drinkin-v4.html'), null)
+  assert.equal(drinkinV4Hidden(previewHost, '/drinkin-v4'), false)
+  const preview = middleware(new Request(`https://${previewHost}/drinkin-v4`, { headers: { host: previewHost } }))
+  assert.equal(preview.status, 200)
+  assert.equal(preview.headers.get('location'), null)
+  assert.equal(preview.headers.get('x-middleware-rewrite'), '/drinkin-v4.html')
+
+  const root = middleware(new Request('https://drinkin.nezastartup.com/', {
+    headers: { host: 'drinkin.nezastartup.com' },
+  }))
+  assert.equal(root.headers.get('x-middleware-rewrite'), '/drinkin-v4.html')
+
+  const mainRoot = middleware(new Request('https://www.nezastartup.com/', {
+    headers: { host: 'www.nezastartup.com' },
+  }))
+  assert.equal(mainRoot.headers.get('x-middleware-rewrite'), null)
+  assert.equal(mainRoot.headers.get('x-middleware-next'), '1')
 })

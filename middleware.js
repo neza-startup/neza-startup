@@ -11,6 +11,23 @@ const HIDDEN_PATHS = new Set([
   '/mysellos.html',
 ])
 
+const DRINKIN_HOSTS = new Set([
+  'drinkin.nezastartup.com',
+  'www.drinkin.nezastartup.com',
+])
+
+const DRINKIN_PATHS = new Set([
+  '/drinkin',
+  '/drinkin/',
+  '/drinkin.html',
+])
+
+const DRINKIN_V4_PATHS = new Set([
+  '/drinkin-v4',
+  '/drinkin-v4/',
+  '/drinkin-v4.html',
+])
+
 function hostnameOf(host) {
   return String(host || '')
     .split(':')[0]
@@ -34,6 +51,42 @@ export function mysellosRewritePath(host, pathname) {
   return '/mysellos.html'
 }
 
+export function drinkinHiddenOnMainSite(host, pathname) {
+  const hostname = hostnameOf(host)
+  if (DRINKIN_HOSTS.has(hostname)) return false
+  if (hostname.endsWith('.vercel.app')) return false
+  return DRINKIN_PATHS.has(pathname)
+}
+
+export function drinkinRewritePath(host, pathname) {
+  const hostname = hostnameOf(host)
+  if (DRINKIN_HOSTS.has(hostname)) {
+    if (pathname.startsWith('/assets/') || pathname.startsWith('/api/')) return null
+    if (pathname.startsWith('/drinkin/') && pathname !== '/drinkin/') return null
+    if (pathname === '/drinkin-v4.html') return null
+    if (pathname.includes('.') && !pathname.endsWith('.html')) return null
+    return '/drinkin-v4.html'
+  }
+  if (hostname.endsWith('.vercel.app') && (pathname === '/drinkin' || pathname === '/drinkin/')) {
+    return '/drinkin.html'
+  }
+  return null
+}
+
+export function drinkinV4Hidden(host, pathname) {
+  if (!DRINKIN_V4_PATHS.has(pathname)) return false
+  const hostname = hostnameOf(host)
+  if (DRINKIN_HOSTS.has(hostname)) return false
+  if (hostname.endsWith('.vercel.app')) return false
+  return true
+}
+
+export function drinkinV4RewritePath(host, pathname) {
+  if (!hostnameOf(host).endsWith('.vercel.app')) return null
+  if (pathname === '/drinkin-v4' || pathname === '/drinkin-v4/') return '/drinkin-v4.html'
+  return null
+}
+
 export const config = {
   matcher: [
     '/mysellos',
@@ -55,11 +108,15 @@ export default function middleware(request) {
     const url = new URL(request.url)
     const host = request.headers.get('host')
     if (mysellosHiddenOnMainSite(host, url.pathname)) return notFound(request)
+    if (drinkinHiddenOnMainSite(host, url.pathname)) return notFound(request)
+    if (drinkinV4Hidden(host, url.pathname)) return notFound(request)
     const destination = mysellosRewritePath(host, url.pathname)
+      || drinkinRewritePath(host, url.pathname)
+      || drinkinV4RewritePath(host, url.pathname)
     if (!destination) return next()
     return rewrite(destination)
   } catch (error) {
-    console.error(`mysellos middleware failed (${error?.name || 'Error'})`)
+    console.error(`landing middleware failed (${error?.name || 'Error'})`)
     return next()
   }
 }
