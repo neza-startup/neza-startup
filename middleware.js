@@ -5,13 +5,7 @@ const MYSELLOS_HOSTS = new Set([
   'www.mysellos.nezastartup.com',
 ])
 
-const MAIN_SITE_HOSTS = new Set([
-  'www.nezastartup.com',
-  'nezastartup.com',
-  'neza-startup.vercel.app',
-])
-
-const MAIN_SITE_HIDDEN_PATHS = new Set([
+const HIDDEN_PATHS = new Set([
   '/mysellos',
   '/mysellos/',
   '/mysellos.html',
@@ -26,7 +20,8 @@ function hostnameOf(host) {
 
 export function mysellosHiddenOnMainSite(host, pathname) {
   const hostname = hostnameOf(host)
-  return MAIN_SITE_HOSTS.has(hostname) && MAIN_SITE_HIDDEN_PATHS.has(pathname)
+  if (MYSELLOS_HOSTS.has(hostname)) return false
+  return HIDDEN_PATHS.has(pathname)
 }
 
 export function mysellosRewritePath(host, pathname) {
@@ -48,13 +43,10 @@ export const config = {
   ],
 }
 
-function notFound() {
-  return new Response('Not Found', {
+function notFound(request) {
+  return rewrite(new URL('/index.html', request.url), {
     status: 404,
-    headers: {
-      'content-type': 'text/plain; charset=utf-8',
-      'cache-control': 'no-store',
-    },
+    headers: { 'cache-control': 'no-store' },
   })
 }
 
@@ -62,7 +54,7 @@ export default function middleware(request) {
   try {
     const url = new URL(request.url)
     const host = request.headers.get('host')
-    if (mysellosHiddenOnMainSite(host, url.pathname)) return notFound()
+    if (mysellosHiddenOnMainSite(host, url.pathname)) return notFound(request)
     const destination = mysellosRewritePath(host, url.pathname)
     if (!destination) return next()
     return rewrite(destination)
