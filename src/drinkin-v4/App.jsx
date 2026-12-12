@@ -129,7 +129,7 @@ const ORDERS = [
 const CHART = [30, 42, 38, 55, 70, 92, 80, 60, 35]
 
 const SWATCHES = [
-  { name: 'Gold', color: '#c9a961', ink: '#000' },
+  { name: 'Gold champagne', color: '#C9A96E', ink: '#000' },
   { name: 'Wine', color: '#8e2436', ink: '#fff' },
   { name: 'Emerald', color: '#157a5b', ink: '#fff' },
   { name: 'Midnight blue', color: '#2f4a8a', ink: '#fff' },
