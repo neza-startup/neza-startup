@@ -1,8 +1,10 @@
 import { faAngleRight, faStar } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { Link } from "react-router-dom";
 import styles from "../styles/LastCTA.module.css";
 
 const LastCTA = () => {
+
   return (
     <section className={styles.lastCTA} id='lastcta'>
       <header className={styles.lastCTAHeader}>
@@ -12,8 +14,11 @@ const LastCTA = () => {
 
       <div className={styles.lastCTAContainer}>
         {/* <a href="/services" className={styles.servicesButton}>Explore Our Services</a> */}
-        <a href="#contact" className={styles.contactButton}>Contact Us Now<FontAwesomeIcon icon={faAngleRight} className={styles.icon} /></a>
-        <a href="/form" className={styles.servicesButton}>Get custom price <FontAwesomeIcon icon={faStar} /></a>
+        <a href="/#contact" className={styles.contactButton}>
+          Contact Us Now
+          <FontAwesomeIcon icon={faAngleRight} className={styles.icon} />
+        </a>
+        <Link to="/form" className={styles.servicesButton}>Get custom price <FontAwesomeIcon icon={faStar} /></Link>
       </div>
     </section>
   );

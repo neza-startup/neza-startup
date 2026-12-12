@@ -1,6 +1,7 @@
 import { /* faArrowDown, faAngleRight, faCode */ faChevronDown, faChevronUp, faCircleCheck, faDashboard, faGlobe, faInfoCircle, faLaptop, faMobile, faRobot, faStar } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import styles from '../styles/Pricing.module.css';
 
 const Pricing = () => {
@@ -180,13 +181,15 @@ const Pricing = () => {
               <FontAwesomeIcon icon={faStar} className={styles.starIcon} />
               {
                 plan.cta && (
-                  <a href="/form" className={styles.ctaButton}>View All Plans &rarr;</a>
+                  <Link to="/form" className={styles.ctaButton}>View All Plans &rarr;</Link>
                 )
               }
             </div>
           ))
         }
       </div>
+
+      {/* <span>No sure what service are you looking for? <a href="#contact">Contact us</a> for a free meeting consultation.</span> */}
 
       <span className={styles.disclaimer}><FontAwesomeIcon icon={faInfoCircle} /> * Price and delivery time may vary based on project complexity and requirements. We offer flexible payment options, free consultations and free trials (subject to availability and approbation, terms and conditions apply).</span>
     </section >
