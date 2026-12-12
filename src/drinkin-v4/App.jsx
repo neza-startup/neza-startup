@@ -159,7 +159,7 @@ export default function App() {
           <span className="brand-neza">Neza</span>
           <span className="brand-rule" aria-hidden="true" />
           <span className="brand-product">
-            <MartiniIcon />
+            <MartiniIcon size={20} />
             <span>DrinkIn</span>
           </span>
         </a>
