@@ -192,7 +192,7 @@ export default function App() {
         </div>
       </section>
 
-      <section className="how" id="how-it-works">
+      <section className="how lit" id="how-it-works">
         <h2>Three taps to your table.</h2>
         <p className="how-lead">Guests order from the table they are already sitting at. Nothing to install.</p>
         <div className="how-grid">
@@ -304,7 +304,7 @@ export default function App() {
         </div>
       </section>
 
-      <section className="benefits" id="bars">
+      <section className="benefits lit" id="bars">
         <h2>Built for your bar</h2>
         <p className="benefits-sub">Everything your team needs, in one place.</p>
         <div className="benefit-grid">
