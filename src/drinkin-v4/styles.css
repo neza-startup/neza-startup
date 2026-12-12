@@ -782,7 +782,7 @@ ul {
 .features h2,
 .night h2,
 .look h2 {
-  margin-top: 16px;
+  margin-top: 0;
   max-width: 720px;
   font-size: 48px;
   font-weight: 700;

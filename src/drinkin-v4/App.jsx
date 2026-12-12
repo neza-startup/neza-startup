@@ -111,10 +111,6 @@ const BAR_POINTS = [
     body: 'Incoming orders by table, with their status, so staff know what to prepare and where to take it.',
   },
   {
-    title: 'Bar admin',
-    body: 'Manage the menu, prices and stock from one admin panel.',
-  },
-  {
     title: 'Promos & happy hours',
     body: 'Schedule happy hours and promotions, like 2×1 on rum bottles, and show them to guests right in the menu.',
     priority: true,
@@ -230,7 +226,6 @@ export default function App() {
       </section>
 
       <section className="features lit" id="guest-features">
-        <p className="eyebrow">For guests</p>
         <h2>A smoother night at the table</h2>
         <p className="section-lead">Everything a guest needs, from the first scan to the receipt.</p>
         <div className="feature-grid">
@@ -247,9 +242,8 @@ export default function App() {
       <section className="night lit" id="bar-night">
         <div className="night-grid">
           <div>
-            <p className="eyebrow">For bars & owners</p>
             <h2>Run the night from one place</h2>
-            <p className="section-lead">Orders arrive at the bar with the table number, and owners keep control of the menu, stock and promotions.</p>
+            <p className="section-lead">Orders arrive at the bar with the table number, and owners manage the menu, prices, stock and promos from one admin panel.</p>
             <div className="night-points">
               {BAR_POINTS.map((point) => (
                 <div key={point.title}>
@@ -327,7 +321,6 @@ export default function App() {
       <section className="look lit" id="your-look">
         <div className="look-panel">
           <div>
-            <p className="eyebrow">Your bar, your look</p>
             <h2>A neutral base, your accent</h2>
             <p className="section-lead">DrinkIn starts in black and white, so every bar can add its own accent color and feel at home in its own venue.</p>
           </div>
