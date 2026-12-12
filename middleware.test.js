@@ -76,18 +76,21 @@ test('the subdomain still rewrites to the landing', () => {
 })
 
 test('drinkin host serves the landing and leaves other hosts alone', () => {
-  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/'), '/drinkin.html')
-  assert.equal(drinkinRewritePath('drinkin.nezastartup.com:443', '/index.html'), '/drinkin.html')
-  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin'), '/drinkin.html')
-  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin/'), '/drinkin.html')
-  assert.equal(drinkinRewritePath('www.drinkin.nezastartup.com', '/menu'), '/drinkin.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com:443', '/index.html'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin/'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin.html'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin-v4'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin-v4/'), '/drinkin-v4.html')
+  assert.equal(drinkinRewritePath('www.drinkin.nezastartup.com', '/menu'), '/drinkin-v4.html')
   assert.equal(drinkinRewritePath('nezastartup.com', '/'), null)
   assert.equal(drinkinRewritePath('www.nezastartup.com', '/link-in-bio'), null)
   assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/assets/app.js'), null)
   assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/api/contact'), null)
   assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin/og.png'), null)
   assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/favicon.svg'), null)
-  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin.html'), null)
+  assert.equal(drinkinRewritePath('drinkin.nezastartup.com', '/drinkin-v4.html'), null)
   assert.equal(drinkinRewritePath('mysellos.nezastartup.com', '/'), null)
   assert.equal(mysellosRewritePath('drinkin.nezastartup.com', '/'), null)
 })
@@ -142,15 +145,14 @@ test('main hosts 404 /drinkin without redirecting, preview hosts serve the page'
     headers: { host: 'drinkin.nezastartup.com' },
   }))
   assert.equal(live.status, 200)
-  assert.equal(live.headers.get('x-middleware-rewrite'), '/drinkin.html')
+  assert.equal(live.headers.get('location'), null)
+  assert.equal(live.headers.get('x-middleware-rewrite'), '/drinkin-v4.html')
 })
 
-test('drinkin v4 is only served on vercel preview hosts', () => {
+test('drinkin v4 is the drinkin host landing and stays hidden on the main site', () => {
   const hiddenHosts = [
     'nezastartup.com',
     'www.nezastartup.com',
-    'drinkin.nezastartup.com',
-    'www.drinkin.nezastartup.com',
   ]
   for (const host of hiddenHosts) {
     for (const path of ['/drinkin-v4', '/drinkin-v4/', '/drinkin-v4.html']) {
@@ -164,6 +166,21 @@ test('drinkin v4 is only served on vercel preview hosts', () => {
     }
   }
 
+  for (const host of ['drinkin.nezastartup.com', 'www.drinkin.nezastartup.com']) {
+    for (const path of ['/drinkin-v4', '/drinkin-v4/']) {
+      assert.equal(drinkinV4Hidden(host, path), false)
+      assert.equal(drinkinRewritePath(host, path), '/drinkin-v4.html')
+      const response = middleware(new Request(`https://${host}${path}`, { headers: { host } }))
+      assert.equal(response.status, 200, `${host} ${path}`)
+      assert.equal(response.headers.get('location'), null)
+      assert.equal(response.headers.get('x-middleware-rewrite'), '/drinkin-v4.html')
+    }
+    assert.equal(drinkinV4Hidden(host, '/drinkin-v4.html'), false)
+    const file = middleware(new Request(`https://${host}/drinkin-v4.html`, { headers: { host } }))
+    assert.equal(file.headers.get('x-middleware-next'), '1')
+    assert.equal(file.headers.get('x-middleware-rewrite'), null)
+  }
+
   const previewHost = 'neza-startup-git-develop.vercel.app'
   assert.equal(drinkinV4RewritePath(previewHost, '/drinkin-v4'), '/drinkin-v4.html')
   assert.equal(drinkinV4RewritePath(previewHost, '/drinkin-v4/'), '/drinkin-v4.html')
@@ -174,8 +191,14 @@ test('drinkin v4 is only served on vercel preview hosts', () => {
   assert.equal(preview.headers.get('location'), null)
   assert.equal(preview.headers.get('x-middleware-rewrite'), '/drinkin-v4.html')
 
-  const stillV3 = middleware(new Request('https://drinkin.nezastartup.com/', {
+  const root = middleware(new Request('https://drinkin.nezastartup.com/', {
     headers: { host: 'drinkin.nezastartup.com' },
   }))
-  assert.equal(stillV3.headers.get('x-middleware-rewrite'), '/drinkin.html')
+  assert.equal(root.headers.get('x-middleware-rewrite'), '/drinkin-v4.html')
+
+  const mainRoot = middleware(new Request('https://www.nezastartup.com/', {
+    headers: { host: 'www.nezastartup.com' },
+  }))
+  assert.equal(mainRoot.headers.get('x-middleware-rewrite'), null)
+  assert.equal(mainRoot.headers.get('x-middleware-next'), '1')
 })

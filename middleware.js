@@ -61,12 +61,11 @@ export function drinkinHiddenOnMainSite(host, pathname) {
 export function drinkinRewritePath(host, pathname) {
   const hostname = hostnameOf(host)
   if (DRINKIN_HOSTS.has(hostname)) {
-    if (DRINKIN_V4_PATHS.has(pathname)) return null
     if (pathname.startsWith('/assets/') || pathname.startsWith('/api/')) return null
     if (pathname.startsWith('/drinkin/') && pathname !== '/drinkin/') return null
-    if (pathname === '/drinkin.html') return null
+    if (pathname === '/drinkin-v4.html') return null
     if (pathname.includes('.') && !pathname.endsWith('.html')) return null
-    return '/drinkin.html'
+    return '/drinkin-v4.html'
   }
   if (hostname.endsWith('.vercel.app') && (pathname === '/drinkin' || pathname === '/drinkin/')) {
     return '/drinkin.html'
@@ -76,7 +75,10 @@ export function drinkinRewritePath(host, pathname) {
 
 export function drinkinV4Hidden(host, pathname) {
   if (!DRINKIN_V4_PATHS.has(pathname)) return false
-  return !hostnameOf(host).endsWith('.vercel.app')
+  const hostname = hostnameOf(host)
+  if (DRINKIN_HOSTS.has(hostname)) return false
+  if (hostname.endsWith('.vercel.app')) return false
+  return true
 }
 
 export function drinkinV4RewritePath(host, pathname) {
