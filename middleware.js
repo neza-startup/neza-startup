@@ -22,6 +22,12 @@ const DRINKIN_PATHS = new Set([
   '/drinkin.html',
 ])
 
+const DRINKIN_V4_PATHS = new Set([
+  '/drinkin-v4',
+  '/drinkin-v4/',
+  '/drinkin-v4.html',
+])
+
 function hostnameOf(host) {
   return String(host || '')
     .split(':')[0]
@@ -55,6 +61,7 @@ export function drinkinHiddenOnMainSite(host, pathname) {
 export function drinkinRewritePath(host, pathname) {
   const hostname = hostnameOf(host)
   if (DRINKIN_HOSTS.has(hostname)) {
+    if (DRINKIN_V4_PATHS.has(pathname)) return null
     if (pathname.startsWith('/assets/') || pathname.startsWith('/api/')) return null
     if (pathname.startsWith('/drinkin/') && pathname !== '/drinkin/') return null
     if (pathname === '/drinkin.html') return null
@@ -64,6 +71,17 @@ export function drinkinRewritePath(host, pathname) {
   if (hostname.endsWith('.vercel.app') && (pathname === '/drinkin' || pathname === '/drinkin/')) {
     return '/drinkin.html'
   }
+  return null
+}
+
+export function drinkinV4Hidden(host, pathname) {
+  if (!DRINKIN_V4_PATHS.has(pathname)) return false
+  return !hostnameOf(host).endsWith('.vercel.app')
+}
+
+export function drinkinV4RewritePath(host, pathname) {
+  if (!hostnameOf(host).endsWith('.vercel.app')) return null
+  if (pathname === '/drinkin-v4' || pathname === '/drinkin-v4/') return '/drinkin-v4.html'
   return null
 }
 
@@ -89,7 +107,10 @@ export default function middleware(request) {
     const host = request.headers.get('host')
     if (mysellosHiddenOnMainSite(host, url.pathname)) return notFound(request)
     if (drinkinHiddenOnMainSite(host, url.pathname)) return notFound(request)
-    const destination = mysellosRewritePath(host, url.pathname) || drinkinRewritePath(host, url.pathname)
+    if (drinkinV4Hidden(host, url.pathname)) return notFound(request)
+    const destination = mysellosRewritePath(host, url.pathname)
+      || drinkinRewritePath(host, url.pathname)
+      || drinkinV4RewritePath(host, url.pathname)
     if (!destination) return next()
     return rewrite(destination)
   } catch (error) {
