@@ -321,7 +321,11 @@ export default function App() {
       <section className="look lit" id="your-look">
         <div className="look-panel">
           <div>
-            <h2>A neutral base, your essence</h2>
+            <h2>
+              A neutral base,
+              <br />
+              your brand essence
+            </h2>
             <p className="section-lead">DrinkIn starts in black and white, so every bar can add its own accent color and feel at home in its own venue.</p>
           </div>
           <div className="swatches">
