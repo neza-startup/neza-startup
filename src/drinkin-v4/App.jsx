@@ -129,7 +129,7 @@ const ORDERS = [
 const CHART = [30, 42, 38, 55, 70, 92, 80, 60, 35]
 
 const SWATCHES = [
-  { name: 'Gold champagne', color: '#c9a961', ink: '#000' },
+  { name: 'Champagne', color: '#c9a961', ink: '#000' },
   { name: 'Wine', color: '#8e2436', ink: '#fff' },
   { name: 'Mojito', color: '#157a5b', ink: '#fff' },
   { name: 'Azulito', color: '#2f4a8a', ink: '#fff' },
@@ -187,7 +187,7 @@ export default function App() {
             src="/drinkin-v4/hero-phones.png"
             width="1280"
             height="620"
-            alt="DrinkIn on three phones: a table order, the bottle menu with happy hour, and an order being prepared for table 7."
+            alt="DrinkIn on three phones: order summary, bottle menu and order status at Nightclub"
           />
         </div>
       </section>

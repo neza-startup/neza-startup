@@ -51,6 +51,7 @@
 }
 
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -58,6 +59,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: clip;
   background: var(--black);
   color: var(--white);
   font-family: Pretendard, Inter, system-ui, sans-serif;
@@ -817,6 +819,7 @@ ul {
 
 .lit {
   position: relative;
+  overflow: clip;
 }
 
 .lit::before {
