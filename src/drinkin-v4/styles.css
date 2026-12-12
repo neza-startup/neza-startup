@@ -223,11 +223,36 @@ ul {
 }
 
 .hero {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   padding: 80px var(--gutter) 0;
   text-align: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  top: -80px;
+  left: 50%;
+  width: min(920px, 70%);
+  height: 560px;
+  transform: translateX(-50%);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.055) 28%,
+    rgba(255, 255, 255, 0.02) 52%,
+    transparent 72%
+  );
+  pointer-events: none;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
 }
 
 .pill {
