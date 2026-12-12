@@ -839,8 +839,8 @@ ul {
 
 /* Same light as .lit. Only the placement changes. */
 .how.lit::before {
-  top: 310px;
-  left: 3.5%;
+  top: 70px;
+  left: 86%;
   transform: translateX(-50%);
 }
 
@@ -852,8 +852,8 @@ ul {
 
 @media (max-width: 860px) {
   .how.lit::before {
-    top: 350px;
-    left: 0;
+    top: 140px;
+    left: 94%;
   }
 
   .benefits.lit::before {
