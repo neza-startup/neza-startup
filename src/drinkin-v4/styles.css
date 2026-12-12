@@ -1262,8 +1262,10 @@ ul {
 
 .v4-panel {
   padding: 28px;
-  background: var(--card);
+  background: #080808;
+  border: 1px solid var(--surface);
   border-radius: 28px;
+  box-shadow: 0 0 80px rgba(255, 255, 255, 0.04);
 }
 
 .v4-ph {
@@ -1274,13 +1276,17 @@ ul {
 }
 
 .v4-ph b {
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
 }
 
 .v4-ph span {
-  color: var(--muted);
-  font-size: 14px;
+  color: #888;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 16px;
+  text-transform: uppercase;
 }
 
 .v4-pg {
@@ -1292,17 +1298,17 @@ ul {
 
 .v4-box {
   padding: 18px;
-  background: var(--black);
-  border: 1px solid var(--surface);
+  background: #111;
+  border: 1px solid #1d1d1d;
   border-radius: 20px;
 }
 
 .v4-box h4 {
   margin: 0 0 12px;
-  color: var(--muted);
+  color: #888;
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   line-height: 16px;
   text-transform: uppercase;
 }
@@ -1313,7 +1319,8 @@ ul {
   justify-content: space-between;
   gap: 10px;
   padding: 10px 0;
-  border-top: 1px solid var(--surface);
+  border-top: 1px solid #1d1d1d;
+  font-size: 14px;
 }
 
 .v4-order:first-of-type {
@@ -1328,19 +1335,23 @@ ul {
 }
 
 .v4-order small {
-  color: var(--muted);
-  font-size: 13px;
+  display: block;
+  margin-top: 2px;
+  color: #888;
+  font-size: 12px;
 }
 
 .v4-st {
   flex: none;
-  padding: 5px 10px;
-  border: 1px solid var(--border);
+  padding: 4px 9px;
+  border: 1px solid #444;
   border-radius: 999px;
-  color: var(--muted);
+  color: #ccc;
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
+  line-height: 14px;
+  text-transform: uppercase;
 }
 
 .v4-st.new {
@@ -1352,8 +1363,9 @@ ul {
 .v4-promo {
   margin-bottom: 10px;
   padding: 12px 14px;
-  background: var(--surface);
+  background: #f4f4f4;
   border-radius: 14px;
+  color: var(--black);
 }
 
 .v4-promo:last-child {
@@ -1368,11 +1380,23 @@ ul {
 .v4-promo b {
   display: block;
   font-size: 14px;
+  line-height: 18px;
 }
 
 .v4-promo small {
+  display: block;
+  margin-top: 4px;
+  color: #555;
   font-size: 12px;
-  opacity: 0.65;
+}
+
+.v4-promo:not(.on) {
+  background: #1a1a1a;
+  color: #bbb;
+}
+
+.v4-promo:not(.on) small {
+  color: #777;
 }
 
 .v4-chart {
@@ -1384,7 +1408,7 @@ ul {
 
 .v4-chart i {
   flex: 1;
-  background: var(--surface);
+  background: #2a2a2a;
   border-radius: 6px 6px 2px 2px;
 }
 
@@ -1396,7 +1420,7 @@ ul {
   display: flex;
   justify-content: space-between;
   margin-top: 10px;
-  color: var(--muted);
+  color: #666;
   font-size: 12px;
 }
 
