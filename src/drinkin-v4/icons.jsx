@@ -7,9 +7,11 @@ const common = {
   'aria-hidden': true,
 }
 
-export function MartiniIcon({ size = 24 }) {
+export function MartiniIcon({ size = 24, tight = false }) {
+  const viewBox = tight ? '3.5 0 17 24' : '0 0 24 24'
+  const width = tight ? (size * 17) / 24 : size
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" {...common}>
+    <svg width={width} height={size} viewBox={viewBox} {...common}>
       <path d="M8 22h8" />
       <path d="M12 11v11" />
       <path d="m19 3-7 8-7-8Z" />

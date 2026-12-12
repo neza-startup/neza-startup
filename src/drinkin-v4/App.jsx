@@ -154,9 +154,14 @@ export default function App() {
   return (
     <div className="page" id="top">
       <header className="nav">
-        <a className="logo" href="#top">
-          <MartiniIcon />
-          <span>DrinkIn</span>
+        <a className="logo brand-lockup" href="#top">
+          <img className="brand-star" src="/mysellos/figma/nav-star.svg" alt="" width="34" height="35" />
+          <span className="brand-neza">Neza</span>
+          <span className="brand-rule" aria-hidden="true" />
+          <span className="brand-product">
+            <MartiniIcon size={20} tight />
+            <span>DrinkIn</span>
+          </span>
         </a>
         <nav className="nav-links" aria-label="Sections">
           <a href="#guests">Guests</a>
