@@ -198,10 +198,6 @@ a {
   text-align: center;
 }
 
-.panel-copy .tag {
-  align-self: flex-start;
-}
-
 .hero {
   background: var(--tint);
   padding: 88px 0 40px;
