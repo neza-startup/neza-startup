@@ -574,7 +574,7 @@ export default function App() {
                   </div>
                   <div className="price-kit-price">
                     <p className="price-row">
-                      <span className="price-num price-num-lg">$799</span>
+                      <span className="price-num">$799</span>
                       <span className="price-mxn">MXN</span>
                     </p>
                     <p className="price-kit-note">Por separado, la tarjeta y el stand suman $898 MXN.</p>

@@ -1662,11 +1662,6 @@ a {
   color: var(--ink);
 }
 
-.price-num-lg {
-  font-size: 42px;
-  line-height: 51px;
-}
-
 .price-mxn {
   font-size: 16px;
   font-weight: 600;
@@ -2240,8 +2235,6 @@ a {
   .price-visual { height: 200px; }
 
   .price-num { font-size: 35px; line-height: 42px; }
-
-  .price-num-lg { font-size: 35px; line-height: 42px; }
 
   .price-btn,
   .price-kit-btn,
