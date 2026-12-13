@@ -40,13 +40,67 @@ const ROWS = [
 ]
 
 const USES = [
-  ['Restaurantes', 'En la mesa o en la caja: la reseña la dejan antes de irse.'],
-  ['Bares', 'Que se acuerden de ti con las luces prendidas: un toque y listo.'],
-  ['Cafés', 'En el mostrador, junto a la terminal, con el cliente ya contento.'],
-  ['Barberías', 'Cuando se ven el corte en el espejo es el mejor momento para pedirla.'],
-  ['Tiendas', 'En caja o en el aparador, sin presionar ni andar pidiendo.'],
-  ['Tours', 'Se la das al final del recorrido o la dejas en el punto de salida.'],
+  ['utensils', 'Restaurantes', 'En la mesa o en la caja: la reseña la dejan antes de irse.'],
+  ['martini', 'Bares', 'Que se acuerden de ti con las luces prendidas: un toque y listo.'],
+  ['coffee', 'Cafés', 'En el mostrador, junto a la terminal, con el cliente ya contento.'],
+  ['scissors', 'Barberías', 'Cuando se ven el corte en el espejo es el mejor momento para pedirla.'],
+  ['bag', 'Tiendas', 'En caja o en el aparador, sin presionar ni andar pidiendo.'],
+  ['pin', 'Tours', 'Se la das al final del recorrido o la dejas en el punto de salida.'],
 ]
+
+function UseIcon({ name }) {
+  const paths = {
+    utensils: (
+      <>
+        <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+        <path d="M7 2v20" />
+        <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+      </>
+    ),
+    martini: (
+      <>
+        <path d="M8 22h8" />
+        <path d="M12 11v11" />
+        <path d="m19 3-7 8-7-8Z" />
+      </>
+    ),
+    coffee: (
+      <>
+        <path d="M10 2v2" />
+        <path d="M14 2v2" />
+        <path d="M6 2v2" />
+        <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" />
+      </>
+    ),
+    scissors: (
+      <>
+        <circle cx="6" cy="6" r="3" />
+        <circle cx="6" cy="18" r="3" />
+        <path d="M8.12 8.12 12 12" />
+        <path d="M20 4 8.12 15.88" />
+        <path d="M14.8 14.8 20 20" />
+      </>
+    ),
+    bag: (
+      <>
+        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+        <path d="M3 6h18" />
+        <path d="M16 10a4 4 0 0 1-8 0" />
+      </>
+    ),
+    pin: (
+      <>
+        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+        <circle cx="12" cy="10" r="3" />
+      </>
+    ),
+  }
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {paths[name]}
+    </svg>
+  )
+}
 
 const FORMATS = [
   {
@@ -293,9 +347,9 @@ export default function App() {
               sub="Negocios locales donde pedir una reseña a tiempo hace toda la diferencia."
             />
             <div className="grid-3">
-              {USES.map(([title, body]) => (
+              {USES.map(([icon, title, body]) => (
                 <article className="usecase" key={title}>
-                  <span className="accent-bar" aria-hidden="true" />
+                  <span className="usecase-icon" aria-hidden="true"><UseIcon name={icon} /></span>
                   <h3>{title}</h3>
                   <p>{body}</p>
                 </article>

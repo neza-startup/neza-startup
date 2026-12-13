@@ -1029,11 +1029,22 @@ a {
   min-height: 154px;
 }
 
-.accent-bar {
-  width: 32px;
-  height: 4px;
-  border-radius: 2px;
-  background: var(--blue);
+.usecase-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(47, 107, 255, 0.1);
+  color: #2f6bff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.usecase-icon svg {
+  width: 22px;
+  height: 22px;
+  display: block;
 }
 
 .usecase h3 {
