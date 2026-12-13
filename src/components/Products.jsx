@@ -24,7 +24,7 @@ const Products = () => {
           <h3>{/* —  */}myReviews{/*  — */}</h3>
           <span>“Desk business banner maps”</span>
           <p>Create and manage your business banner maps with ease.</p>
-          <a href="#contact"/* "https://mycustomlinks.nezastartup.com" target="_blank" rel="noopener noreferrer" */>More info{/* Visit myCustomLinks */}</a>
+          <a href="https://myreviews.nezastartup.com" target="_blank" rel="noopener noreferrer">More info{/* Visit myReviews */}</a>
         </div>
         <div className={styles.productItem}>
           <h3>{/* —  */}mySellos{/*  — */}</h3>
@@ -36,7 +36,7 @@ const Products = () => {
           <h3>{/* —  */}DrinkIn{/*  — */}</h3>
           <span>“Order drinks from your phone”</span>
           <p>Order drinks from your phone in a night club, no need to wait for a server.</p>
-          <a href="#contact"/* "https://mycustomlinks.nezastartup.com" target="_blank" rel="noopener noreferrer" */>More info{/* Visit myCustomLinks */}</a>
+          <a href="https://drinkin.nezastartup.com" target="_blank" rel="noopener noreferrer">More info{/* Visit DrinkIn */}</a>
         </div>
         {/* <div className={styles.productItem}>
           <h3>myCustomLinks</h3>
