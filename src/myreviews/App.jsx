@@ -546,7 +546,7 @@ export default function App() {
                   <div className="price-block">
                     <p className="price-row">
                       <span className="price-num">{plan.price}</span>
-                      <span className="price-mxn">MXN</span>
+                      <span className="price-mxn">MXN c/u</span>
                     </p>
                     <span className="price-pill">Pago único</span>
                   </div>
