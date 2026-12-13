@@ -471,7 +471,12 @@ export default function App() {
         <div className="tables-fit">
           <div className="tables-row">
             <div className="tables-copy">
-              <p className="tables-pill">VIP TABLES</p>
+              <p className="tables-pill">
+                <svg className="tables-pill-star" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+                  <path fill="currentColor" d="M6 0.8 7.4 4.2l3.7.3-2.8 2.4.9 3.6L6 8.7 2.8 10.5l.9-3.6L.9 4.5l3.7-.3L6 .8Z" />
+                </svg>
+                VIP TABLES
+              </p>
               <div className="tables-title">
                 <h2>
                   A screen at every

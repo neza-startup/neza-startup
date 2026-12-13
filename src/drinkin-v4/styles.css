@@ -1573,17 +1573,23 @@ ul {
 
 .tables-pill {
   position: relative;
-  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
   border-radius: 999px;
-  background: linear-gradient(180deg, #4a4a52 0%, #2c2c31 46%, #141416 100%);
+  background: linear-gradient(180deg, #2e2e33 0%, #26262a 100%);
   color: var(--white);
   font-size: 13px;
   font-weight: 600;
   line-height: 16px;
   letter-spacing: 0.78px;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.42),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.55);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.tables-pill-star {
+  display: block;
+  flex: none;
 }
 
 .tables-pill::after {
@@ -1592,7 +1598,7 @@ ul {
   inset: 0;
   border-radius: inherit;
   padding: 1px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.08) 46%, rgba(255, 255, 255, 0.24));
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.04) 60%, rgba(255, 255, 255, 0.08));
   pointer-events: none;
   mask:
     linear-gradient(#000 0 0) content-box,
