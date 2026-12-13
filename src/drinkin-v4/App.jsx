@@ -498,7 +498,7 @@ export default function App() {
                 ))}
               </ul>
               <div className="tables-actions">
-                <a className="tables-btn tables-btn-primary" href={CONTACT_HREF}>Ask for a free trial</a>
+                <a className="tables-btn tables-btn-primary" href={CONTACT_HREF}>Ask for a trial</a>
                 <a className="tables-btn tables-btn-secondary" href="#how-it-works">See how it works</a>
               </div>
             </div>
