@@ -1,4 +1,4 @@
-import { PLACA_WHATSAPP_URL, WHATSAPP_URL } from './contact.js'
+import { CHOOSE_WHATSAPP_URL, KIT_WHATSAPP_URL, PLACA_WHATSAPP_URL, STAND_WHATSAPP_URL, TARJETA_WHATSAPP_URL, WHATSAPP_URL } from './contact.js'
 import { Card, Phone, Scaled, Stand } from './pieces.jsx'
 
 const STEPS = [
@@ -138,25 +138,42 @@ function UseIcon({ name }) {
   )
 }
 
-const FORMATS = [
+const PLANS = [
   {
+    product: 'tarjeta',
+    src: '/myreviews/precios/tarjeta.svg',
+    width: 144,
+    height: 218,
     title: 'Tarjeta NFC + QR',
     body: 'Tamaño tarjeta de crédito. La dejas en el mostrador, la caja o la entregas en mano.',
+    price: '$349',
     items: ['NFC por un lado, QR por el otro', 'Personalizada con tu nombre y colores', 'Link editable desde el panel'],
-    visual: 'card',
+    button: 'Quiero mi tarjeta',
+    href: TARJETA_WHATSAPP_URL,
   },
   {
-    title: 'Stand de mesa',
-    body: 'Acrílico vertical para mesas y barras. Se ve de lejos y siempre está a la mano.',
-    items: ['Misma tecnología NFC + QR', 'Personalizado con tu marca', 'Ideal para mesas, barras y recepción'],
-    visual: 'stand',
-  },
-  {
+    product: 'placa',
+    src: '/myreviews/precios/placa.svg',
+    width: 217,
+    height: 217,
     title: 'Placa adherible',
     body: 'Pégala en la puerta, el mostrador, la vitrina o la mesa. Siempre lista para recibir reseñas.',
+    price: '$449',
     items: ['Se pega en cualquier superficie', 'NFC + QR de respaldo', 'Personalizada con tu marca'],
-    visual: 'placa',
+    button: 'Quiero mi placa',
     href: PLACA_WHATSAPP_URL,
+  },
+  {
+    product: 'stand',
+    src: '/myreviews/precios/stand.svg',
+    width: 146,
+    height: 200,
+    title: 'Stand de mostrador',
+    body: 'Acrílico vertical para mesas y barras. Se ve de lejos y siempre está a la mano.',
+    price: '$549',
+    items: ['Misma tecnología NFC + QR', 'Personalizado con tu marca', 'Ideal para mesas, barras y recepción'],
+    button: 'Quiero mi stand',
+    href: STAND_WHATSAPP_URL,
   },
 ]
 
@@ -167,7 +184,7 @@ const COMPARE = [
   ['Entrega en Cuernavaca y CDMX', 'yes', 'dash'],
   ['Funciona con un toque (NFC)', 'yes', 'yes'],
   ['Código QR para celulares sin NFC', 'yes', 'yes'],
-  ['Estadísticas de toques y escaneos', 'yes', 'no', true],
+  ['Estadísticas de toques y escaneos', 'yes', 'no'],
 ]
 
 const COMPARE_MARKS = {
@@ -398,7 +415,6 @@ export default function App() {
             <div className="dashboard" aria-hidden="true">
               <div className="dash-top">
                 <p className="dash-title">Panel myReviews</p>
-                <span className="example-badge">Datos de ejemplo</span>
               </div>
               <div className="stats">
                 {STATS.map(([label, value]) => (
@@ -515,34 +531,84 @@ export default function App() {
             <Header
               tag="Formatos"
               title="Elige cómo lo quieres en tu negocio"
-              sub="Los tres formatos van personalizados con tu marca. Escríbenos y te cotizamos."
+              sub="Todos los formatos van personalizados con tu marca y se pagan una sola vez. El panel es de cobro mensual."
             />
-            <div className="formats">
-              {FORMATS.map((format) => (
-                <article className="format" key={format.title}>
-                  <div className="format-visual">
-                    {format.visual === 'card' ? (
-                      <Scaled scale="format-card"><Card /></Scaled>
-                    ) : format.visual === 'stand' ? (
-                      <Scaled scale="format-stand"><Stand /></Scaled>
-                    ) : (
-                      <img className="placa" src="/myreviews/placa.svg" alt="" width="290" height="312" />
-                    )}
+            <div className="price-plans">
+              {PLANS.map((plan) => (
+                <article className="price-card" key={plan.title}>
+                  <div className="price-visual" data-product={plan.product}>
+                    <img src={plan.src} alt="" width={plan.width} height={plan.height} />
                   </div>
-                  <div className="format-text">
-                    <h3>{format.title}</h3>
-                    <p>{format.body}</p>
+                  <div className="price-text">
+                    <h3>{plan.title}</h3>
+                    <p>{plan.body}</p>
                   </div>
-                  <div className="format-items">
-                    {format.items.map((item) => <Bullet key={item}>{item}</Bullet>)}
+                  <div className="price-block">
+                    <p className="price-row">
+                      <span className="price-num">{plan.price}</span>
+                      <span className="price-mxn">MXN c/u</span>
+                    </p>
+                    <span className="price-pill">Pago único</span>
                   </div>
-                  <div className="price-row">
-                    <span className="price-chip">Cotiza</span>
-                    <QuoteLink className="btn btn-secondary" href={format.href}>Cotizar este formato</QuoteLink>
+                  <div className="price-bullets">
+                    {plan.items.map((item) => <Bullet key={item}>{item}</Bullet>)}
                   </div>
+                  <div className="price-spacer" />
+                  <QuoteLink className="btn btn-secondary price-btn" href={plan.href}>{plan.button}</QuoteLink>
                 </article>
               ))}
             </div>
+            <div className="price-pair">
+              <article className="price-kit">
+                <div className="price-kit-visual">
+                  <img src="/myreviews/precios/kit.svg" alt="" width="330" height="230" />
+                </div>
+                <div className="price-kit-copy">
+                  <div className="price-kit-pills">
+                    <span className="price-pill price-pill-solid">Mejor valor</span>
+                    <span className="price-pill price-pill-ghost">Pago único</span>
+                  </div>
+                  <div className="price-text">
+                    <h3>Kit tarjeta + stand</h3>
+                    <p>Llévate la tarjeta personalizada y el stand de mostrador juntos.</p>
+                  </div>
+                  <div className="price-kit-price">
+                    <p className="price-row">
+                      <span className="price-num">$799</span>
+                      <span className="price-mxn">MXN</span>
+                    </p>
+                    <p className="price-kit-note">Por separado, la tarjeta y el stand suman $898 MXN.</p>
+                  </div>
+                  <QuoteLink className="btn btn-white price-kit-btn" href={KIT_WHATSAPP_URL}>Quiero el kit</QuoteLink>
+                </div>
+              </article>
+              <article className="price-panel">
+                <div className="price-text">
+                  <h3>Panel myReviews</h3>
+                  <p>Para ver tus tarjetas en un solo lugar y cambiar a dónde mandan.</p>
+                </div>
+                <div className="price-block">
+                  <p className="price-row price-row-panel">
+                    <span className="price-num">$149</span>
+                    <span className="price-mxn">MXN /mes</span>
+                  </p>
+                  <span className="price-pill">Pago mensual</span>
+                </div>
+                <div className="price-bullets">
+                  <Bullet>Tus negocios y sus tarjetas</Bullet>
+                  <Bullet>Toques y escaneos por tarjeta</Bullet>
+                  <Bullet>Link de destino editable</Bullet>
+                </div>
+              </article>
+            </div>
+            <div className="price-band">
+              <div className="price-band-copy">
+                <h3>¿No sabes cuál te conviene?</h3>
+                <p>Escríbenos, cuéntanos de tu negocio y te ayudamos a elegir. Te atendemos en persona en Cuernavaca y CDMX.</p>
+              </div>
+              <QuoteLink className="btn btn-primary price-band-btn" href={CHOOSE_WHATSAPP_URL}>Escríbenos por WhatsApp</QuoteLink>
+            </div>
+            <p className="price-note">Precios en pesos mexicanos (MXN). Todos los formatos incluyen diseño personalizado con tu marca.</p>
           </div>
         </section>
 
@@ -569,16 +635,9 @@ export default function App() {
                   </tr>
                 </thead>
                 <tbody>
-                  {COMPARE.map(([label, ours, theirs, soon]) => (
+                  {COMPARE.map(([label, ours, theirs]) => (
                     <tr key={label}>
-                      <th scope="row">
-                        {soon ? (
-                          <span className="compare-feature">
-                            <span>{label}</span>
-                            <span className="compare-soon">PRÓXIMAMENTE</span>
-                          </span>
-                        ) : label}
-                      </th>
+                      <th scope="row">{label}</th>
                       <td><CompareMark kind={ours} /></td>
                       <td><CompareMark kind={theirs} /></td>
                     </tr>
