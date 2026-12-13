@@ -206,13 +206,13 @@ ul {
 .nav .btn-ghost {
   width: auto;
   height: 51px;
-  padding: 0 22px;
+  padding: 0 14px;
   border-color: transparent;
   background: var(--white);
   color: var(--black);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
-  line-height: 17px;
+  line-height: 19px;
 }
 
 .nav .btn-ghost:hover {
@@ -730,9 +730,9 @@ ul {
   .nav .btn-ghost {
     width: auto;
     height: 53px;
-    padding: 0 16px;
-    font-size: 14px;
-    line-height: 17px;
+    padding: 0 10px;
+    font-size: 16px;
+    line-height: 19px;
   }
 
   .hero {
