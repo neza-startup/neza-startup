@@ -437,11 +437,32 @@ ul {
 }
 
 .split {
+  position: relative;
   padding: 60px var(--gutter) 40px;
+  overflow: clip;
   scroll-margin-top: 16px;
 }
 
+.split::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  top: -90px;
+  left: -24px;
+  width: min(640px, 86%);
+  height: 300px;
+  background: radial-gradient(
+    ellipse 50% 50% at center,
+    rgba(255, 255, 255, 0.23) 0%,
+    rgba(255, 255, 255, 0.09) 36%,
+    transparent 74%
+  );
+  pointer-events: none;
+}
+
 .split-grid {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
