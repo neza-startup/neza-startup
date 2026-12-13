@@ -587,10 +587,13 @@ export default function App() {
                   <h3>Panel myReviews</h3>
                   <p>Para ver tus tarjetas en un solo lugar y cambiar a dónde mandan.</p>
                 </div>
-                <p className="price-row price-row-panel">
-                  <span className="price-num">$149</span>
-                  <span className="price-mxn">MXN /mes</span>
-                </p>
+                <div className="price-block">
+                  <p className="price-row price-row-panel">
+                    <span className="price-num">$149</span>
+                    <span className="price-mxn">MXN /mes</span>
+                  </p>
+                  <span className="price-pill">Pago mensual</span>
+                </div>
                 <div className="price-bullets">
                   <Bullet>Tus negocios y sus tarjetas</Bullet>
                   <Bullet>Toques y escaneos por tarjeta</Bullet>
