@@ -301,7 +301,7 @@ export default function App() {
       <main id="contenido">
         <section className="hero">
           <div className="wrap hero-inner">
-            <Tag>NFC + QR · Para negocios en Cuernavaca y CDMX</Tag>
+            <Tag>NFC + QR • Tarjetas para negocios</Tag>
             <h1>
               <span className="line">Más reseñas en Google</span>
               <span className="line accent">con un solo toque</span>
@@ -487,7 +487,7 @@ export default function App() {
         <section className="section" id="te-suena">
           <div className="wrap stack journey-stack">
             <Header
-              tag="¿TE SUENA?"
+              tag="Escenario"
               title={<>Atiendes increíble… y nadie se entera <span className="break">en Google.</span></>}
               sub="Tus clientes se van contentos, pero sin una forma fácil de opinar, la reseña nunca llega."
             />
@@ -615,7 +615,7 @@ export default function App() {
         <section className="section tint" id="compara">
           <div className="wrap stack">
             <Header
-              tag="COMPARA"
+              tag="Compara"
               title="Lo que te llevas con myReviews"
               sub="Muchas tarjetas tienen chip. Pocas se adaptan a tu negocio como la nuestra."
             />
