@@ -227,7 +227,7 @@ export default function App() {
             <Header
               tag="Beneficios"
               title={<>Todo lo que necesitas para juntar <span className="break">reseñas</span></>}
-              sub="Hecho para negocios locales que quieren crecer sin vueltas ni apps raras."
+              sub="Hecho para negocios locales que quieren crecer empezando con lo esencial."
             />
             <div className="benefits">
               <div className="grid-3">
