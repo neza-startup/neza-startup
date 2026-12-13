@@ -272,7 +272,7 @@ export default function App() {
         </a>
         <nav className="nav-links" aria-label="Sections">
           <a href="#guests">Guests</a>
-          <a href="#bars">Bars</a>
+          <a href="#nightclubs">Nightclubs</a>
           <a href="#how-it-works">How it works</a>
         </nav>
         <a className="btn btn-ghost" href={CONTACT_HREF}>Contact us</a>
@@ -433,7 +433,7 @@ export default function App() {
         </div>
       </section>
 
-      <section className="benefits lit" id="bars">
+      <section className="benefits lit" id="nightclubs">
         <h2>Built for your nightclub</h2>
         <p className="benefits-sub">Everything your team needs, in one place.</p>
         <div className="benefit-grid">

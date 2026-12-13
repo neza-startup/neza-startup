@@ -175,15 +175,16 @@ ul {
 
 .nav-links {
   position: absolute;
-  left: 554.5px;
   display: flex;
   align-items: center;
   gap: 6px;
-  width: 300px;
+  width: max-content;
+  left: 50%;
   height: 51px;
   padding: 7px;
   border: 1px solid var(--surface);
   border-radius: 999px;
+  transform: translateX(-50%);
 }
 
 .nav-links a {
@@ -199,7 +200,7 @@ ul {
 }
 
 .nav-links a:nth-child(1) { width: 84px; }
-.nav-links a:nth-child(2) { width: 67px; }
+.nav-links a:nth-child(2) { width: auto; padding-inline: 14px; }
 .nav-links a:nth-child(3) { width: 123px; }
 
 .nav .btn-ghost {
@@ -714,6 +715,7 @@ ul {
     justify-content: center;
     width: auto;
     height: auto;
+    transform: none;
   }
 
   .nav-links a,
@@ -721,7 +723,8 @@ ul {
   .nav-links a:nth-child(2),
   .nav-links a:nth-child(3) {
     width: auto;
-    padding-inline: 18px;
+    padding-inline: 10px;
+    white-space: nowrap;
   }
 
   .nav .btn-ghost {
