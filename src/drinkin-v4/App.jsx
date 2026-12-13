@@ -467,7 +467,6 @@ export default function App() {
       <section className="tables" id="table-screens">
         <div className="tables-lights" aria-hidden="true">
           <div className="tables-light tables-light-title" />
-          <div className="tables-light tables-light-tablet" />
         </div>
         <div className="tables-fit">
           <div className="tables-row">
@@ -501,7 +500,6 @@ export default function App() {
             </div>
             <div className="ts-slot">
               <div className="ts-frame">
-                <div className="ts-halo" aria-hidden="true" />
                 <TableScreen />
               </div>
             </div>

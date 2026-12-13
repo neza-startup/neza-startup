@@ -1528,32 +1528,17 @@ ul {
   position: absolute;
 }
 
-/* Figma 208:1857, enlarged and brighter so the pool reads behind the heading. */
+/* Headline glow, centered on the title and kept soft. */
 .tables-light-title {
-  left: calc(80px + 247.5px * (100cqw / 1280px) - 640px * (100cqw / 1280px));
-  top: calc(120px + 121px * (100cqw / 1280px) - 210px * (100cqw / 1280px));
-  width: calc(1280px * (100cqw / 1280px));
-  height: calc(420px * (100cqw / 1280px));
+  left: calc(80px - 296.5px * (100cqw / 1280px));
+  top: calc(120px - 57.5px * (100cqw / 1280px));
+  width: calc(1088px * (100cqw / 1280px));
+  height: calc(357px * (100cqw / 1280px));
   background: radial-gradient(
     ellipse 50% 50% at center,
-    rgba(255, 255, 255, 0.42) 0%,
-    rgba(255, 255, 255, 0.16) 36%,
+    rgba(255, 255, 255, 0.23) 0%,
+    rgba(255, 255, 255, 0.09) 36%,
     transparent 74%
-  );
-}
-
-/* Figma 208:1858, enlarged so the halo shows around the smaller tablet. */
-.tables-light-tablet {
-  left: calc(80px + 930.68px * (100cqw / 1280px) - 700px * (100cqw / 1280px));
-  top: calc(120px + 295.5px * (100cqw / 1280px) - 430px * (100cqw / 1280px));
-  width: calc(1400px * (100cqw / 1280px));
-  height: calc(860px * (100cqw / 1280px));
-  background: radial-gradient(
-    ellipse 70.711% 70.711% at center,
-    rgba(255, 255, 255, 0.5) 0%,
-    rgba(255, 255, 255, 0.22) 28%,
-    rgba(255, 255, 255, 0.08) 52%,
-    transparent 78%
   );
 }
 
@@ -1715,10 +1700,6 @@ ul {
   text-size-adjust: 100%;
   transform: scale(0.82);
   transform-origin: center;
-}
-
-.ts-halo {
-  display: none;
 }
 
 .ts-screen {
@@ -2077,13 +2058,13 @@ ul {
     z-index: 0;
     left: 50%;
     top: 50%;
-    width: min(1280px, 150vw);
-    height: 420px;
+    width: min(1088px, 128vw);
+    height: 357px;
     transform: translate(-50%, -50%);
     background: radial-gradient(
       ellipse 50% 50% at center,
-      rgba(255, 255, 255, 0.46) 0%,
-      rgba(255, 255, 255, 0.18) 38%,
+      rgba(255, 255, 255, 0.25) 0%,
+      rgba(255, 255, 255, 0.1) 38%,
       transparent 76%
     );
     pointer-events: none;
@@ -2138,25 +2119,6 @@ ul {
     margin-left: -349.32px;
     transform-origin: top center;
     transform: scale(calc(0.82 * min(100cqw, 698.64px) / 698.64px));
-  }
-
-  .ts-halo {
-    display: block;
-    position: absolute;
-    z-index: 0;
-    left: 50%;
-    top: 50%;
-    width: 980px;
-    height: 720px;
-    transform: translate(-50%, -50%);
-    background: radial-gradient(
-      ellipse 50% 50% at center,
-      rgba(255, 255, 255, 0.7) 0%,
-      rgba(255, 255, 255, 0.42) 58%,
-      rgba(255, 255, 255, 0.16) 80%,
-      transparent 100%
-    );
-    pointer-events: none;
   }
 
   .ts-stage {
