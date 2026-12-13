@@ -434,7 +434,7 @@ export default function App() {
       </section>
 
       <section className="benefits lit" id="bars">
-        <h2>Built for your bar</h2>
+        <h2>Built for your nightclub</h2>
         <p className="benefits-sub">Everything your team needs, in one place.</p>
         <div className="benefit-grid">
           {BENEFITS.map((benefit) => (
