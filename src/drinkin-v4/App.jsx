@@ -11,6 +11,7 @@ import {
   ReceiptIcon,
   ShieldIcon,
   StarIcon,
+  TagIcon,
   WineIcon,
 } from './icons.jsx'
 
@@ -107,14 +108,17 @@ const GUEST_FEATURES = [
 
 const BAR_POINTS = [
   {
+    icon: <ReceiptIcon size={22} />,
     title: 'Staff order screen',
     body: 'Orders come in by table with their status, so staff know what to prepare and where to take it.',
   },
   {
+    icon: <TagIcon size={22} />,
     title: 'Promos & happy hours',
     body: 'Schedule promos like 2×1 on rum bottles and show them right in the menu.',
   },
   {
+    icon: <ChartIcon size={22} />,
     title: 'Owner sales dashboard',
     body: 'See how the bar is selling across the night.',
   },
@@ -372,8 +376,11 @@ export default function App() {
             <ul className="v4-feats">
               {BAR_POINTS.map((point) => (
                 <li key={point.title}>
-                  <h3>{point.title}</h3>
-                  <p>{point.body}</p>
+                  <span className="v4-feat-icon">{point.icon}</span>
+                  <div>
+                    <h3>{point.title}</h3>
+                    <p>{point.body}</p>
+                  </div>
                 </li>
               ))}
             </ul>
