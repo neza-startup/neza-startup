@@ -723,14 +723,16 @@ a {
   align-items: center;
   justify-content: center;
   flex: none;
-  width: 60px;
-  height: 60px;
+  box-sizing: border-box;
+  width: 96px;
+  height: 96px;
   border-radius: 50%;
-  background: #2f6bff;
-  color: #fff;
-  font-size: 22px;
+  background: rgba(47, 107, 255, 0.1);
+  border: 1px solid rgba(47, 107, 255, 0.2);
+  color: #c7d5ff;
+  font-size: 48px;
   font-weight: 700;
-  line-height: 1;
+  line-height: 1.21;
   font-variant-numeric: tabular-nums;
 }
 
@@ -1400,9 +1402,8 @@ a {
   }
 
   .step .num {
-    width: 48px;
-    height: 48px;
-    font-size: 18px;
+    width: 88px;
+    height: 88px;
   }
 
   .format-visual {
