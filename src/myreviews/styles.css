@@ -26,7 +26,7 @@ body {
   font-family: Inter, sans-serif;
   color: var(--ink);
   background: #fff;
-  line-height: normal;
+  line-height: 1.21;
   letter-spacing: 0;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
@@ -107,7 +107,7 @@ a {
   color: var(--body);
   font-weight: 600;
   font-size: 12px;
-  line-height: normal;
+  line-height: 1.21;
   padding: 4px 10px;
   border-radius: 999px;
   white-space: nowrap;
@@ -138,7 +138,7 @@ a {
   border-radius: 999px;
   font-weight: 600;
   font-size: 16px;
-  line-height: normal;
+  line-height: 1.21;
   white-space: nowrap;
   border: 0 solid transparent;
   cursor: pointer;
@@ -182,14 +182,24 @@ a {
 
 .tag {
   display: inline-flex;
-  background: var(--chip);
-  color: var(--blue);
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  max-width: 100%;
+  align-self: center;
+  background: #eef2ff;
+  color: #2f6bff;
   font-weight: 600;
   font-size: 13px;
-  line-height: normal;
+  line-height: 1.21;
   padding: 7px 16px;
   border-radius: 999px;
   white-space: nowrap;
+  text-align: center;
+}
+
+.panel-copy .tag {
+  align-self: flex-start;
 }
 
 .hero {
@@ -208,7 +218,7 @@ a {
   width: 100%;
   font-size: 88px;
   font-weight: 700;
-  line-height: normal;
+  line-height: calc(107 / 88);
   text-align: center;
   color: var(--ink);
 }
@@ -323,7 +333,7 @@ a {
   color: #fff;
   font-weight: 600;
   font-size: 14px;
-  line-height: normal;
+  line-height: 1.21;
   padding: 11px 26px;
   border-radius: 999px;
 }
@@ -475,7 +485,7 @@ a {
 .card-headline {
   font-size: 56px;
   font-weight: 700;
-  line-height: normal;
+  line-height: 1.21;
   color: var(--card-ink);
   text-align: center;
 }
@@ -503,7 +513,7 @@ a {
   color: var(--card-chip-ink);
   font-weight: 600;
   font-size: 22px;
-  line-height: normal;
+  line-height: 1.21;
   padding: 12px 28px;
   border-radius: 100px;
   white-space: nowrap;
@@ -543,7 +553,7 @@ a {
 .stand-headline {
   font-size: 64px;
   font-weight: 700;
-  line-height: normal;
+  line-height: 1.21;
   color: #111;
 }
 
@@ -590,7 +600,7 @@ a {
   color: #111;
   font-weight: 600;
   font-size: 20px;
-  line-height: normal;
+  line-height: 1.21;
   padding: 10px 24px;
   border-radius: 100px;
   white-space: nowrap;
@@ -646,7 +656,7 @@ a {
 .final-block h2,
 .panel-copy h2 {
   font-weight: 700;
-  line-height: normal;
+  line-height: 1.21;
   color: var(--ink);
 }
 
@@ -655,7 +665,7 @@ a {
   width: 100%;
 }
 
-.section-header p {
+.section-header .sub {
   font-size: 19px;
   color: var(--body);
   width: 100%;
@@ -712,7 +722,7 @@ a {
   font-size: 48px;
   font-weight: 700;
   color: #c7d5ff;
-  line-height: normal;
+  line-height: 1.21;
 }
 
 .step h3 {
@@ -875,7 +885,7 @@ a {
   color: #8a5a00;
   font-weight: 600;
   font-size: 12px;
-  line-height: normal;
+  line-height: 1.21;
   padding: 5px 12px;
   border-radius: 999px;
   white-space: nowrap;
@@ -994,7 +1004,7 @@ a {
   color: #fff;
   font-weight: 600;
   font-size: 14px;
-  line-height: normal;
+  line-height: 1.21;
   padding: 10px 20px;
   border-radius: 999px;
   white-space: nowrap;
@@ -1005,6 +1015,7 @@ a {
   border-radius: 24px;
   padding: 28px;
   gap: 14px;
+  min-height: 154px;
 }
 
 .accent-bar {
@@ -1040,6 +1051,7 @@ a {
   align-items: flex-start;
   gap: 24px;
   min-width: 0;
+  min-height: 825px;
 }
 
 .format-visual {
@@ -1081,7 +1093,7 @@ a {
   color: var(--blue);
   font-weight: 700;
   font-size: 16px;
-  line-height: normal;
+  line-height: 1.21;
   padding: 12px 18px;
   border-radius: 999px;
 }
@@ -1339,9 +1351,8 @@ a {
     font-size: 17px;
   }
 
-  .tag {
+  .hero .tag {
     white-space: normal;
-    text-align: center;
   }
 
   .section {
@@ -1361,7 +1372,7 @@ a {
     font-size: 32px;
   }
 
-  .section-header p,
+  .section-header .sub,
   .panel-copy > p {
     font-size: 16px;
   }

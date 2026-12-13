@@ -79,7 +79,7 @@ function QuoteLink({ className, children }) {
 }
 
 function Tag({ children }) {
-  return <p className="tag">{children}</p>
+  return <span className="tag">{children}</span>
 }
 
 function Header({ tag, title, sub }) {
@@ -87,7 +87,7 @@ function Header({ tag, title, sub }) {
     <div className="section-header">
       <Tag>{tag}</Tag>
       <h2>{title}</h2>
-      <p>{sub}</p>
+      <p className="sub">{sub}</p>
     </div>
   )
 }
