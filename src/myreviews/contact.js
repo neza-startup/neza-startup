@@ -12,3 +12,11 @@ export function whatsappUrl(message) {
 export const WHATSAPP_URL = whatsappUrl('Hola, quiero una tarjeta o stand myReviews para mi negocio.')
 
 export const PLACA_WHATSAPP_URL = whatsappUrl('Hola, quiero una placa adherible myReviews para mi negocio.')
+
+export const TARJETA_WHATSAPP_URL = whatsappUrl('Hola, quiero una tarjeta NFC + QR myReviews para mi negocio.')
+
+export const STAND_WHATSAPP_URL = whatsappUrl('Hola, quiero un stand de mostrador myReviews para mi negocio.')
+
+export const KIT_WHATSAPP_URL = whatsappUrl('Hola, quiero el kit tarjeta + stand myReviews para mi negocio.')
+
+export const CHOOSE_WHATSAPP_URL = whatsappUrl('Hola, no sé cuál formato myReviews me conviene. ¿Me ayudan a elegir?')
