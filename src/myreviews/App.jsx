@@ -300,7 +300,7 @@ export default function App() {
       <main id="contenido">
         <section className="hero">
           <div className="wrap hero-inner">
-            <Tag>NFC + QR · Para negocios en Cuernavaca y CDMX</Tag>
+            <Tag>NFC + QR • Tarjetas para negocios</Tag>
             <h1>
               <span className="line">Más reseñas en Google</span>
               <span className="line accent">con un solo toque</span>
