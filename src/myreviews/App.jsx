@@ -208,7 +208,7 @@ export default function App() {
             <Header
               tag="Cómo funciona"
               title="Así de fácil: tocar, reseñar, destacar"
-              sub="Tres pasos y tu cliente ya te dejó su opinión. Sin apps, sin cuentas, sin complicarse."
+              sub="Tres pasos y tu cliente ya te dejó su opinión, sin complicarse."
             />
             <div className="grid-3">
               {STEPS.map(([number, title, body]) => (
