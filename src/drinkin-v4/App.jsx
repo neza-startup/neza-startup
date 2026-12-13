@@ -472,9 +472,7 @@ export default function App() {
           <div className="tables-row">
             <div className="tables-copy">
               <p className="tables-pill">
-                <svg className="tables-pill-star" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
-                  <path fill="currentColor" d="M6 0.8 7.4 4.2l3.7.3-2.8 2.4.9 3.6L6 8.7 2.8 10.5l.9-3.6L.9 4.5l3.7-.3L6 .8Z" />
-                </svg>
+                <StarIcon size={13} />
                 VIP TABLES
               </p>
               <div className="tables-title">
@@ -499,7 +497,7 @@ export default function App() {
                 ))}
               </ul>
               <div className="tables-actions">
-                <a className="tables-btn tables-btn-primary" href={CONTACT_HREF}>Ask about a pilot</a>
+                <a className="tables-btn tables-btn-primary" href={CONTACT_HREF}>Ask for a free trial</a>
                 <a className="tables-btn tables-btn-secondary" href="#how-it-works">See how it works</a>
               </div>
             </div>
