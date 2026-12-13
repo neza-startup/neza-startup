@@ -1,10 +1,10 @@
-import { WHATSAPP_URL } from './contact.js'
+import { PLACA_WHATSAPP_URL, WHATSAPP_URL } from './contact.js'
 import { Card, Phone, Scaled, Stand } from './pieces.jsx'
 
 const STEPS = [
-  ['01', 'Acerca el celular o escanea el QR', 'Tu cliente toca la tarjeta con su celular (NFC) o escanea el QR con la cámara. Lo que le quede más a la mano.'],
-  ['02', 'Deja su reseña', 'Se abre directo la página de reseñas de tu negocio en Google Maps. Pone sus estrellas, escribe un comentario y listo.'],
-  ['03', 'Tu negocio sube en Google Maps', 'Más reseñas recientes ayudan a que más gente te encuentre y te elija cuando busca cerca de ella.'],
+  ['01', 'nfc', 'Acerca el celular o escanea el QR', 'Tu cliente toca la tarjeta con su celular (NFC) o escanea el QR con la cámara. Lo que le quede más a la mano.'],
+  ['02', 'message', 'Deja su reseña', 'Se abre directo la página de reseñas de tu negocio en Google Maps. Pone sus estrellas, escribe un comentario y listo.'],
+  ['03', 'pin', 'Tu negocio sube en Google Maps', 'Más reseñas recientes ayudan a que más gente te encuentre y te elija cuando busca cerca de ella.'],
 ]
 
 const BENEFITS = [
@@ -47,6 +47,36 @@ const USES = [
   ['bag', 'Tiendas', 'En caja o en el aparador, sin presionar ni andar pidiendo.'],
   ['pin', 'Tours', 'Se la das al final del recorrido o la dejas en el punto de salida.'],
 ]
+
+function StepIcon({ name }) {
+  const paths = {
+    nfc: (
+      <>
+        <rect width="7" height="12" x="2" y="6" rx="2" />
+        <path d="M13 8.32a7.43 7.43 0 0 1 0 7.36" />
+        <path d="M16.46 6.21a11.76 11.76 0 0 1 0 11.58" />
+        <path d="M19.91 4.1a15.91 15.91 0 0 1 .01 15.8" />
+      </>
+    ),
+    message: (
+      <>
+        <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+        <path d="M11.035 7.69a1 1 0 0 1 1.909.024l.737 1.452a1 1 0 0 0 .737.535l1.634.256a1 1 0 0 1 .588 1.806l-1.172 1.168a1 1 0 0 0-.282.866l.259 1.613a1 1 0 0 1-1.541 1.134l-1.465-.75a1 1 0 0 0-.912 0l-1.465.75a1 1 0 0 1-1.539-1.133l.258-1.613a1 1 0 0 0-.282-.866l-1.156-1.153a1 1 0 0 1 .572-1.822l1.633-.256a1 1 0 0 0 .737-.535z" />
+      </>
+    ),
+    pin: (
+      <>
+        <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+        <circle cx="12" cy="10" r="3" />
+      </>
+    ),
+  }
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {paths[name]}
+    </svg>
+  )
+}
 
 function UseIcon({ name }) {
   const paths = {
@@ -115,6 +145,49 @@ const FORMATS = [
     items: ['Misma tecnología NFC + QR', 'Personalizado con tu marca', 'Ideal para mesas, barras y recepción'],
     visual: 'stand',
   },
+  {
+    title: 'Placa adherible',
+    body: 'Pégala en la puerta, el mostrador, la vitrina o la mesa. Siempre lista para recibir reseñas.',
+    items: ['Se pega en cualquier superficie', 'NFC + QR de respaldo', 'Personalizada con tu marca'],
+    visual: 'placa',
+    href: PLACA_WHATSAPP_URL,
+  },
+]
+
+const COMPARE = [
+  ['Tu logo, colores y diseño a la medida', 'yes', 'no'],
+  ['Cambia el enlace cuando quieras, sin reimprimir', 'yes', 'no'],
+  ['Atención en persona en Cuernavaca y CDMX', 'yes', 'no'],
+  ['Entrega en Cuernavaca y CDMX', 'yes', 'dash'],
+  ['Funciona con un toque (NFC)', 'yes', 'yes'],
+  ['Código QR para celulares sin NFC', 'yes', 'yes'],
+  ['Estadísticas de toques y escaneos', 'yes', 'no', true],
+]
+
+const COMPARE_MARKS = {
+  yes: ['/myreviews/icon-check-circle-clean.svg', 'Sí'],
+  no: ['/myreviews/icon-cross-circle-clean.svg', 'No'],
+  dash: ['/myreviews/icon-dash-clean.svg', 'Sin dato'],
+}
+
+const HOY_STEPS = [
+  ['hoy', '/myreviews/hoy-smile.svg', 'Cliente feliz', 'Sale contento de tu negocio.'],
+  ['hoy', '/myreviews/hoy-exit.svg', 'Se va del local', 'Pedirle una reseña en persona se siente incómodo.'],
+  ['hoy', '/myreviews/hoy-clock.svg', 'Se le olvida', 'Y la reseña nunca llega.'],
+  ['amber', '/myreviews/hoy-amber-minus.svg', '0 reseñas nuevas', 'Tu competencia con más reseñas se lleva la confianza.'],
+]
+
+const MR_STEPS = [
+  ['mr', '/myreviews/mr-smile.svg', 'Cliente feliz', 'Lo invitas a reseñar mientras la experiencia está fresca.'],
+  ['mr', '/myreviews/mr-tap.svg', 'Acerca su celular a la tarjeta', 'Un toque o escanea el QR, sin apps ni cuentas.'],
+  ['mr', '/myreviews/mr-pin.svg', 'Abre tu perfil de Google', 'Llega directo a dejar su reseña.'],
+  ['done', '/myreviews/mr-blue-star.svg', 'Reseña publicada ⭐', 'Más reseñas, más confianza y destacas en Google Maps.'],
+]
+
+const BANNER_PRODUCTS = [
+  ['tarjeta', '/myreviews/banner-tarjeta.svg', 'Tarjeta'],
+  ['stand', '/myreviews/banner-stand.svg', 'Stand'],
+  ['placa', '/myreviews/banner-placa.svg', 'Placa'],
 ]
 
 const FAQS = [
@@ -124,11 +197,37 @@ const FAQS = [
   ['¿Cuánto cuesta y en cuánto tiempo la tengo?', 'Cada tarjeta y stand es personalizado, así que cotizamos según tu negocio. Escríbenos y te decimos precio y tiempos.'],
 ]
 
-function QuoteLink({ className, children }) {
+function QuoteLink({ className, children, href = WHATSAPP_URL }) {
   return (
-    <a className={className} href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+    <a className={className} href={href} target="_blank" rel="noopener noreferrer">
       {children}
     </a>
+  )
+}
+
+function CompareMark({ kind }) {
+  const [src, alt] = COMPARE_MARKS[kind]
+  return <img className="compare-mark" src={src} alt={alt} width="36" height="36" />
+}
+
+function JourneySteps({ steps, connector }) {
+  return (
+    <div className="journey-timeline">
+      {steps.map(([tone, icon, title, body], index) => (
+        <div className="journey-step" data-tone={tone} key={title}>
+          <div className="journey-rail">
+            <span className="journey-icon" data-tone={tone}>
+              <span><img src={icon} alt="" width="22" height="22" /></span>
+            </span>
+            {index < steps.length - 1 && <span className={`journey-connector ${connector}`} aria-hidden="true" />}
+          </div>
+          <div className="journey-copy">
+            <strong>{title}</strong>
+            <p>{body}</p>
+          </div>
+        </div>
+      ))}
+    </div>
   )
 }
 
@@ -211,9 +310,13 @@ export default function App() {
               sub="Tres pasos y tu cliente ya te dejó su opinión, sin complicarse."
             />
             <div className="grid-3">
-              {STEPS.map(([number, title, body]) => (
+              {STEPS.map(([number, icon, title, body]) => (
                 <article className="step" key={number}>
-                  <p className="num">{number}</p>
+                  <div className="step-head">
+                    <p className="num">{number}</p>
+                    <span className="step-rule" aria-hidden="true" />
+                    <span className="step-chip" aria-hidden="true"><StepIcon name={icon} /></span>
+                  </div>
                   <h3>{title}</h3>
                   <p>{body}</p>
                 </article>
@@ -359,12 +462,54 @@ export default function App() {
           </div>
         </section>
 
+        <section className="section" id="te-suena">
+          <div className="wrap stack journey-stack">
+            <Header
+              tag="¿TE SUENA?"
+              title={<>Atiendes increíble… y nadie se entera <span className="break">en Google.</span></>}
+              sub="Tus clientes se van contentos, pero sin una forma fácil de opinar, la reseña nunca llega."
+            />
+            <div className="journey">
+              <article className="journey-card hoy">
+                <header className="journey-head">
+                  <h3>Hoy</h3>
+                  <p>Lo que pasa casi siempre</p>
+                </header>
+                <JourneySteps steps={HOY_STEPS} connector="dashed" />
+              </article>
+              <img className="journey-badge" src="/myreviews/arrow-badge-clean.svg" alt="" width="56" height="56" />
+              <article className="journey-card mr">
+                <header className="journey-head">
+                  <h3>Con myReviews</h3>
+                  <p>La reseña pasa en el momento</p>
+                </header>
+                <JourneySteps steps={MR_STEPS} connector="solid" />
+              </article>
+            </div>
+            <div className="journey-banner">
+              <div className="journey-products">
+                {BANNER_PRODUCTS.map(([name, src, label]) => (
+                  <div className="journey-product" data-product={name} key={name}>
+                    <span className="journey-visual"><img src={src} alt="" /></span>
+                    <span className="journey-label">{label}</span>
+                  </div>
+                ))}
+              </div>
+              <div className="journey-banner-copy">
+                <p className="journey-banner-title">Un toque, sin apps ni cuentas.</p>
+                <p>Tu cliente reseña mientras la experiencia sigue fresca.</p>
+                <a href="#formatos">Ver formatos →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section className="section tint" id="formatos">
           <div className="wrap stack">
             <Header
               tag="Formatos"
               title="Elige cómo lo quieres en tu negocio"
-              sub="Los dos formatos van personalizados con tu marca. Escríbenos y te cotizamos."
+              sub="Los tres formatos van personalizados con tu marca. Escríbenos y te cotizamos."
             />
             <div className="formats">
               {FORMATS.map((format) => (
@@ -372,8 +517,10 @@ export default function App() {
                   <div className="format-visual">
                     {format.visual === 'card' ? (
                       <Scaled scale="format-card"><Card /></Scaled>
-                    ) : (
+                    ) : format.visual === 'stand' ? (
                       <Scaled scale="format-stand"><Stand /></Scaled>
+                    ) : (
+                      <img className="placa" src="/myreviews/placa.svg" alt="" width="290" height="312" />
                     )}
                   </div>
                   <div className="format-text">
@@ -385,11 +532,55 @@ export default function App() {
                   </div>
                   <div className="price-row">
                     <span className="price-chip">Cotiza</span>
-                    <QuoteLink className="btn btn-secondary">Cotizar este formato</QuoteLink>
+                    <QuoteLink className="btn btn-secondary" href={format.href}>Cotizar este formato</QuoteLink>
                   </div>
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="section tint" id="compara">
+          <div className="wrap stack">
+            <Header
+              tag="COMPARA"
+              title="Lo que te llevas con myReviews"
+              sub="Muchas tarjetas tienen chip. Pocas se adaptan a tu negocio como la nuestra."
+            />
+            <div className="compare">
+              <table>
+                <caption>Comparación entre myReviews y una tarjeta genérica</caption>
+                <colgroup>
+                  <col className="label" />
+                  <col className="mark" />
+                  <col className="mark" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th scope="col">Lo que incluye</th>
+                    <th scope="col"><span className="compare-brand">myReviews</span></th>
+                    <th scope="col">Tarjeta genérica</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {COMPARE.map(([label, ours, theirs, soon]) => (
+                    <tr key={label}>
+                      <th scope="row">
+                        {soon ? (
+                          <span className="compare-feature">
+                            <span>{label}</span>
+                            <span className="compare-soon">PRÓXIMAMENTE</span>
+                          </span>
+                        ) : label}
+                      </th>
+                      <td><CompareMark kind={ours} /></td>
+                      <td><CompareMark kind={theirs} /></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="compare-note">Tarjeta genérica = tarjetas NFC estándar, sin diseño personalizado ni panel. La entrega depende de cada proveedor.</p>
           </div>
         </section>
 
