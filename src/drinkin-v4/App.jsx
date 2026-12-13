@@ -150,6 +150,109 @@ function CheckList({ items }) {
   )
 }
 
+const TABLE_FEATURES = [
+  ['Order from the table', 'Guests browse the menu and send drinks and bottles straight to the bar.'],
+  ['Call the waiter in one tap', 'The table number lights up so staff spot it across the club.'],
+  ['Ask for the bill', 'No waiting for the check at the end of the night.'],
+]
+
+const TABLE_CATEGORIES = ['Bottles', 'Cocktails', 'Tequila & mezcal', 'Beer', 'Shots', 'Mixers']
+
+const TABLE_PRODUCTS = [
+  ['Moët & Chandon Brut', '750 ml', '$3,200'],
+  ['Don Julio 70', '700 ml', '$2,800'],
+  ['Grey Goose', '750 ml', '$2,400'],
+  ['Johnnie Walker Black', '750 ml', '$2,100'],
+  ["Buchanan's 12", '750 ml', '$2,300'],
+  ['Mixers pack', '6 sodas + ice', '$350'],
+]
+
+const TABLE_ORDERS = [
+  ['Moët & Chandon Brut', 'x1 · Preparing', '$3,200'],
+  ['Mixers pack', 'x1 · Free tonight', '$0'],
+  ['Ice bucket', 'x1', 'Included'],
+]
+
+function TableScreen() {
+  return (
+    <div className="ts-stage" aria-hidden="true">
+      <div className="ts-screen">
+        <div className="ts-side">
+          <p className="ts-club">Nightclub</p>
+          <p className="ts-powered">powered by DrinkIn</p>
+          <div className="ts-gap" />
+          <p className="ts-chip">VIP · TABLE 12</p>
+          <div className="ts-gap" />
+          <p className="ts-menu-label">MENU</p>
+          {TABLE_CATEGORIES.map((category) => (
+            <p className={category === 'Bottles' ? 'ts-cat is-on' : 'ts-cat'} key={category}>{category}</p>
+          ))}
+          <div className="ts-spacer" />
+          <p className="ts-call">
+            <img src="/drinkin-v4/table-icon-bell.svg" alt="" width="11.2" height="11.2" />
+            Call the waiter
+          </p>
+          <p className="ts-pay">Ask for the bill</p>
+        </div>
+        <div className="ts-menu">
+          <div className="ts-menu-head">
+            <p>Bottle service</p>
+            <small>Order straight to the bar from your table</small>
+          </div>
+          <div className="ts-promo">
+            <div>
+              <small>TONIGHT</small>
+              <p className="ts-promo-title">Free mixers with any bottle</p>
+              <span>VIP tables only, until 2 AM</span>
+            </div>
+            <p className="ts-add">Add to order</p>
+          </div>
+          <div className="ts-grid">
+            {[0, 1].map((row) => (
+              <div className="ts-grid-row" key={row}>
+                {TABLE_PRODUCTS.slice(row * 3, row * 3 + 3).map(([name, size, price]) => (
+                  <article className="ts-card" key={name}>
+                    <div className="ts-photo" />
+                    <p>{name}</p>
+                    <small>{size}</small>
+                    <div className="ts-price">
+                      <b>{price}</b>
+                      <span>+</span>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="ts-order">
+          <div className="ts-order-head">
+            <p>Your table</p>
+            <small>Table 12 · VIP · 4 guests</small>
+          </div>
+          <i />
+          {TABLE_ORDERS.map(([name, meta, price]) => (
+            <div className="ts-line" key={name}>
+              <div>
+                <p>{name}</p>
+                <small>{meta}</small>
+              </div>
+              <b>{price}</b>
+            </div>
+          ))}
+          <div className="ts-spacer" />
+          <i />
+          <div className="ts-total">
+            <span>Total</span>
+            <b>$3,200</b>
+          </div>
+          <p className="ts-send">Send to bar</p>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export default function App() {
   return (
     <div className="page" id="top">
@@ -357,6 +460,42 @@ export default function App() {
                 <i style={{ background: swatch.color }} />
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="tables" id="table-screens">
+        <div className="tables-fit">
+          <div className="tables-row">
+            <div className="tables-copy">
+              <p className="tables-pill">PREMIUM ADD-ON · VIP TABLES</p>
+              <h2>
+                A screen at every
+                <br />
+                VIP table.
+              </h2>
+              <p className="tables-lead">
+                DrinkIn Table Screens put the menu, the order and the waiter right on the table. Your VIP guests order more, wait less and feel the night is all theirs.
+              </p>
+              <ul className="tables-features">
+                {TABLE_FEATURES.map(([title, body]) => (
+                  <li key={title}>
+                    <img src="/drinkin-v4/table-icon-check.svg" alt="" width="24" height="24" />
+                    <div>
+                      <h3>{title}</h3>
+                      <p>{body}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              <div className="tables-actions">
+                <a className="tables-btn tables-btn-primary" href={CONTACT_HREF}>Ask about a pilot</a>
+                <a className="tables-btn tables-btn-secondary" href="#how-it-works">See how it works</a>
+              </div>
+            </div>
+            <div className="ts-slot">
+              <TableScreen />
+            </div>
           </div>
         </div>
       </section>
