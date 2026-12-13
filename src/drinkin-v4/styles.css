@@ -1528,27 +1528,32 @@ ul {
   position: absolute;
 }
 
-/* Figma 208:1857. Same white 0.08 → 0 at 72% as the other section glows. */
+/* Figma 208:1857, enlarged and brighter so the pool reads behind the heading. */
 .tables-light-title {
-  left: calc(80px - 212.5px * (100cqw / 1280px));
-  top: calc(120px - 19px * (100cqw / 1280px));
-  width: calc(920px * (100cqw / 1280px));
-  height: calc(280px * (100cqw / 1280px));
-  background: radial-gradient(ellipse 50% 50% at center, rgba(255, 255, 255, 0.08) 0%, transparent 72%);
+  left: calc(80px + 247.5px * (100cqw / 1280px) - 640px * (100cqw / 1280px));
+  top: calc(120px + 121px * (100cqw / 1280px) - 210px * (100cqw / 1280px));
+  width: calc(1280px * (100cqw / 1280px));
+  height: calc(420px * (100cqw / 1280px));
+  background: radial-gradient(
+    ellipse 50% 50% at center,
+    rgba(255, 255, 255, 0.42) 0%,
+    rgba(255, 255, 255, 0.16) 36%,
+    transparent 74%
+  );
 }
 
-/* Figma 208:1858. Centered on the tablet: the light behind it and the halo around the frame. */
+/* Figma 208:1858, enlarged so the halo shows around the smaller tablet. */
 .tables-light-tablet {
-  left: calc(80px + 430.68px * (100cqw / 1280px));
-  top: calc(120px - 14.5px * (100cqw / 1280px));
-  width: calc(1000px * (100cqw / 1280px));
-  height: calc(620px * (100cqw / 1280px));
+  left: calc(80px + 930.68px * (100cqw / 1280px) - 700px * (100cqw / 1280px));
+  top: calc(120px + 295.5px * (100cqw / 1280px) - 430px * (100cqw / 1280px));
+  width: calc(1400px * (100cqw / 1280px));
+  height: calc(860px * (100cqw / 1280px));
   background: radial-gradient(
     ellipse 70.711% 70.711% at center,
-    rgba(255, 255, 255, 0.1) 0%,
-    rgba(255, 255, 255, 0.055) 28%,
-    rgba(255, 255, 255, 0.02) 52%,
-    transparent 72%
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(255, 255, 255, 0.22) 28%,
+    rgba(255, 255, 255, 0.08) 52%,
+    transparent 78%
   );
 }
 
@@ -1577,18 +1582,37 @@ ul {
   align-items: flex-start;
   gap: 28px;
   width: 560px;
+  max-width: 100%;
   flex: none;
 }
 
 .tables-pill {
-  padding: 8px 14px;
+  position: relative;
+  padding: 8px 16px;
   border-radius: 999px;
-  background: var(--surface);
+  background: linear-gradient(180deg, #4a4a52 0%, #2c2c31 46%, #141416 100%);
   color: var(--white);
   font-size: 13px;
   font-weight: 600;
   line-height: 16px;
   letter-spacing: 0.78px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.55);
+}
+
+.tables-pill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.08) 46%, rgba(255, 255, 255, 0.24));
+  pointer-events: none;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
 }
 
 .tables h2 {
@@ -1609,13 +1633,19 @@ ul {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  width: 520px;
+  width: min(520px, 100%);
 }
 
 .tables-features li {
   display: flex;
   align-items: flex-start;
   gap: 14px;
+  max-width: 100%;
+}
+
+.tables-features li > div {
+  min-width: 0;
+  flex: 1;
 }
 
 .tables-features img {
@@ -1683,6 +1713,8 @@ ul {
   border-radius: 34px;
   background: #1a1a1a;
   text-size-adjust: 100%;
+  transform: scale(0.82);
+  transform-origin: center;
 }
 
 .ts-halo {
@@ -2045,10 +2077,15 @@ ul {
     z-index: 0;
     left: 50%;
     top: 50%;
-    width: 920px;
-    height: 280px;
+    width: min(1280px, 150vw);
+    height: 420px;
     transform: translate(-50%, -50%);
-    background: radial-gradient(ellipse 50% 50% at center, rgba(255, 255, 255, 0.08) 0%, transparent 72%);
+    background: radial-gradient(
+      ellipse 50% 50% at center,
+      rgba(255, 255, 255, 0.46) 0%,
+      rgba(255, 255, 255, 0.18) 38%,
+      transparent 76%
+    );
     pointer-events: none;
   }
 
@@ -2073,8 +2110,8 @@ ul {
 
   .tables-copy,
   .tables-features {
-    width: auto;
-    max-width: 560px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .tables h2 {
@@ -2090,16 +2127,17 @@ ul {
     container-type: inline-size;
     position: relative;
     width: 100%;
-    height: calc(497.04px * min(100cqw, 698.64px) / 698.64px);
+    height: calc(497.04px * 0.82 * min(100cqw, 698.64px) / 698.64px);
     overflow: visible;
   }
 
   .ts-frame {
     position: absolute;
     top: 0;
-    left: 0;
-    transform-origin: top left;
-    transform: scale(calc(min(100cqw, 698.64px) / 698.64px));
+    left: 50%;
+    margin-left: -349.32px;
+    transform-origin: top center;
+    transform: scale(calc(0.82 * min(100cqw, 698.64px) / 698.64px));
   }
 
   .ts-halo {
@@ -2108,15 +2146,15 @@ ul {
     z-index: 0;
     left: 50%;
     top: 50%;
-    width: 1000px;
-    height: 620px;
+    width: 980px;
+    height: 720px;
     transform: translate(-50%, -50%);
     background: radial-gradient(
-      ellipse 70.711% 70.711% at center,
-      rgba(255, 255, 255, 0.1) 0%,
-      rgba(255, 255, 255, 0.055) 28%,
-      rgba(255, 255, 255, 0.02) 52%,
-      transparent 72%
+      ellipse 50% 50% at center,
+      rgba(255, 255, 255, 0.7) 0%,
+      rgba(255, 255, 255, 0.42) 58%,
+      rgba(255, 255, 255, 0.16) 80%,
+      transparent 100%
     );
     pointer-events: none;
   }
@@ -2124,6 +2162,7 @@ ul {
   .ts-stage {
     position: relative;
     z-index: 1;
+    transform: none;
   }
 }
 

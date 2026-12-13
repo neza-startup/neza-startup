@@ -472,7 +472,7 @@ export default function App() {
         <div className="tables-fit">
           <div className="tables-row">
             <div className="tables-copy">
-              <p className="tables-pill">PREMIUM ADD-ON · VIP TABLES</p>
+              <p className="tables-pill">VIP TABLES</p>
               <div className="tables-title">
                 <h2>
                   A screen at every
