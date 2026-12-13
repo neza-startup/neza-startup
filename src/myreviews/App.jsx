@@ -536,7 +536,7 @@ export default function App() {
             <div className="price-plans">
               {PLANS.map((plan) => (
                 <article className="price-card" key={plan.title}>
-                  <div className={`price-visual ${plan.product}`}>
+                  <div className="price-visual" data-product={plan.product}>
                     <img src={plan.src} alt="" width={plan.width} height={plan.height} />
                   </div>
                   <div className="price-text">

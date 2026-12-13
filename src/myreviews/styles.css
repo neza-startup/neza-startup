@@ -1599,14 +1599,14 @@ a {
   max-width: none;
 }
 
-.price-visual.tarjeta img { width: 144px; height: 218px; }
-.price-visual.placa img { width: 217px; height: 217px; }
-.price-visual.stand img { width: 146px; height: 200px; }
+.price-visual[data-product="tarjeta"] img { width: 144px; height: 218px; }
+.price-visual[data-product="placa"] img { width: 217px; height: 217px; }
+.price-visual[data-product="stand"] img { width: 146px; height: 200px; }
 
 @media (min-width: 1320px) {
-  .price-visual.tarjeta img { left: 103.94px; top: 10.05px; transform: none; }
-  .price-visual.placa img { left: 76.83px; top: 16px; transform: none; }
-  .price-visual.stand img { left: 103.11px; top: 15px; transform: none; }
+  .price-visual[data-product="tarjeta"] img { left: 103.94px; top: 10.05px; transform: none; }
+  .price-visual[data-product="placa"] img { left: 76.83px; top: 16px; transform: none; }
+  .price-visual[data-product="stand"] img { left: 103.11px; top: 15px; transform: none; }
 }
 
 .price-text {
