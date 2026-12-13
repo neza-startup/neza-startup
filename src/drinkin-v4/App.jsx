@@ -465,15 +465,21 @@ export default function App() {
       </section>
 
       <section className="tables" id="table-screens">
+        <div className="tables-lights" aria-hidden="true">
+          <div className="tables-light tables-light-title" />
+          <div className="tables-light tables-light-tablet" />
+        </div>
         <div className="tables-fit">
           <div className="tables-row">
             <div className="tables-copy">
               <p className="tables-pill">PREMIUM ADD-ON · VIP TABLES</p>
-              <h2>
-                A screen at every
-                <br />
-                VIP table.
-              </h2>
+              <div className="tables-title">
+                <h2>
+                  A screen at every
+                  <br />
+                  VIP table.
+                </h2>
+              </div>
               <p className="tables-lead">
                 DrinkIn Table Screens put the menu, the order and the waiter right on the table. Your VIP guests order more, wait less and feel the night is all theirs.
               </p>
@@ -494,7 +500,10 @@ export default function App() {
               </div>
             </div>
             <div className="ts-slot">
-              <TableScreen />
+              <div className="ts-frame">
+                <div className="ts-halo" aria-hidden="true" />
+                <TableScreen />
+              </div>
             </div>
           </div>
         </div>

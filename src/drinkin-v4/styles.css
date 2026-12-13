@@ -1508,16 +1508,56 @@ ul {
 }
 
 .tables {
+  position: relative;
   width: min(1440px, 100%);
   margin-inline: auto;
   padding: 120px var(--gutter);
+  overflow: clip;
   scroll-margin-top: 16px;
+  container-type: inline-size;
+}
+
+.tables-lights {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.tables-light {
+  position: absolute;
+}
+
+/* Figma 208:1857. Same white 0.08 → 0 at 72% as the other section glows. */
+.tables-light-title {
+  left: calc(80px - 212.5px * (100cqw / 1280px));
+  top: calc(120px - 19px * (100cqw / 1280px));
+  width: calc(920px * (100cqw / 1280px));
+  height: calc(280px * (100cqw / 1280px));
+  background: radial-gradient(ellipse 50% 50% at center, rgba(255, 255, 255, 0.08) 0%, transparent 72%);
+}
+
+/* Figma 208:1858. Centered on the tablet: the light behind it and the halo around the frame. */
+.tables-light-tablet {
+  left: calc(80px + 430.68px * (100cqw / 1280px));
+  top: calc(120px - 14.5px * (100cqw / 1280px));
+  width: calc(1000px * (100cqw / 1280px));
+  height: calc(620px * (100cqw / 1280px));
+  background: radial-gradient(
+    ellipse 70.711% 70.711% at center,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.055) 28%,
+    rgba(255, 255, 255, 0.02) 52%,
+    transparent 72%
+  );
 }
 
 .tables-fit {
+  position: relative;
+  z-index: 1;
   container-type: inline-size;
   width: 100%;
-  height: calc(655px * 100cqw / 1280px);
+  height: calc(591px * 100cqw / 1280px);
   overflow: clip;
 }
 
@@ -1526,7 +1566,7 @@ ul {
   align-items: center;
   justify-content: space-between;
   width: 1280px;
-  height: 655px;
+  height: 591px;
   transform-origin: top left;
   transform: scale(calc(100cqw / 1280px));
 }
@@ -1643,6 +1683,10 @@ ul {
   border-radius: 34px;
   background: #1a1a1a;
   text-size-adjust: 100%;
+}
+
+.ts-halo {
+  display: none;
 }
 
 .ts-screen {
@@ -1987,6 +2031,32 @@ ul {
     padding-bottom: 48px;
   }
 
+  .tables-lights {
+    display: none;
+  }
+
+  .tables-title {
+    position: relative;
+  }
+
+  .tables-title::before {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    left: 50%;
+    top: 50%;
+    width: 920px;
+    height: 280px;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(ellipse 50% 50% at center, rgba(255, 255, 255, 0.08) 0%, transparent 72%);
+    pointer-events: none;
+  }
+
+  .tables-title h2 {
+    position: relative;
+    z-index: 1;
+  }
+
   .tables-fit {
     height: auto;
     overflow: visible;
@@ -2021,15 +2091,39 @@ ul {
     position: relative;
     width: 100%;
     height: calc(497.04px * min(100cqw, 698.64px) / 698.64px);
-    overflow: clip;
+    overflow: visible;
   }
 
-  .ts-stage {
+  .ts-frame {
     position: absolute;
     top: 0;
     left: 0;
     transform-origin: top left;
     transform: scale(calc(min(100cqw, 698.64px) / 698.64px));
+  }
+
+  .ts-halo {
+    display: block;
+    position: absolute;
+    z-index: 0;
+    left: 50%;
+    top: 50%;
+    width: 1000px;
+    height: 620px;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(
+      ellipse 70.711% 70.711% at center,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0.055) 28%,
+      rgba(255, 255, 255, 0.02) 52%,
+      transparent 72%
+    );
+    pointer-events: none;
+  }
+
+  .ts-stage {
+    position: relative;
+    z-index: 1;
   }
 }
 
