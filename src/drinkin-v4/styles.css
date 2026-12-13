@@ -363,7 +363,7 @@ ul {
 }
 
 .how {
-  padding: 120px var(--gutter) 40px;
+  padding: 120px var(--gutter) 12px;
   scroll-margin-top: 16px;
 }
 
@@ -438,7 +438,7 @@ ul {
 
 .split {
   position: relative;
-  padding: 60px var(--gutter) 40px;
+  padding: 88px var(--gutter) 40px;
   overflow: clip;
   scroll-margin-top: 16px;
 }
@@ -447,15 +447,15 @@ ul {
   content: '';
   position: absolute;
   z-index: 0;
-  top: -90px;
-  left: -24px;
-  width: min(640px, 86%);
-  height: 300px;
+  top: 0;
+  left: 0;
+  width: min(920px, 82%);
+  height: 240px;
   background: radial-gradient(
-    ellipse 50% 50% at center,
-    rgba(255, 255, 255, 0.23) 0%,
-    rgba(255, 255, 255, 0.09) 36%,
-    transparent 74%
+    ellipse 42% 40% at 30% 37%,
+    rgba(255, 255, 255, 0.09) 0%,
+    rgba(255, 255, 255, 0.03) 36%,
+    transparent 62%
   );
   pointer-events: none;
 }
@@ -772,8 +772,16 @@ ul {
     margin-top: 28px;
   }
 
-  .how,
-  .split,
+  .how {
+    padding-top: 64px;
+    padding-bottom: 8px;
+  }
+
+  .split {
+    padding-top: 88px;
+    padding-bottom: 32px;
+  }
+
   .benefits {
     padding-top: 64px;
     padding-bottom: 32px;
