@@ -1314,8 +1314,27 @@ ul {
 }
 
 .v4-feats li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
   padding-left: 20px;
-  border-left: 2px solid var(--surface);
+  border-left: 2px solid #262626;
+}
+
+.v4-feat-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  background: #141414;
+  color: #ededed;
+}
+
+.v4-feats li > div {
+  min-width: 0;
 }
 
 .v4-feats h3 {
