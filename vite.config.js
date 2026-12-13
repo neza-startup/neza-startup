@@ -53,6 +53,11 @@ function mysellosLeadDevPlugin() {
         req.url = '/mysellos.html'
         return next()
       }
+      if (path === '/myreviews' || path === '/myreviews/') {
+        const query = (req.url || '').includes('?') ? req.url.slice(req.url.indexOf('?')) : ''
+        req.url = `/myreviews.html${query}`
+        return next()
+      }
       if (path !== '/api/mysellos-lead') return next()
 
       const send = (status, body) => {
@@ -106,6 +111,7 @@ export default defineConfig({
         mysellos: resolve(root, 'mysellos.html'),
         drinkin: resolve(root, 'drinkin.html'),
         drinkinV4: resolve(root, 'drinkin-v4.html'),
+        myreviews: resolve(root, 'myreviews.html'),
       },
     },
   },

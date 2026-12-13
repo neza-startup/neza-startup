@@ -41,6 +41,26 @@
       "destination": "/drinkin-v4.html"
     },
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "myreviews.nezastartup.com" }],
+      "destination": "/myreviews.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.myreviews.nezastartup.com" }],
+      "destination": "/myreviews.html"
+    },
+    {
+      "source": "/:path((?!assets/|api/|myreviews/).*)",
+      "has": [{ "type": "host", "value": "myreviews.nezastartup.com" }],
+      "destination": "/myreviews.html"
+    },
+    {
+      "source": "/:path((?!assets/|api/|myreviews/).*)",
+      "has": [{ "type": "host", "value": "www.myreviews.nezastartup.com" }],
+      "destination": "/myreviews.html"
+    },
+    {
       "source": "/api/(.*)",
       "destination": "https://neza-startup-backend.vercel.app/api/$1"
     },
