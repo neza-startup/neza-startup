@@ -350,6 +350,7 @@ export default function App() {
               {USES.map(([icon, title, body]) => (
                 <article className="usecase" key={title}>
                   <span className="usecase-icon" aria-hidden="true"><UseIcon name={icon} /></span>
+                  <span className="accent-bar" aria-hidden="true" />
                   <h3>{title}</h3>
                   <p>{body}</p>
                 </article>
