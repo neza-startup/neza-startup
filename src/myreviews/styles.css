@@ -1656,15 +1656,15 @@ a {
 .price-row-panel { gap: 6px; }
 
 .price-num {
-  font-size: 44px;
+  font-size: 38px;
   font-weight: 800;
-  line-height: 53px;
+  line-height: 46px;
   color: var(--ink);
 }
 
 .price-num-lg {
-  font-size: 48px;
-  line-height: 58px;
+  font-size: 42px;
+  line-height: 51px;
 }
 
 .price-mxn {
@@ -1807,7 +1807,7 @@ a {
   flex: none;
   min-height: 354px;
   background: #fff;
-  border: 1.5px dashed var(--line);
+  border: 1.5px solid var(--line);
   border-radius: 32px;
   padding: 28px;
   display: flex;
@@ -2239,9 +2239,9 @@ a {
 
   .price-visual { height: 200px; }
 
-  .price-num { font-size: 40px; line-height: 48px; }
+  .price-num { font-size: 35px; line-height: 42px; }
 
-  .price-num-lg { font-size: 40px; line-height: 48px; }
+  .price-num-lg { font-size: 35px; line-height: 42px; }
 
   .price-btn,
   .price-kit-btn,
