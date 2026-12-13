@@ -198,6 +198,18 @@ a {
   text-align: center;
 }
 
+.section-header .tag,
+.panel-copy .tag {
+  align-self: center;
+  font-size: 15px;
+  padding: 8px 18px;
+  text-transform: none;
+}
+
+.panel-copy .tag {
+  align-self: flex-start;
+}
+
 .hero {
   background: var(--tint);
   padding: 88px 0 40px;
