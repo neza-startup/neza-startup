@@ -199,7 +199,8 @@ a {
 }
 
 .section-header .tag,
-.panel-copy .tag {
+.panel-copy .tag,
+.hero .tag {
   align-self: center;
   font-size: 15px;
   padding: 8px 18px;
