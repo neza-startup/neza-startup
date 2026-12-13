@@ -1618,16 +1618,24 @@ a {
 
 .price-card .price-text h3,
 .price-panel .price-text h3 {
-  font-size: 26px;
+  font-size: 30px;
   font-weight: 700;
-  line-height: 31px;
+  line-height: 1.21;
+  color: var(--ink);
+}
+
+.price-kit .price-text h3 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.21;
+  color: #fff;
 }
 
 .price-card .price-text p,
 .price-panel .price-text p {
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 400;
-  line-height: 19px;
+  line-height: 1.21;
   color: var(--body);
 }
 
@@ -1688,7 +1696,12 @@ a {
   gap: 10px;
 }
 
-.price-bullets .bullet { font-size: 17px; line-height: 21px; }
+.price-bullets .bullet {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.21;
+  color: var(--ink);
+}
 
 .price-spacer { flex: 1 0 26px; }
 
@@ -1754,13 +1767,6 @@ a {
 
 .price-pill-ghost {
   background: rgba(255, 255, 255, 0.15);
-  color: #fff;
-}
-
-.price-kit .price-text h3 {
-  font-size: 30px;
-  font-weight: 700;
-  line-height: 36px;
   color: #fff;
 }
 
@@ -2232,9 +2238,6 @@ a {
   .price-card { padding: 24px; }
 
   .price-visual { height: 200px; }
-
-  .price-card .price-text h3,
-  .price-panel .price-text h3 { font-size: 24px; line-height: 29px; }
 
   .price-num { font-size: 40px; line-height: 48px; }
 
