@@ -531,7 +531,7 @@ export default function App() {
             <Header
               tag="Formatos"
               title="Elige cómo lo quieres en tu negocio"
-              sub="Los tres formatos van personalizados con tu marca. Escríbenos y te cotizamos."
+              sub="Todos los formatos van personalizados con tu marca y se pagan una sola vez. El panel es de cobro mensual."
             />
             <div className="price-plans">
               {PLANS.map((plan) => (
