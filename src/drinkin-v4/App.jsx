@@ -13,7 +13,6 @@ import {
   StarIcon,
   WineIcon,
 } from './icons.jsx'
-import { GoldStar } from '../mysellos/icons.jsx'
 
 const CONTACT_HREF = 'https://www.nezastartup.com/#contact'
 
@@ -472,10 +471,6 @@ export default function App() {
         <div className="tables-fit">
           <div className="tables-row">
             <div className="tables-copy">
-              <p className="tables-pill">
-                <GoldStar size={14} />
-                VIP TABLES
-              </p>
               <div className="tables-title">
                 <h2>
                   A screen at every
