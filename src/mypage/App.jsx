@@ -103,10 +103,10 @@ export default function App() {
         <Section id="faq"><Faq /></Section>
         <Section height={588}><Cotizacion /></Section>
         <Section height={397}><Footer /></Section>
+        <a className="mp-float" href={WHATSAPP_URL} target="_blank" rel="noreferrer" aria-label="Mándanos mensaje por WhatsApp">
+          <WhatsApp />
+        </a>
       </div>
-      <a className="mp-float" href={WHATSAPP_URL} target="_blank" rel="noreferrer" aria-label="Mándanos mensaje por WhatsApp">
-        <WhatsApp />
-      </a>
     </div>
   )
 }

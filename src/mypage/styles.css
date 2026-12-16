@@ -85,9 +85,9 @@ a {
 }
 
 .mp-float {
-  position: fixed;
+  position: absolute;
+  top: 600px;
   right: 24px;
-  bottom: 24px;
   z-index: 40;
   display: flex;
   text-decoration: none;
@@ -139,9 +139,28 @@ a {
 .slot-ctas { left: 503px; top: 460px; }
 .slot-micro { left: 393px; top: 543px; }
 .slot-stage { left: 80px; top: 586px; width: 1280px; height: 899px; }
-.phone-left { left: 194px; top: 214px; width: 338.8px; height: 605.7px; z-index: 3; }
-.phone-right { left: 818px; top: 248px; width: 338.8px; height: 605.7px; z-index: 3; }
-.phone-center { left: 477.4px; top: 74px; width: 325.3px; height: 674px; z-index: 4; }
+.phone-left {
+  left: 208.363px;
+  top: 241.042px;
+  width: 279.741px;
+  height: 579.653px;
+  z-index: 3;
+  rotate: -6deg;
+}
+.phone-right {
+  left: 858.704px;
+  top: 275.632px;
+  width: 279.741px;
+  height: 579.653px;
+  z-index: 3;
+  rotate: 6deg;
+}
+.phone-center { left: 477.36px; top: 65.55px; width: 325.28px; height: 674.015px; z-index: 4; }
+[data-name="Dots"] > div {
+  background-size: 28px 28px !important;
+  background-repeat: repeat !important;
+  opacity: 0.3;
+}
 .slot-connectors { left: 85.7px; top: 98px; width: 1076.4px; height: 624.7px; z-index: 2; pointer-events: none; }
 .sticker-whatsapp { left: 3.5px; top: 353px; z-index: 5; }
 .sticker-agenda { left: 977px; top: 165.5px; z-index: 5; }
@@ -617,7 +636,7 @@ a {
   .tile-consultorio { width: 292.5px !important; height: 300.6px !important; zoom: calc((100vw - 40px) / 292.5); }
 
   .mp-float [data-name^="Tooltip"] { display: none; }
-  .mp-float { right: 16px; bottom: 16px; }
+  .mp-float { position: fixed; top: auto; right: 16px; bottom: 16px; }
   .mp-faq-answer { width: 100% !important; }
 }
 
