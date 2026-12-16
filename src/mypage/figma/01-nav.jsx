@@ -1,0 +1,53 @@
+const imgIconLink = '/mypage/01-nav/icon-link--8c96f808.svg';
+const imgFaWhatsapp = '/mypage/01-nav/fa-whatsapp--171d38d5.svg';
+
+export default function Nav() {
+  return (
+    <div className="content-stretch flex items-start pt-[24px] px-[80px] relative size-full" data-node-id="651:4387" data-name="Nav">
+      <div className="bg-white border border-[#e4e4e7] border-solid content-stretch drop-shadow-[0px_18px_24px_#3b2a1a17] flex flex-[1_0_0] items-center justify-between min-w-px pl-[24px] pr-[12px] py-[12px] relative rounded-[999px]" data-node-id="651:4388" data-name="Nav pill">
+        <div className="content-stretch flex gap-[10px] items-center relative shrink-0" data-node-id="651:4389" data-name="Logo · myPage">
+          <div className="bg-[#111] content-stretch flex items-center justify-center relative rounded-[12px] shrink-0 size-[38px]" data-node-id="651:4390" data-name="Logo mark">
+            <div className="relative shrink-0 size-[20px]" data-node-id="651:4391" data-name="Icon · link">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconLink} />
+            </div>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-col items-start leading-[normal] not-italic relative shrink-0 whitespace-nowrap" data-node-id="651:4394" data-name="Wordmark">
+            <p className=" font-bold relative shrink-0 text-[#14110f] text-[22px] tracking-[-0.44px]" data-node-id="651:4395">
+              myPage
+            </p>
+            <p className=" font-normal relative shrink-0 text-[#9a928a] text-[11px]" data-node-id="651:4396">
+              by Neza Startup
+            </p>
+          </div>
+        </div>
+        <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex font-medium gap-[36px] items-center leading-[normal] left-1/2 not-italic text-[#5e5750] text-[15px] top-1/2 whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
+          <a href="#que-incluye" className="relative shrink-0" data-node-id="651:4398">
+            Qué incluye
+          </a>
+          <a href="#ejemplos" className="relative shrink-0" data-node-id="651:4399">
+            Ejemplos
+          </a>
+          <a href="#como-funciona" className="relative shrink-0" data-node-id="651:4400">
+            Cómo funciona
+          </a>
+          <a href="#precios" className="relative shrink-0" data-node-id="651:4401">
+            Precios
+          </a>
+          <a href="#faq" className="relative shrink-0" data-node-id="651:4402">
+            FAQ
+          </a>
+        </div>
+        <a href="https://wa.me/527774447232" target="_blank" rel="noreferrer" className="bg-[#111] content-stretch flex gap-[10px] items-center justify-center px-[18px] py-[11px] relative rounded-[999px] shrink-0" data-node-id="651:4403" data-name="Button · Quiero mi página">
+          <div className="overflow-clip relative shrink-0 size-[16px]" data-node-id="651:4404" data-name="Icon · FA whatsapp">
+            <div className="absolute h-[14.005px] left-[1.87px] top-px w-[12.255px]" data-node-id="703:283" data-name="FA · whatsapp">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaWhatsapp} />
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[15px] text-white whitespace-nowrap" data-node-id="651:4407">
+            Quiero mi página
+          </p>
+        </a>
+      </div>
+    </div>
+  );
+}

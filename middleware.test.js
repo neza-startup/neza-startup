@@ -5,6 +5,8 @@ import middleware, {
   drinkinRewritePath,
   drinkinV4Hidden,
   drinkinV4RewritePath,
+  mypageHiddenOnMainSite,
+  mypageRewritePath,
   myreviewsHiddenOnMainSite,
   myreviewsRewritePath,
   mysellosHiddenOnMainSite,
@@ -282,4 +284,72 @@ test('main hosts 404 /myreviews without redirecting, preview hosts serve the pag
   }))
   assert.equal(root.headers.get('x-middleware-rewrite'), null)
   assert.equal(root.headers.get('x-middleware-next'), '1')
+})
+
+test('mypage host serves the landing and leaves other hosts alone', () => {
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/'), '/mypage.html')
+  assert.equal(mypageRewritePath('mypage.nezastartup.com:443', '/index.html'), '/mypage.html')
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/mypage'), '/mypage.html')
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/mypage/'), '/mypage.html')
+  assert.equal(mypageRewritePath('www.mypage.nezastartup.com', '/algo'), '/mypage.html')
+  assert.equal(mypageRewritePath('nezastartup.com', '/'), null)
+  assert.equal(mypageRewritePath('www.nezastartup.com', '/link-in-bio'), null)
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/assets/app.js'), null)
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/api/contact'), null)
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/mypage/favicon.svg'), null)
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/favicon.svg'), null)
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/mypage.html'), null)
+  assert.equal(mypageRewritePath('mysellos.nezastartup.com', '/'), null)
+  assert.equal(mypageRewritePath('myreviews.nezastartup.com', '/'), null)
+  assert.equal(myreviewsRewritePath('mypage.nezastartup.com', '/'), null)
+  assert.equal(mysellosRewritePath('mypage.nezastartup.com', '/'), null)
+})
+
+test('main-site hosts hide /mypage and preview hosts expose it', () => {
+  for (const host of MAIN_HOSTS) {
+    if (host.endsWith('.vercel.app')) {
+      assert.equal(mypageHiddenOnMainSite(host, '/mypage'), false)
+      assert.equal(mypageHiddenOnMainSite(host, '/mypage.html'), false)
+      assert.equal(mypageRewritePath(host, '/mypage'), '/mypage.html')
+      assert.equal(mypageRewritePath(host, '/mypage/'), '/mypage.html')
+      assert.equal(mypageRewritePath(host, '/mypage.html'), null)
+      assert.equal(mypageRewritePath(host, '/'), null)
+    } else {
+      assert.equal(mypageHiddenOnMainSite(host, '/mypage'), true)
+      assert.equal(mypageHiddenOnMainSite(`${host}:443`, '/mypage.html'), true)
+      assert.equal(mypageHiddenOnMainSite(host, '/mypage/'), true)
+      assert.equal(mypageRewritePath(host, '/mypage'), null)
+      assert.equal(mypageRewritePath(host, '/mypage.html'), null)
+    }
+    assert.equal(mypageHiddenOnMainSite(host, '/'), false)
+    assert.equal(mypageHiddenOnMainSite(host, '/mypage/favicon.svg'), false)
+  }
+  assert.equal(mypageHiddenOnMainSite('mypage.nezastartup.com', '/mypage'), false)
+  assert.equal(mypageHiddenOnMainSite('www.mypage.nezastartup.com', '/'), false)
+})
+
+test('main hosts 404 /mypage without redirecting, preview hosts serve the page', () => {
+  for (const host of ['www.nezastartup.com', 'nezastartup.com']) {
+    for (const path of ['/mypage', '/mypage/', '/mypage.html']) {
+      const response = middleware(new Request(`https://${host}${path}?ref=nav`, { headers: { host } }))
+      assert.equal(response.status, 404, `${host} ${path}`)
+      assert.equal(response.headers.get('location'), null)
+      const target = response.headers.get('x-middleware-rewrite')
+      assert.equal(new URL(target).pathname, '/index.html')
+    }
+  }
+
+  const preview = middleware(new Request('https://neza-startup-git-develop.vercel.app/mypage', {
+    headers: { host: 'neza-startup-git-develop.vercel.app' },
+  }))
+  assert.equal(preview.status, 200)
+  assert.equal(preview.headers.get('location'), null)
+  assert.equal(preview.headers.get('x-middleware-rewrite'), '/mypage.html')
+
+  const live = middleware(new Request('https://mypage.nezastartup.com/?ref=nav', {
+    headers: { host: 'mypage.nezastartup.com' },
+  }))
+  assert.equal(live.status, 200)
+  assert.equal(live.headers.get('location'), null)
+  assert.equal(live.headers.get('x-middleware-rewrite'), '/mypage.html')
 })

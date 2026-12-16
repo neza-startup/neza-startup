@@ -39,6 +39,17 @@ const MYREVIEWS_PATHS = new Set([
   '/myreviews.html',
 ])
 
+const MYPAGE_HOSTS = new Set([
+  'mypage.nezastartup.com',
+  'www.mypage.nezastartup.com',
+])
+
+const MYPAGE_PATHS = new Set([
+  '/mypage',
+  '/mypage/',
+  '/mypage.html',
+])
+
 function hostnameOf(host) {
   return String(host || '')
     .split(':')[0]
@@ -120,6 +131,28 @@ export function myreviewsRewritePath(host, pathname) {
   return null
 }
 
+export function mypageHiddenOnMainSite(host, pathname) {
+  const hostname = hostnameOf(host)
+  if (MYPAGE_HOSTS.has(hostname)) return false
+  if (hostname.endsWith('.vercel.app')) return false
+  return MYPAGE_PATHS.has(pathname)
+}
+
+export function mypageRewritePath(host, pathname) {
+  const hostname = hostnameOf(host)
+  if (MYPAGE_HOSTS.has(hostname)) {
+    if (pathname.startsWith('/assets/') || pathname.startsWith('/api/')) return null
+    if (pathname.startsWith('/mypage/') && pathname !== '/mypage/') return null
+    if (pathname === '/mypage.html') return null
+    if (pathname.includes('.') && !pathname.endsWith('.html')) return null
+    return '/mypage.html'
+  }
+  if (hostname.endsWith('.vercel.app') && (pathname === '/mypage' || pathname === '/mypage/')) {
+    return '/mypage.html'
+  }
+  return null
+}
+
 export const config = {
   matcher: [
     '/mysellos',
@@ -128,7 +161,10 @@ export const config = {
     '/myreviews',
     '/myreviews/',
     '/myreviews.html',
-    '/((?!assets/|api/|mysellos/|myreviews/).*)',
+    '/mypage',
+    '/mypage/',
+    '/mypage.html',
+    '/((?!assets/|api/|mysellos/|myreviews/|mypage/).*)',
   ],
 }
 
@@ -147,10 +183,12 @@ export default function middleware(request) {
     if (drinkinHiddenOnMainSite(host, url.pathname)) return notFound(request)
     if (drinkinV4Hidden(host, url.pathname)) return notFound(request)
     if (myreviewsHiddenOnMainSite(host, url.pathname)) return notFound(request)
+    if (mypageHiddenOnMainSite(host, url.pathname)) return notFound(request)
     const destination = mysellosRewritePath(host, url.pathname)
       || drinkinRewritePath(host, url.pathname)
       || drinkinV4RewritePath(host, url.pathname)
       || myreviewsRewritePath(host, url.pathname)
+      || mypageRewritePath(host, url.pathname)
     if (!destination) return next()
     return rewrite(destination)
   } catch (error) {
