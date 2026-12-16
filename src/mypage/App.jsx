@@ -20,14 +20,6 @@ import Cotizacion from './figma/16-cotizacion.jsx'
 import Footer from './figma/17-footer.jsx'
 import WhatsApp from './figma/18-whatsapp-flotante.jsx'
 
-const LINKS = [
-  ['#que-incluye', 'Qué incluye'],
-  ['#ejemplos', 'Ejemplos'],
-  ['#como-funciona', 'Cómo funciona'],
-  ['#precios', 'Precios'],
-  ['#faq', 'FAQ'],
-]
-
 function Section({ id, height, children, className = '' }) {
   return (
     <section id={id} className={`mp-section ${className}`} style={height ? { height } : undefined}>
@@ -81,11 +73,6 @@ export default function App() {
         <a className="mp-skip" href="#que-incluye">Saltar al contenido</a>
         <Section className="mp-nav" height={90}>
           <Nav />
-          <nav className="mp-mobile-links" aria-label="Secciones">
-            {LINKS.map(([href, label]) => (
-              <a key={href} href={href}>{label}</a>
-            ))}
-          </nav>
         </Section>
         <Section id="inicio" height={1595}><Hero /></Section>
         <Section height={76}><Marquee /></Section>

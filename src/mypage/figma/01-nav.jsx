@@ -1,7 +1,18 @@
+import { useState } from 'react'
+
 const imgIconLink = '/mypage/01-nav/icon-link--8c96f808.svg';
 const imgFaWhatsapp = '/mypage/01-nav/fa-whatsapp--171d38d5.svg';
 
+const LINKS = [
+  ['#que-incluye', 'Qué incluye'],
+  ['#ejemplos', 'Ejemplos'],
+  ['#como-funciona', 'Cómo funciona'],
+  ['#precios', 'Precios'],
+  ['#faq', 'FAQ'],
+]
+
 export default function Nav() {
+  const [open, setOpen] = useState(false)
   return (
     <div className="content-stretch flex items-start pt-[24px] px-[80px] relative size-full" data-node-id="651:4387" data-name="Nav">
       <div className="bg-white border border-[#e4e4e7] border-solid content-stretch drop-shadow-[0px_18px_24px_#3b2a1a17] flex flex-[1_0_0] items-center justify-between min-w-px pl-[24px] pr-[12px] py-[12px] relative rounded-[999px]" data-node-id="651:4388" data-name="Nav pill">
@@ -47,6 +58,22 @@ export default function Nav() {
             Quiero mi página
           </p>
         </a>
+        <button
+          type="button"
+          className="mp-burger"
+          aria-label={open ? 'Cerrar menú' : 'Abrir menú'}
+          aria-expanded={open}
+          onClick={() => setOpen((value) => !value)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+      </div>
+      <div className={open ? 'mp-nav-panel is-open' : 'mp-nav-panel'} hidden={!open}>
+        {LINKS.map(([href, label]) => (
+          <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
+        ))}
       </div>
     </div>
   );
