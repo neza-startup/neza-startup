@@ -139,9 +139,9 @@ a {
 .slot-ctas { left: 503px; top: 460px; }
 .slot-micro { left: 393px; top: 543px; }
 .slot-stage { left: 80px; top: 586px; width: 1280px; height: 899px; }
-.phone-left { left: 178.8px; top: 228px; width: 338.8px; height: 605.7px; z-index: 3; }
-.phone-right { left: 829.2px; top: 262.6px; width: 338.8px; height: 605.7px; z-index: 3; }
-.phone-center { left: 477.4px; top: 65.5px; width: 325.3px; height: 674px; z-index: 4; }
+.phone-left { left: 194px; top: 214px; width: 338.8px; height: 605.7px; z-index: 3; }
+.phone-right { left: 818px; top: 248px; width: 338.8px; height: 605.7px; z-index: 3; }
+.phone-center { left: 477.4px; top: 74px; width: 325.3px; height: 674px; z-index: 4; }
 .slot-connectors { left: 85.7px; top: 98px; width: 1076.4px; height: 624.7px; z-index: 2; pointer-events: none; }
 .sticker-whatsapp { left: 3.5px; top: 353px; z-index: 5; }
 .sticker-agenda { left: 977px; top: 165.5px; z-index: 5; }
@@ -210,7 +210,7 @@ a {
 .carrusel-caption {
   position: absolute;
   left: 340px;
-  top: 542.7px;
+  top: 612.7px;
   width: 600px;
   display: flex;
   flex-direction: column;
@@ -222,7 +222,7 @@ a {
 .carrusel-controls {
   position: absolute;
   left: 531px;
-  top: 630.7px;
+  top: 700.7px;
   display: flex;
   align-items: center;
   gap: 24px;
@@ -283,6 +283,12 @@ a {
 .mp-input::placeholder { color: #9a928a; }
 [data-name^="Input"]:focus-within { border-color: #111 !important; }
 .mp-error { margin: -4px 0 0; color: #d9232a; font-size: 13px; line-height: 1.4; }
+
+[data-name^="Chip ·"] p {
+  width: auto !important;
+  height: auto !important;
+  white-space: nowrap !important;
+}
 
 [data-giro] { cursor: pointer; }
 [data-giro][aria-pressed="false"] {
