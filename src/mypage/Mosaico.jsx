@@ -7,7 +7,7 @@ import Consultorio from './figma/12-mosaico/859-1921.jsx'
 
 export default function Mosaico() {
   return (
-    <div className="mp-mosaico" data-name="CTA · Mosaico · Shots">
+    <div className="mp-mosaico mp-desk-swap" data-name="CTA · Mosaico · Shots">
       <div className="slot slot-auto mosaico-header"><Header /></div>
       <div className="mosaico-bento">
         <div className="mosaico-tile tile-barberia"><Barberia /></div>

@@ -10,7 +10,7 @@ const imgFaWhatsapp = '/mypage/14-modulos-iconos/fa-whatsapp--c88481c1.svg';
 
 export default function ModulosIconos() {
   return (
-    <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="823:253" data-name="Módulos · Íconos">
+    <div className="mp-desk-swap bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="823:253" data-name="Módulos · Íconos">
       <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-center not-italic relative shrink-0 text-center w-[980px]" data-node-id="823:254" data-name="Section header">
         <p className=" font-bold leading-[1.08] min-w-full relative shrink-0 text-[#14110f] text-[52px] tracking-[-1.3px] w-[min-content]" data-node-id="823:257">
           Todo lo que tu negocio necesita

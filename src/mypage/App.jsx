@@ -19,6 +19,11 @@ import Faq from './figma/15-faq.jsx'
 import Cotizacion from './figma/16-cotizacion.jsx'
 import Footer from './figma/17-footer.jsx'
 import WhatsApp from './figma/18-whatsapp-flotante.jsx'
+import HeroMobile from './mobile/HeroMobile.jsx'
+import ComparacionMobile from './mobile/ComparacionMobile.jsx'
+import PreciosMobile from './mobile/PreciosMobile.jsx'
+import MosaicoMobile from './mobile/MosaicoMobile.jsx'
+import IconosMobile from './mobile/IconosMobile.jsx'
 
 function Section({ id, height, children, className = '' }) {
   return (
@@ -74,19 +79,19 @@ export default function App() {
         <Section className="mp-nav" height={90}>
           <Nav />
         </Section>
-        <Section id="inicio" height={1595}><Hero /></Section>
+        <Section id="inicio" height={1595}><Hero /><HeroMobile /></Section>
         <Section height={76}><Marquee /></Section>
         <Section height={683}><Problema /></Section>
         <Section id="que-incluye" height={1232}><Modulos /></Section>
         <Section id="ejemplos" height={1231}><Carrusel /></Section>
         <Section height={799.5}><Personalizada /></Section>
         <Section id="como-funciona" height={1309}><ComoFunciona /></Section>
-        <Section height={1128}><Comparacion /></Section>
-        <Section id="precios" height={1012}><Precios /></Section>
+        <Section height={1128}><Comparacion /><ComparacionMobile /></Section>
+        <Section id="precios" height={1012}><Precios /><PreciosMobile /></Section>
         <Section height={852}><Testimonio /></Section>
-        <Section height={922.5}><Mosaico /></Section>
+        <Section height={922.5}><Mosaico /><MosaicoMobile /></Section>
         <Section><Formulario /></Section>
-        <Section height={804}><ModulosIconos /></Section>
+        <Section height={804}><ModulosIconos /><IconosMobile /></Section>
         <Section id="faq"><Faq /></Section>
         <Section height={588}><Cotizacion /></Section>
         <Section height={397}><Footer /></Section>

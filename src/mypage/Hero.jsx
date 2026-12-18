@@ -25,7 +25,7 @@ function Slot({ className, children }) {
 
 export default function Hero() {
   return (
-    <div className="mp-hero" data-name="Hero · Shots">
+    <div className="mp-hero mp-desk-swap" data-name="Hero · Shots">
       <Slot className="slot slot-dots"><DotGrid /></Slot>
       <Slot className="slot slot-auto slot-pill"><Pill /></Slot>
       <Slot className="slot slot-h1"><H1 /></Slot>
