@@ -26,7 +26,7 @@
   .mp-m-dots-tile {
     background-repeat: repeat;
     background-position: top left;
-    background-size: 100px 100px;
+    background-size: 28px 28px;
     opacity: 0.3;
   }
   .mp-m-dots-fade {
@@ -101,8 +101,9 @@
   .mp-m-trust-grid { width: 15.75px; height: 18px; }
   .mp-m-stage-fit {
     width: 100%;
+    max-width: 350px;
+    aspect-ratio: 350 / 586;
     container-type: inline-size;
-    height: calc(586 * 100cqw / 350);
     position: relative;
   }
   .mp-m-stage {
@@ -184,16 +185,17 @@
     justify-content: center;
     gap: 10px;
     width: 100%;
-    min-height: 55px;
-    padding: 17px 28px;
+    height: 55px;
+    padding: 0 28px;
     border-radius: 999px;
     font-size: 17px;
     font-weight: 600;
+    line-height: 1;
     text-decoration: none;
     box-sizing: border-box;
   }
   .mp-m-cta-dark { background: #111; color: #fff; }
-  .mp-m-cta-light { background: #fff; color: #14110f; border: 1px solid #e4e4e7; min-height: 57px; }
+  .mp-m-cta-light { background: #fff; color: #14110f; border: 1px solid #e4e4e7; height: 57px; }
   .mp-m-cta-icon, .mp-m-cta-arrow { width: 20px; height: 20px; }
 
   .mp-m-block, .mp-m-icons {
@@ -291,7 +293,7 @@
   }
   .mp-m-card-lite .mp-m-row { border-top-color: #e4e4e7; }
   .mp-m-row > span:last-child { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-  .mp-m-row small { font-size: 14px; font-weight: 600; color: #a1a1aa; }
+  .mp-m-row small { font-size: 14px; font-weight: 600; line-height: 16px; color: #a1a1aa; }
   .mp-m-row strong { font-size: 16px; font-weight: 600; line-height: 21px; color: #fff; }
   .mp-m-row b { font-size: 16px; font-weight: 500; line-height: 21px; color: #71717a; }
   .mp-m-dot {
@@ -340,19 +342,19 @@
   .mp-m-plan header { display: flex; flex-direction: column; gap: 8px; }
   .mp-m-plan h3 { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.12; letter-spacing: -0.39px; color: #14110f; }
   .mp-m-plan.is-dark h3 { color: #fff; }
-  .mp-m-plan header p { margin: 0; font-size: 15px; font-weight: 400; color: #5e5750; }
+  .mp-m-plan header p { margin: 0; font-size: 15px; font-weight: 400; line-height: normal; color: #5e5750; }
   .mp-m-plan.is-dark header p, .mp-m-plan.is-dark .mp-m-price span { color: #d4d4d8; }
   .mp-m-price { display: flex; flex-direction: column; gap: 4px; }
-  .mp-m-price span { font-size: 15px; font-weight: 500; color: #5e5750; }
-  .mp-m-price p { margin: 0; display: flex; align-items: baseline; gap: 1px; }
-  .mp-m-price strong { font-size: 40px; font-weight: 700; color: #14110f; }
+  .mp-m-price span { font-size: 15px; font-weight: 500; line-height: normal; color: #5e5750; }
+  .mp-m-price p { margin: 0; display: flex; align-items: baseline; gap: 1px; line-height: normal; }
+  .mp-m-price strong { font-size: 40px; font-weight: 700; line-height: normal; color: #14110f; }
   .mp-m-plan.is-dark .mp-m-price strong { color: #fff; }
   .mp-m-price em { font-style: normal; font-size: 20px; font-weight: 600; color: #5e5750; }
   .mp-m-plan.is-dark .mp-m-price em { color: #d4d4d8; }
   .mp-m-plan hr { width: 100%; height: 1px; margin: 0; border: 0; background: #e4e4e7; }
   .mp-m-plan.is-dark hr { background: #3f3f46; }
   .mp-m-plan ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
-  .mp-m-plan li { display: flex; align-items: center; gap: 12px; font-size: 16px; font-weight: 500; color: #14110f; }
+  .mp-m-plan li { display: flex; align-items: center; gap: 12px; font-size: 16px; font-weight: 500; line-height: normal; color: #14110f; }
   .mp-m-plan.is-dark li { color: #fff; }
   .mp-m-plan li span {
     width: 26px;
@@ -382,8 +384,8 @@
 
   .mp-m-mosaic-fit {
     width: min(350px, 100%);
+    aspect-ratio: 350 / 605.54;
     container-type: inline-size;
-    height: calc((511.54 + 16 + 78) * 100cqw / 350);
   }
   .mp-m-mosaic-scale {
     width: 350px;
@@ -411,7 +413,8 @@
     align-items: center;
     justify-content: center;
   }
-  .mp-m-biz-chip img { width: 13.462px; height: 13.462px; object-fit: contain; }
+  .mp-m-biz-chip img,
+  .mp-m-biz-chip svg { width: 13.462px; height: 13.462px; display: block; object-fit: contain; }
   .mp-m-biz h3 {
     position: absolute;
     left: 23.56px;
@@ -478,7 +481,8 @@
     box-sizing: border-box;
   }
   .mp-m-chips button.is-on span { box-shadow: 0 0 0 2px #111; }
-  .mp-m-chips img { width: 21.333px; height: 21.333px; object-fit: contain; }
+  .mp-m-chips img,
+  .mp-m-chips svg { width: 21.333px; height: 21.333px; display: block; object-fit: contain; }
 
   .mp-m-icon-grid {
     width: min(350px, 100%);
