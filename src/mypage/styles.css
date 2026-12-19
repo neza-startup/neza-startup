@@ -929,10 +929,11 @@ a {
     background: #fff;
     border-radius: 14px;
     padding: 10px 14px;
+    box-shadow: 0 4px 12px -2px rgba(18, 18, 23, 0.07);
   }
-  .mp-como-bubble { background: #26d466; color: #fff; font-size: 14px; font-weight: 600; }
+  .mp-como-bubble { background: #26d466; color: #fff; font-size: 14px; font-weight: 600; border-radius: 14px 14px 14px 4px; }
   .mp-como-bubble img, .mp-como-ok img { width: 20px; height: 20px; }
-  .mp-como-ok { color: #18181b; font-size: 14px; font-weight: 600; border: 1px solid #e4e4e7; }
+  .mp-como-ok { color: #18181b; font-size: 14px; font-weight: 600; border: 1px solid #e4e4e7; border-radius: 14px 14px 4px 14px; }
   .mp-como-link { font-size: 13px; font-weight: 600; color: #18181b; border: 1px solid #e4e4e7; border-radius: 12px; }
   .mp-como-link img { width: 14px; height: 14px; }
   .mp-como-swatches { width: 218px; height: 34px; }
@@ -965,7 +966,7 @@ a {
     gap: 19.2px !important;
     transform: scale(0.85);
     transform-origin: top left;
-    margin-left: 16px;
+    margin-left: 0;
   }
 
   [data-name="Comparación · dos tarjetas"],
