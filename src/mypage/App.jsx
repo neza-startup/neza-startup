@@ -76,7 +76,19 @@ export default function App() {
 
   return (
     <>
-      <div className="mp-nav-blur" aria-hidden="true" />
+      <div
+        className="mp-nav-blur"
+        aria-hidden="true"
+        ref={(node) => {
+          if (!node) return
+          node.style.setProperty('backdrop-filter', 'blur(12px)')
+          node.style.setProperty('-webkit-backdrop-filter', 'blur(12px)')
+        }}
+        style={{
+          backdropFilter: 'blur(12px)',
+          WebkitBackdropFilter: 'blur(12px)',
+        }}
+      />
       <div className="mp-scale">
         <div className="mp-canvas" ref={canvasRef}>
           <a className="mp-skip" href="#que-incluye">Saltar al contenido</a>
