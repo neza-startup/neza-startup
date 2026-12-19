@@ -30,8 +30,10 @@ export default function TestimoniosElPadrinoRelojero() {
         <div className="absolute bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col gap-[20px] items-start left-[170px] overflow-clip px-[44px] py-[36px] rounded-[28px] shadow-[0px_8px_28px_-6px_#0000000f] top-[30px] w-[760px]" data-node-id="891:531" data-name="Testimonio · El Padrino Relojero (frente)">
           <div className="content-stretch flex items-center justify-between overflow-clip relative shrink-0 w-full" data-node-id="891:532" data-name="Comilla y etiqueta">
             <div className="content-stretch flex gap-[12px] items-center relative shrink-0" data-node-id="894:268" data-name="Comilla e Instagram">
-              <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#d9232a] text-[88px] whitespace-nowrap" data-node-id="891:533">
-                “
+              <p className="relative shrink-0" data-node-id="891:533" aria-hidden="true">
+                <svg className="mp-quote" viewBox="0 0 29 23" width="29" height="23" aria-hidden="true">
+                  <path fill="#D9232A" d="M11.6 1.1C6.4 3.2 2.8 7.6 2.4 12.6c-.3 3.8 1.8 7 5 8.2 2.4.9 5 .1 6.3-1.9 1.4-2.1 1-4.9-.8-6.6-1.3-1.3-3.3-1.6-4.9-.8.7-2.8 2.8-5.4 5.8-7.1L11.6 1.1zm14.4 0C20.8 3.2 17.2 7.6 16.8 12.6c-.3 3.8 1.8 7 5 8.2 2.4.9 5 .1 6.3-1.9 1.4-2.1 1-4.9-.8-6.6-1.3-1.3-3.3-1.6-4.9-.8.7-2.8 2.8-5.4 5.8-7.1L26 1.1z" />
+                </svg>
               </p>
               <div className="absolute content-stretch flex gap-[6px] items-center left-[46.59px] top-[19.64px]" data-node-id="895:258" data-name="Instagram · usuario e icono">
                 <a className="[word-break:break-word] block font-semibold leading-[0] not-italic relative shrink-0 text-[#14110f] text-[18px] whitespace-nowrap" href="https://www.instagram.com/elpadrino_relojero/" data-node-id="894:269" target="_blank" rel="noreferrer">

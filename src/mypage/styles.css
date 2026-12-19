@@ -272,6 +272,7 @@ a {
 .mp-dots { width: 82px; height: 10px; display: flex; align-items: center; justify-content: space-between; }
 .mp-dots span { width: 8px; height: 8px; border-radius: 999px; background: #d4d4d8; display: block; }
 .mp-dots span.is-on { width: 10px; height: 10px; background: #2f6bff; }
+.mp-quote { display: block; width: 29px; height: 23px; margin-top: 20px; }
 
 .mp-mosaico { position: relative; width: 1440px; height: 922.5px; background: #fff; }
 .mosaico-header { left: 230px; top: 80px; width: 980px; }
@@ -846,12 +847,32 @@ a {
   [data-name="Button · Ver ejemplos"] p,
   [data-name^="Check ·"] p { white-space: normal !important; }
   [data-name="Cliente · El Padrino Relojero"] {
-    flex-wrap: wrap !important;
-    align-items: flex-start !important;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 12px;
   }
   [data-name="Nombre"],
   [data-name="Nombre"] p { white-space: normal !important; }
-  [data-name="Nombre"] { flex: 1 1 180px !important; min-width: 140px; }
+  [data-name="Nombre"] { width: 100%; overflow: visible; }
+  [data-name="Giro y sitio"] {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    width: 100%;
+    overflow: visible;
+  }
+  [data-name="Comilla y etiqueta"] { overflow: visible; }
+  [data-name="Testimonio · El Padrino Relojero (frente)"] {
+    padding: 24px 20px !important;
+    gap: 16px !important;
+    border-radius: 28px !important;
+  }
+  [data-node-id="891:537"] {
+    font-size: 20px !important;
+    font-weight: 500;
+    line-height: 1.35 !important;
+    letter-spacing: -0.3px !important;
+  }
   [data-name="Fila 1"],
   [data-name="Fila 2"] { flex-wrap: wrap; justify-content: center; }
   [data-name="Badge · Más popular"] { left: auto !important; right: 16px; }
@@ -859,11 +880,23 @@ a {
   [data-name="Deck · testimonios apilados"] {
     width: 100% !important;
     height: auto !important;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
+    display: grid;
+    grid-template-columns: 44px 1fr 44px;
+    justify-items: stretch;
+    row-gap: 20px;
   }
+  [data-name="Testimonio · El Padrino Relojero (frente)"] {
+    grid-column: 1 / -1;
+  }
+  [data-node-id="891:519"] {
+    grid-column: 1;
+    justify-self: start;
+  }
+  [data-node-id="891:523"] {
+    grid-column: 3;
+    justify-self: end;
+  }
+  [data-name="Indicador · deslizar"] { margin-top: -24px; }
   [data-node-id="891:428"],
   [data-node-id="891:448"] { display: none; }
   [data-name="Testimonio · El Padrino Relojero (frente)"] {
