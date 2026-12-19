@@ -272,7 +272,8 @@ a {
 .mp-dots { width: 82px; height: 10px; display: flex; align-items: center; justify-content: space-between; }
 .mp-dots span { width: 8px; height: 8px; border-radius: 999px; background: #d4d4d8; display: block; }
 .mp-dots span.is-on { width: 10px; height: 10px; background: #2f6bff; }
-.mp-quote { display: block; width: 29px; height: 23px; margin-top: 20px; }
+[data-node-id="891:533"] { position: relative; width: 38px; height: 106px; }
+.mp-quote { display: block; position: absolute; top: 4px; left: 0; width: 29.31px; height: 23px; }
 
 .mp-mosaico { position: relative; width: 1440px; height: 922.5px; background: #fff; }
 .mosaico-header { left: 230px; top: 80px; width: 980px; }

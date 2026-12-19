@@ -31,8 +31,8 @@ export default function TestimoniosElPadrinoRelojero() {
           <div className="content-stretch flex items-center justify-between overflow-clip relative shrink-0 w-full" data-node-id="891:532" data-name="Comilla y etiqueta">
             <div className="content-stretch flex gap-[12px] items-center relative shrink-0" data-node-id="894:268" data-name="Comilla e Instagram">
               <p className="relative shrink-0" data-node-id="891:533" aria-hidden="true">
-                <svg className="mp-quote" viewBox="0 0 29 23" width="29" height="23" aria-hidden="true">
-                  <path fill="#D9232A" d="M11.6 1.1C6.4 3.2 2.8 7.6 2.4 12.6c-.3 3.8 1.8 7 5 8.2 2.4.9 5 .1 6.3-1.9 1.4-2.1 1-4.9-.8-6.6-1.3-1.3-3.3-1.6-4.9-.8.7-2.8 2.8-5.4 5.8-7.1L11.6 1.1zm14.4 0C20.8 3.2 17.2 7.6 16.8 12.6c-.3 3.8 1.8 7 5 8.2 2.4.9 5 .1 6.3-1.9 1.4-2.1 1-4.9-.8-6.6-1.3-1.3-3.3-1.6-4.9-.8.7-2.8 2.8-5.4 5.8-7.1L26 1.1z" />
+                <svg className="mp-quote" xmlns="http://www.w3.org/2000/svg" width="29.31" height="23" viewBox="0 0 29.31 23" fill="none" aria-hidden="true">
+                  <path fill="#D9232A" d="M8.2 0C3.4 4.8 0 10.6 0 16.2V23h9.8v-7.2c0-4.2 1.4-8.2 3.9-12.2L8.2 0Zm15.8 0c-4.8 4.8-8.2 10.6-8.2 16.2V23h9.8v-7.2c0-4.2 1.4-8.2 3.7-12.2L24 0Z" />
                 </svg>
               </p>
               <div className="absolute content-stretch flex gap-[6px] items-center left-[46.59px] top-[19.64px]" data-node-id="895:258" data-name="Instagram · usuario e icono">
