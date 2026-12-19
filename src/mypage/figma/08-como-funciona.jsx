@@ -1,3 +1,5 @@
+import { useState } from 'react';
+
 const imgWhatsappFilled = '/mypage/08-como-funciona/whatsapp-filled--2ba6d5b9.svg';
 const imgSwatches = '/mypage/08-como-funciona/swatches--f8a982be.svg';
 const imgCheck = '/mypage/08-como-funciona/check--204317e1.svg';
@@ -6,7 +8,56 @@ const imgFaInstagram = '/mypage/08-como-funciona/fa-instagram--c5fd1811.svg';
 const imgFaFacebook = '/mypage/08-como-funciona/fa-facebook--5575a766.svg';
 const imgFaWhatsapp = '/mypage/08-como-funciona/fa-whatsapp--851f16f3.svg';
 
+const MOBILE_STEPS = [
+  { n: '1', label: '1. Idea', color: '#16a34a', title: 'Nos cuentas de tu negocio', body: 'Platicamos por WhatsApp sobre lo que vendes, redes y lo que quieres lograr.' },
+  { n: '2', label: '2. Diseño', color: '#c2621f', title: 'Diseñamos tu página', body: 'Armamos tu página personalizada con tus colores, tu logo y tus módulos.' },
+  { n: '3', label: '3. Revisión', color: '#3b82f6', title: 'La revisamos juntos', body: 'Ves cómo va quedando y hacemos los ajustes que sean necesarios.' },
+  { n: '4', label: '4. Publicar', color: '#8b5cf6', title: 'La publicas y la compartes', body: 'Pones tu link en tu bio, en WhatsApp o donde tus clientes te encuentren.' },
+];
+
+function MobileArt({ step }) {
+  if (step === 0) {
+    return (
+      <div className="mp-como-art" style={{ background: '#e8f6ed' }}>
+        <div className="mp-como-bubble">
+          <img alt="" src={imgWhatsappFilled} />
+          <span>Cortes y barba</span>
+        </div>
+      </div>
+    );
+  }
+  if (step === 1) {
+    return (
+      <div className="mp-como-art" style={{ background: '#f9efe9' }}>
+        <img alt="" className="mp-como-swatches" src={imgSwatches} />
+      </div>
+    );
+  }
+  if (step === 2) {
+    return (
+      <div className="mp-como-art" style={{ background: '#ebf3fe' }}>
+        <div className="mp-como-ok">
+          <img alt="" src={imgCheck} />
+          <span>¡Aprobado!</span>
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div className="mp-como-art" style={{ background: '#f3effe' }}>
+      <div className="mp-como-link">
+        <span>mypage.mx/tunegocio</span>
+        <img alt="" src={imgFaInstagram} />
+        <img alt="" src={imgFaFacebook} />
+        <img alt="" src={imgFaWhatsapp} />
+      </div>
+    </div>
+  );
+}
+
 export default function ComoFunciona() {
+  const [step, setStep] = useState(0);
+  const active = MOBILE_STEPS[step];
   return (
     <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="693:253" data-name="Cómo funciona">
       <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-center not-italic relative shrink-0 text-center w-[980px]" data-node-id="693:254" data-name="Section header">
@@ -17,7 +68,32 @@ export default function ComoFunciona() {
           Nosotros nos encargamos del trabajo pesado. Tú solo nos cuentas de tu negocio.
         </p>
       </div>
-      <div className="content-stretch flex gap-[32px] items-start relative shrink-0 w-full" data-node-id="693:259" data-name="Steps">
+      <div className="mp-como-mobile">
+        <div className="mp-como-tabs" role="tablist" aria-label="Pasos">
+          <div className="mp-como-line" aria-hidden="true" />
+          {MOBILE_STEPS.map((item, index) => (
+            <button
+              key={item.n}
+              type="button"
+              role="tab"
+              aria-selected={step === index}
+              className={step === index ? 'is-on' : ''}
+              onClick={() => setStep(index)}
+            >
+              <span className="mp-como-slot">
+                <span className="mp-como-num" style={{ background: item.color }}>{item.n}</span>
+              </span>
+              <span className="mp-como-label">{item.label}</span>
+            </button>
+          ))}
+        </div>
+        <div className="mp-como-panel">
+          <MobileArt step={step} />
+          <h3>{active.title}</h3>
+          <p>{active.body}</p>
+        </div>
+      </div>
+      <div className="mp-como-steps content-stretch flex gap-[32px] items-start relative shrink-0 w-full" data-node-id="693:259" data-name="Steps">
         <div className="absolute bg-[#e4e4e7] h-[2px] left-[24px] top-[23px] w-[984px]" data-node-id="693:260" data-name="Línea · riel gris" />
         <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative rounded-[28px] self-stretch" data-node-id="693:261" data-name="Paso 1">
           <div className="content-stretch flex items-center overflow-clip relative shrink-0 w-full" data-node-id="693:262" data-name="Fila · número y línea">
