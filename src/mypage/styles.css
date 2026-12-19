@@ -637,7 +637,7 @@ a {
     top: auto;
     width: 100%;
     height: auto;
-    padding: 17px;
+    padding: 16px;
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -652,11 +652,18 @@ a {
   .mp-problema .slot-arrow { width: 56px; height: 56px; align-self: center; }
   .mp-problema .slot-arrow img { transform: rotate(90deg); }
   .mp-problema [data-name="Hoy"] { padding: 24px 20px; gap: 18px; }
-  .mp-problema [data-name="Hoy"] > p {
+  .mp-problema [data-name="Hoy"] > p:first-of-type {
     font-size: 28px;
     line-height: 1.1;
     letter-spacing: -0.56px;
     font-weight: 700;
+  }
+  .mp-problema [data-name="Hoy"] > p:nth-of-type(2) {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    font-weight: 400;
+    color: #52525b;
   }
   .mp-problema [data-name="Con myPage"] { padding: 24px 20px; gap: 16px; }
   .mp-problema [data-name="Con myPage"] > p:first-of-type {
