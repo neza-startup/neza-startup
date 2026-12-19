@@ -85,14 +85,12 @@ a {
   top: 0;
   left: 0;
   right: 0;
-  height: 120px;
+  height: 72px;
   z-index: 20;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.48) 50%, rgba(255, 255, 255, 0) 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.56) 100%);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  mask-image: linear-gradient(180deg, #000 0%, #000 68%, transparent 100%);
-  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 68%, transparent 100%);
 }
 
 .mp-burger,
@@ -509,6 +507,7 @@ a {
 }
 
 @media (max-width: 1079px) {
+  .mp-nav-blur { height: calc(env(safe-area-inset-top, 0px) + 46px); }
   html, body, .mp-scale, .mp-canvas { overflow-x: clip; max-width: 100%; }
   .mp-canvas,
   .mp-section,
