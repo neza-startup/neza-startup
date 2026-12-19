@@ -679,8 +679,29 @@ a {
   .carrusel-header, .carrusel-content, .carrusel-tabs, .carrusel-stage { position: relative; left: auto; top: auto; width: 100%; }
   .carrusel-header { padding: 48px 20px 0; }
   .carrusel-content { height: auto; padding: 0 16px; }
-  .carrusel-tabs { display: flex; justify-content: center; }
-  .carrusel-tabs > * { width: 100% !important; flex-wrap: wrap; justify-content: center; height: auto !important; }
+  .carrusel-tabs {
+    display: block;
+    box-sizing: border-box;
+    width: calc(100% + 32px) !important;
+    margin-left: -16px;
+    margin-right: -16px;
+    padding: 0 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .carrusel-tabs::-webkit-scrollbar { display: none; }
+  .carrusel-tabs > * {
+    display: flex;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start;
+    gap: 12px;
+    width: max-content !important;
+    height: auto !important;
+  }
+  .carrusel-tabs button { flex-shrink: 0; }
+  .carrusel-tabs p { white-space: nowrap !important; }
   .carrusel-stage { height: auto; overflow: visible; padding: 28px 12px 24px; margin-top: 16px; }
   .carrusel-phone { display: none; position: relative; left: auto !important; top: auto !important; transform: none !important; margin: 0 auto 16px; }
   .carrusel-phone.is-active { display: block; }
