@@ -848,11 +848,14 @@ a {
   [data-name="Button · Ver ejemplos"] p,
   [data-name^="Check ·"] p { white-space: normal !important; }
   [data-name="Cliente · El Padrino Relojero"] {
-    flex-direction: column;
-    align-items: flex-start;
-    flex-wrap: nowrap;
+    display: grid;
+    grid-template-columns: 60px 1fr auto;
+    align-items: center;
     gap: 12px;
   }
+  [data-name="Avatar · Logo El Padrino Relojero"] { grid-column: 1; grid-row: 1; }
+  [data-name="Botón · Ver página (El Padrino Relojero)"] { grid-column: 3; grid-row: 1; justify-self: end; }
+  [data-name="Cliente · El Padrino Relojero"] [data-name="Nombre"] { grid-column: 1 / -1; grid-row: 2; }
   [data-name="Nombre"],
   [data-name="Nombre"] p { white-space: normal !important; }
   [data-name="Nombre"] { width: 100%; overflow: visible; }
