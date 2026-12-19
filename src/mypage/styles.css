@@ -897,7 +897,11 @@ a {
     grid-column: 3;
     justify-self: end;
   }
-  [data-name="Indicador · deslizar"] { margin-top: -24px; }
+  [data-name="Indicador · deslizar"] {
+    margin-top: -83px;
+    position: relative;
+    z-index: 1;
+  }
   [data-node-id="891:428"],
   [data-node-id="891:448"] { display: none; }
   [data-name="Testimonio · El Padrino Relojero (frente)"] {
