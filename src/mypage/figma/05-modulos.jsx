@@ -26,7 +26,7 @@ const imgFaLink = '/mypage/05-modulos/fa-link--4a3c0cc2.svg';
 
 export default function ModulosD10Escalonada() {
   return (
-    <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="821:11758" data-name="Módulos · D10 escalonada">
+    <div className="mp-desk-swap bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="821:11758" data-name="Módulos · D10 escalonada">
       <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-center not-italic relative shrink-0 text-center w-[980px]" data-node-id="821:11759" data-name="Section header">
         <p className=" font-bold leading-[1.08] min-w-full relative shrink-0 text-[#14110f] text-[52px] tracking-[-1.3px] w-[min-content]" data-node-id="821:11762">
           Así se ve en tu página
