@@ -9,8 +9,6 @@ import Barberia from './figma/06-carrusel/860-3384.jsx'
 
 const CHEVRON_LEFT = '/mypage/06-carrusel/fa-chevron-left--0c9bde7b.svg'
 const CHEVRON_RIGHT = '/mypage/06-carrusel/fa-chevron-right--d1c5c1ab.svg'
-const DOTS = '/mypage/06-carrusel/puntos--bf14b51b.svg'
-
 const ITEMS = [
   { id: 'barberia', name: 'Barbería', caption: 'Agenda de citas, WhatsApp y Ubicación', Phone: Barberia, w: 239.2, h: 495.6 },
   { id: 'relojeria', name: 'Relojería', caption: 'Catálogo y Pedido por WhatsApp', Phone: Relojeria, w: 203.8, h: 422.4 },
@@ -28,13 +26,6 @@ const SLOTS = [
 ]
 
 function Dots({ active }) {
-  if (active === 0) {
-    return (
-      <div className="h-[10px] relative shrink-0 w-[82px]" data-name="Puntos · 5">
-        <img alt="" className="absolute block inset-0 max-w-none size-full" src={DOTS} />
-      </div>
-    )
-  }
   return (
     <div className="mp-dots" aria-hidden="true">
       {ITEMS.map((item, index) => (
@@ -75,6 +66,9 @@ export default function Carrusel() {
                   height: entry.h,
                   zIndex: slot.z,
                   transform: `scale(${scale})`,
+                  '--phone-w': `${entry.w}px`,
+                  '--phone-h': `${entry.h}px`,
+                  '--phone-scale': String(203.32 / entry.w),
                 }}
               >
                 <entry.Phone />

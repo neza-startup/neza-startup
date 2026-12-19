@@ -336,6 +336,13 @@ a {
 [data-giro="Otro"][aria-pressed="true"] { background: #14110f14 !important; border: 1.5px solid #14110f !important; }
 [data-giro="Otro"][aria-pressed="true"] > p { color: #14110f !important; }
 
+[data-name^="Tab ·"][data-name$="· inactiva"] img {
+  filter: brightness(0) saturate(100%) invert(32%) sepia(6%) saturate(320%) hue-rotate(202deg) brightness(95%) contrast(88%);
+}
+[data-name^="Tab ·"][data-name$="· activa"]:not([data-name$="· inactiva"]) img {
+  filter: brightness(0) invert(1);
+}
+
 [data-name^="Button"],
 [data-name^="Botón"],
 [data-name^="Tab ·"],
@@ -786,10 +793,26 @@ a {
   }
   .carrusel-tabs button { flex-shrink: 0; }
   .carrusel-tabs p { white-space: nowrap !important; }
-  .carrusel-stage { height: auto; overflow: visible; padding: 28px 12px 24px; margin-top: 16px; }
+  .carrusel-stage { height: auto; overflow: visible; padding: 24px 12px; margin-top: 16px; }
   .carrusel-phone { display: none; position: relative; left: auto !important; top: auto !important; transform: none !important; margin: 0 auto 16px; }
-  .carrusel-phone.is-active { display: block; }
+  .carrusel-phone.is-active {
+    display: block;
+    width: 203.32px !important;
+    height: 421.3px !important;
+    margin: 0 auto 16px;
+    position: relative;
+  }
+  .carrusel-phone.is-active > * {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: var(--phone-w);
+    height: var(--phone-h);
+    transform: scale(var(--phone-scale));
+    transform-origin: top left;
+  }
   .carrusel-caption, .carrusel-controls { position: relative; left: auto; top: auto; width: 100%; justify-content: center; }
+  .carrusel-caption { margin-bottom: 14px; }
 
   [data-name="Personalizada row"] { flex-direction: column !important; gap: 32px !important; align-items: stretch !important; }
   [data-name="Customizer mockup"] {
