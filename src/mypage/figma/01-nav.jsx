@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 
 const imgIconLink = '/mypage/01-nav/icon-link--8c96f808.svg';
 const imgFaWhatsapp = '/mypage/01-nav/fa-whatsapp--171d38d5.svg';
@@ -13,8 +14,49 @@ const LINKS = [
 
 export default function Nav() {
   const [open, setOpen] = useState(false)
+  const rootRef = useRef(null)
+
+  useEffect(() => {
+    if (!open) return undefined
+
+    function close() {
+      setOpen(false)
+    }
+
+    function onKey(event) {
+      if (event.key === 'Escape') close()
+    }
+
+    function onPointer(event) {
+      if (!rootRef.current?.contains(event.target)) close()
+    }
+
+    function onResize() {
+      if (window.innerWidth >= 1080) close()
+    }
+
+    document.addEventListener('keydown', onKey)
+    document.addEventListener('pointerdown', onPointer)
+    window.addEventListener('resize', onResize)
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('pointerdown', onPointer)
+      window.removeEventListener('resize', onResize)
+    }
+  }, [open])
+
+  function goTo(event, href) {
+    event.preventDefault()
+    setOpen(false)
+    const target = document.querySelector(href)
+    if (!target) return
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' })
+    history.replaceState(null, '', href)
+  }
+
   return (
-    <div className="content-stretch flex items-start pt-[24px] px-[80px] relative size-full" data-node-id="651:4387" data-name="Nav">
+    <div ref={rootRef} className="content-stretch flex items-start pt-[24px] px-[80px] relative size-full" data-node-id="651:4387" data-name="Nav">
       <div className="bg-white border border-[#e4e4e7] border-solid content-stretch drop-shadow-[0px_18px_24px_#3b2a1a17] flex flex-[1_0_0] items-center justify-between min-w-px pl-[24px] pr-[12px] py-[12px] relative rounded-[999px]" data-node-id="651:4388" data-name="Nav pill">
         <div className="content-stretch flex gap-[10px] items-center relative shrink-0" data-node-id="651:4389" data-name="Logo · myPage">
           <div className="bg-[#111] content-stretch flex items-center justify-center relative rounded-[12px] shrink-0 size-[38px]" data-node-id="651:4390" data-name="Logo mark">
@@ -63,6 +105,7 @@ export default function Nav() {
           className="mp-burger"
           aria-label={open ? 'Cerrar menú' : 'Abrir menú'}
           aria-expanded={open}
+          aria-controls="mp-nav-menu"
           onClick={() => setOpen((value) => !value)}
         >
           <span />
@@ -70,9 +113,17 @@ export default function Nav() {
           <span />
         </button>
       </div>
-      <div className={open ? 'mp-nav-panel is-open' : 'mp-nav-panel'} hidden={!open}>
+      {open ? createPortal(
+        <button type="button" className="mp-nav-backdrop" aria-label="Cerrar menú" onClick={() => setOpen(false)} />,
+        document.body,
+      ) : null}
+      <div
+        id="mp-nav-menu"
+        className={open ? 'mp-nav-panel is-open' : 'mp-nav-panel'}
+        hidden={!open}
+      >
         {LINKS.map(([href, label]) => (
-          <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
+          <a key={href} href={href} onClick={(event) => goTo(event, href)}>{label}</a>
         ))}
       </div>
     </div>
