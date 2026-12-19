@@ -34,7 +34,7 @@ const MODULES = [
   { dock: 'WhatsApp', color: '#16A34A', icon: waDock, title: 'Botón de WhatsApp', body: 'Te escriben con el mensaje ya listo.', scale: 1.18 },
   { dock: 'Promos', color: '#DB2777', icon: tag, title: 'Promociones y cupones', body: 'Descuentos de temporada para que regresen.', scale: 1.18 },
   { dock: 'Menú', color: '#C2621F', icon: utensils, title: 'Menú digital', body: 'Tu menú por categorías, con fotos y precios.', scale: 1 },
-  { dock: 'Filtros', color: '#3B82F6', icon: sliders, title: 'Búsqueda y filtros', body: 'Tus clientes encuentran lo que buscan en segundos.', scale: 1.1 },
+  { dock: 'Filtros', color: '#3B82F6', icon: sliders, title: 'Búsqueda y filtros', body: 'Tus clientes encuentran lo que buscan en segundos.', scale: 1.02 },
   { dock: 'Ubicación', color: '#0D9488', icon: pin, title: 'Ubicación y horarios', body: 'Botón directo a Google Maps y tus horarios.', scale: 1.1 },
   { dock: 'Agenda', color: '#8B5CF6', icon: calendar, title: 'Agenda de citas', body: 'Tus clientes eligen día y hora y apartan su cita.', scale: 1.16 },
   { dock: 'Reseñas', color: '#C2621F', icon: starDock, title: 'Reseñas en Google', body: 'Invita a tus clientes a dejarte reseñas en Google.', scale: 1.18 },
@@ -266,27 +266,29 @@ export default function ModulosMobile() {
           </div>
           <div className="mp-m-mod-fade" aria-hidden="true" />
         </div>
-        <div
-          className="mp-m-mod-stage"
-          onTouchStart={(event) => { touchX.current = event.changedTouches[0].clientX }}
-          onTouchEnd={(event) => {
-            if (touchX.current == null) return
-            const dx = event.changedTouches[0].clientX - touchX.current
-            touchX.current = null
-            if (Math.abs(dx) < 40) return
-            go(activeIndex + (dx < 0 ? 1 : -1))
-          }}
-        >
-          <div className="mp-m-mod-art" style={{ transform: `scale(${active.scale})` }}>
-            <Art />
+        <div className="mp-m-mod-panel">
+          <div
+            className="mp-m-mod-stage"
+            onTouchStart={(event) => { touchX.current = event.changedTouches[0].clientX }}
+            onTouchEnd={(event) => {
+              if (touchX.current == null) return
+              const dx = event.changedTouches[0].clientX - touchX.current
+              touchX.current = null
+              if (Math.abs(dx) < 40) return
+              go(activeIndex + (dx < 0 ? 1 : -1))
+            }}
+          >
+            <div className="mp-m-mod-art" style={{ transform: `scale(${active.scale})` }}>
+              <Art />
+            </div>
           </div>
-        </div>
-        <div className="mp-m-mod-copy">
-          <div className="mp-m-mod-title-row">
-            <h3>{active.title}</h3>
-            <p>{activeIndex + 1} / 9</p>
+          <div className="mp-m-mod-copy">
+            <div className="mp-m-mod-title-row">
+              <h3>{active.title}</h3>
+              <p>{activeIndex + 1} / 9</p>
+            </div>
+            <p>{active.body}</p>
           </div>
-          <p>{active.body}</p>
         </div>
         <div className="mp-m-mod-controls">
           <div className="mp-m-mod-dots">
