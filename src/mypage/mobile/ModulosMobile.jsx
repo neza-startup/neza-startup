@@ -218,11 +218,18 @@ const ART = [MiniCatalog, MiniWhatsApp, MiniPromos, MiniMenu, MiniFilters, MiniL
 
 export default function ModulosMobile() {
   const [activeIndex, setActiveIndex] = useState(0)
+  const [dockAtEnd, setDockAtEnd] = useState(false)
   const dockRef = useRef(null)
   const itemRefs = useRef([])
   const touchX = useRef(null)
   const active = MODULES[activeIndex]
   const Art = ART[activeIndex]
+
+  function syncDockEnd() {
+    const dock = dockRef.current
+    if (!dock) return
+    setDockAtEnd(dock.scrollLeft + dock.clientWidth >= dock.scrollWidth - 2)
+  }
 
   useEffect(() => {
     const dock = dockRef.current
@@ -230,7 +237,21 @@ export default function ModulosMobile() {
     if (!dock || !item) return
     const left = item.offsetLeft - (dock.clientWidth - item.offsetWidth) / 2
     dock.scrollTo({ left: Math.max(0, left), behavior: 'smooth' })
+    const timer = window.setTimeout(syncDockEnd, 360)
+    return () => window.clearTimeout(timer)
   }, [activeIndex])
+
+  useEffect(() => {
+    const dock = dockRef.current
+    if (!dock) return undefined
+    syncDockEnd()
+    dock.addEventListener('scroll', syncDockEnd, { passive: true })
+    window.addEventListener('resize', syncDockEnd)
+    return () => {
+      dock.removeEventListener('scroll', syncDockEnd)
+      window.removeEventListener('resize', syncDockEnd)
+    }
+  }, [])
 
   function go(next) {
     setActiveIndex((next + MODULES.length) % MODULES.length)
@@ -254,8 +275,7 @@ export default function ModulosMobile() {
                 aria-pressed={index === activeIndex}
                 onClick={() => go(index)}
               >
-                <span className="mp-m-mod-badge-slot">
-                  {index === activeIndex ? <span className="mp-m-mod-ring" aria-hidden="true" /> : null}
+                <span className={index === activeIndex ? 'mp-m-mod-badge-slot is-on' : 'mp-m-mod-badge-slot'}>
                   <span className="mp-m-mod-badge" style={{ background: item.color }}>
                     <img alt="" src={item.icon} />
                   </span>
@@ -264,7 +284,7 @@ export default function ModulosMobile() {
               </button>
             ))}
           </div>
-          <div className="mp-m-mod-fade" aria-hidden="true" />
+          <div className={dockAtEnd ? 'mp-m-mod-fade is-end' : 'mp-m-mod-fade'} aria-hidden="true" />
         </div>
         <div className="mp-m-mod-panel">
           <div
