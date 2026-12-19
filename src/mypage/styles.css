@@ -80,6 +80,21 @@ a {
   background: transparent;
 }
 
+.mp-nav-blur {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  z-index: 20;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.72) 65%, rgba(255, 255, 255, 0) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  mask-image: linear-gradient(180deg, #000 0%, #000 68%, transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 68%, transparent 100%);
+}
+
 .mp-burger,
 .mp-nav-panel {
   display: none;
@@ -93,9 +108,10 @@ a {
 }
 
 .mp-float {
-  position: absolute;
-  top: 600px;
+  position: fixed;
+  top: auto;
   right: 24px;
+  bottom: 24px;
   z-index: 40;
   display: flex;
   text-decoration: none;
@@ -1106,7 +1122,7 @@ a {
   }
 
   .mp-float [data-name^="Tooltip"] { display: none; }
-  .mp-float { position: fixed; top: auto; right: 16px; bottom: 16px; }
+  .mp-float { position: fixed; top: auto; right: 16px; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
   .mp-faq-answer { width: 100% !important; }
 
   .mp-m-only.mp-m-modulos {

@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { createPortal } from 'react-dom'
 import { WHATSAPP_URL } from './contact.js'
 import { bindPersonalizada } from './personalizada.js'
 import Nav from './figma/01-nav.jsx'
@@ -74,32 +75,38 @@ export default function App() {
   }, [])
 
   return (
-    <div className="mp-scale">
-      <div className="mp-canvas" ref={canvasRef}>
-        <a className="mp-skip" href="#que-incluye">Saltar al contenido</a>
-        <Section className="mp-nav" height={90}>
-          <Nav />
-        </Section>
-        <Section id="inicio" height={1595}><Hero /><HeroMobile /></Section>
-        <Section height={76}><Marquee /></Section>
-        <Section height={683}><Problema /></Section>
-        <Section id="que-incluye" height={1232}><Modulos /><ModulosMobile /></Section>
-        <Section id="ejemplos" height={1231}><Carrusel /></Section>
-        <Section height={799.5}><Personalizada /></Section>
-        <Section id="como-funciona" height={1309}><ComoFunciona /></Section>
-        <Section height={1128}><Comparacion /><ComparacionMobile /></Section>
-        <Section id="precios" height={1012}><Precios /><PreciosMobile /></Section>
-        <Section height={852}><Testimonio /></Section>
-        <Section height={922.5}><Mosaico /><MosaicoMobile /></Section>
-        <Section><Formulario /></Section>
-        <Section height={804}><ModulosIconos /><IconosMobile /></Section>
-        <Section id="faq"><Faq /></Section>
-        <Section height={588}><Cotizacion /></Section>
-        <Section height={397}><Footer /></Section>
+    <>
+      <div className="mp-nav-blur" aria-hidden="true" />
+      <div className="mp-scale">
+        <div className="mp-canvas" ref={canvasRef}>
+          <a className="mp-skip" href="#que-incluye">Saltar al contenido</a>
+          <Section className="mp-nav" height={90}>
+            <Nav />
+          </Section>
+          <Section id="inicio" height={1595}><Hero /><HeroMobile /></Section>
+          <Section height={76}><Marquee /></Section>
+          <Section height={683}><Problema /></Section>
+          <Section id="que-incluye" height={1232}><Modulos /><ModulosMobile /></Section>
+          <Section id="ejemplos" height={1231}><Carrusel /></Section>
+          <Section height={799.5}><Personalizada /></Section>
+          <Section id="como-funciona" height={1309}><ComoFunciona /></Section>
+          <Section height={1128}><Comparacion /><ComparacionMobile /></Section>
+          <Section id="precios" height={1012}><Precios /><PreciosMobile /></Section>
+          <Section height={852}><Testimonio /></Section>
+          <Section height={922.5}><Mosaico /><MosaicoMobile /></Section>
+          <Section><Formulario /></Section>
+          <Section height={804}><ModulosIconos /><IconosMobile /></Section>
+          <Section id="faq"><Faq /></Section>
+          <Section height={588}><Cotizacion /></Section>
+          <Section height={397}><Footer /></Section>
+        </div>
+      </div>
+      {createPortal(
         <a className="mp-float" href={WHATSAPP_URL} target="_blank" rel="noreferrer" aria-label="Mándanos mensaje por WhatsApp">
           <WhatsApp />
-        </a>
-      </div>
-    </div>
+        </a>,
+        document.body,
+      )}
+    </>
   )
 }
