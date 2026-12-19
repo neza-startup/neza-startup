@@ -630,28 +630,102 @@ a {
     padding: 10px 12px !important;
   }
 
-  .mp-problema { height: auto; padding: 24px 20px 48px; }
-  .mp-problema-strip { position: relative; left: auto; top: auto; width: 100%; height: auto; padding: 20px; display: flex; flex-direction: column; gap: 16px; }
-  .mp-problema-bg { display: none; }
-  .mp-problema-strip { background: #f5f5f5; border: 1px solid #e4e4e7; }
-  .slot-hoy, .slot-arrow, .slot-solucion { position: relative; left: auto; top: auto; width: 100%; height: auto; }
-  .slot-arrow { width: 56px; height: 56px; align-self: center; }
-  .slot-arrow img { transform: rotate(90deg); }
-  .mp-problema [data-name="Caja · 6 accesos"] {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
+  .mp-problema { height: auto; padding: 56px 20px; }
+  .mp-problema-strip {
+    position: relative;
+    left: auto;
+    top: auto;
     width: 100%;
+    height: auto;
+    padding: 17px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 32px;
+    border: 1px solid #e4e4e7;
+    background: linear-gradient(180deg, #f7f7f8, #f1f1f3);
+  }
+  .mp-problema-bg { display: none; }
+  .mp-problema .slot-hoy,
+  .mp-problema .slot-arrow,
+  .mp-problema .slot-solucion { position: relative; left: auto; top: auto; width: 100%; height: auto; }
+  .mp-problema .slot-arrow { width: 56px; height: 56px; align-self: center; }
+  .mp-problema .slot-arrow img { transform: rotate(90deg); }
+  .mp-problema [data-name="Hoy"] { padding: 24px 20px; gap: 18px; }
+  .mp-problema [data-name="Hoy"] > p {
+    font-size: 28px;
+    line-height: 1.1;
+    letter-spacing: -0.56px;
+    font-weight: 700;
+  }
+  .mp-problema [data-name="Con myPage"] { padding: 24px 20px; gap: 16px; }
+  .mp-problema [data-name="Con myPage"] > p:first-of-type {
+    font-size: 28px;
+    line-height: 1.1;
+    letter-spacing: -0.56px;
+    font-weight: 700;
+  }
+  .mp-problema [data-name="Con myPage"] > p:nth-of-type(2) {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+    color: #d4d4d8;
+  }
+  .mp-problema [data-name="Link pill · íconos + mypage.mx/tunegocio"] {
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 8px !important;
+    padding: 12px 20px !important;
+    border-radius: 999px;
+    background: #161618;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-sizing: border-box;
+  }
+  .mp-problema [data-name="Íconos · fila"] { gap: 12px !important; }
+  .mp-problema [data-name="Íconos · fila"] > div { width: 18px; height: 18px; }
+  .mp-problema [data-name="Link pill · íconos + mypage.mx/tunegocio"] p {
+    font-size: 15px !important;
+    font-weight: 600;
+    color: #fff;
+    text-align: left;
+    flex: none;
+  }
+  .mp-problema [data-name="Caja · 6 accesos"] {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding: 14px;
+    border-radius: 20px;
+    background: #161618;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    box-sizing: border-box;
   }
   .mp-problema [data-name="Caja · 6 accesos"] > [data-name^="Fila"] { display: contents; }
   .mp-problema [data-name="Caja · 6 accesos"] [data-name^="Chip ·"] {
-    width: 100%;
+    width: auto;
+    flex: 0 0 auto;
+    justify-content: flex-start;
+    padding: 8px 14px 8px 10px;
+    gap: 7px;
+    height: 35px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
     box-sizing: border-box;
-    justify-content: center;
-    padding: 8px 10px;
-    gap: 6px;
   }
-  .mp-problema [data-name="Caja · 6 accesos"] p { white-space: nowrap !important; }
+  .mp-problema [data-name="Caja · 6 accesos"] [data-name^="Chip ·"] > div { width: 16px; height: 16px; }
+  .mp-problema [data-name="Caja · 6 accesos"] p {
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap !important;
+  }
 
   [data-name="Módulos · masonry boxy"] { height: auto !important; }
   [data-name="Módulos · masonry boxy"] > div { position: relative !important; left: auto !important; top: auto !important; width: 100% !important; }
