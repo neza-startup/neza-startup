@@ -291,6 +291,9 @@ export default function ModulosMobile() {
           </div>
         </div>
         <div className="mp-m-mod-controls">
+          <button type="button" className="mp-m-mod-arrow" aria-label="Módulo anterior" onClick={() => go(activeIndex - 1)}>
+            <img alt="" src={imgChevronLeft} />
+          </button>
           <div className="mp-m-mod-dots">
             {MODULES.map((item, index) => (
               <button
@@ -303,14 +306,9 @@ export default function ModulosMobile() {
               />
             ))}
           </div>
-          <div className="mp-m-mod-arrows">
-            <button type="button" aria-label="Módulo anterior" onClick={() => go(activeIndex - 1)}>
-              <img alt="" src={imgChevronLeft} />
-            </button>
-            <button type="button" aria-label="Módulo siguiente" onClick={() => go(activeIndex + 1)}>
-              <img alt="" src={imgChevronRight} />
-            </button>
-          </div>
+          <button type="button" className="mp-m-mod-arrow" aria-label="Módulo siguiente" onClick={() => go(activeIndex + 1)}>
+            <img alt="" src={imgChevronRight} />
+          </button>
         </div>
       </div>
     </div>
