@@ -61,6 +61,26 @@
       "destination": "/myreviews.html"
     },
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "mypage.nezastartup.com" }],
+      "destination": "/mypage.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.mypage.nezastartup.com" }],
+      "destination": "/mypage.html"
+    },
+    {
+      "source": "/:path((?!assets/|api/|mypage/).*)",
+      "has": [{ "type": "host", "value": "mypage.nezastartup.com" }],
+      "destination": "/mypage.html"
+    },
+    {
+      "source": "/:path((?!assets/|api/|mypage/).*)",
+      "has": [{ "type": "host", "value": "www.mypage.nezastartup.com" }],
+      "destination": "/mypage.html"
+    },
+    {
       "source": "/api/(.*)",
       "destination": "https://neza-startup-backend.vercel.app/api/$1"
     },
