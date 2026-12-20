@@ -18,7 +18,7 @@ export default function MockupIPhone16ProRelojeria() {
         <div className="absolute bg-white content-stretch flex flex-col gap-[12.989px] items-center left-0 overflow-clip pb-[14.845px] top-0 w-[259.782px]" data-node-id="865:648" data-name="Contenido · Relojería">
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="865:649" data-name="Profile header">
             <div className="content-stretch flex flex-col gap-[5.567px] h-[115.046px] items-end mb-[-33.401px] pb-[9.278px] pt-[12.989px] px-[20.411px] relative shrink-0 w-full" data-node-id="865:650" style={{ backgroundImage: "linear-gradient(156.11349979700816deg, rgb(173, 142, 94) 8.3333%, rgb(30, 41, 59) 91.667%)" }} data-name="Cover photo (placeholder)" />
-            <div className="bg-[#0f172a] border-[3.711px] border-solid border-white content-stretch drop-shadow-[0px_5.567px_6.495px_#1e1b4b26] flex items-center justify-center relative rounded-[926.865px] shrink-0 size-[66.801px]" data-node-id="865:660" data-name="Logo (placeholder)">
+            <div className="bg-[#ad8e5e] border-[3.711px] border-solid border-white content-stretch drop-shadow-[0px_5.567px_6.495px_#1e1b4b26] flex items-center justify-center relative rounded-[926.865px] shrink-0 size-[66.801px]" data-node-id="865:660" data-name="Logo (placeholder)">
               <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[22.267px] text-white whitespace-nowrap" data-node-id="865:661">
                 TF
               </p>

@@ -20,7 +20,7 @@ export default function MockupIPhone16ProBarberia() {
         <div className="absolute bg-white content-stretch flex flex-col gap-[15.104px] items-center left-0 overflow-clip pb-[17.261px] top-0 w-[302.072px]" data-node-id="865:1070" data-name="Contenido · Barbería">
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="865:1071" data-name="Profile header">
             <div className="content-stretch flex flex-col gap-[6.473px] h-[133.775px] items-end mb-[-38.838px] pb-[10.788px] pt-[15.104px] px-[23.734px] relative shrink-0 w-full" data-node-id="865:1072" style={{ backgroundImage: "linear-gradient(156.11350153016792deg, rgb(47, 107, 255) 8.3333%, rgb(15, 23, 42) 91.667%)" }} data-name="Cover photo (placeholder)" />
-            <div className="bg-[#0f172a] border-[4.315px] border-solid border-white content-stretch drop-shadow-[0px_6.473px_7.552px_#1e1b4b26] flex items-center justify-center relative rounded-[1077.75px] shrink-0 size-[77.676px]" data-node-id="865:1082" data-name="Logo (placeholder)">
+            <div className="bg-[#2f6bff] border-[4.315px] border-solid border-white content-stretch drop-shadow-[0px_6.473px_7.552px_#1e1b4b26] flex items-center justify-center relative rounded-[1077.75px] shrink-0 size-[77.676px]" data-node-id="865:1082" data-name="Logo (placeholder)">
               <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[25.892px] text-white whitespace-nowrap" data-node-id="865:1083">
                 DB
               </p>
