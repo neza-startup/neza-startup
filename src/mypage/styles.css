@@ -1056,7 +1056,6 @@ a {
   }
   [data-name="Fila 1"],
   [data-name="Fila 2"] { flex-wrap: wrap; justify-content: center; }
-  [data-name="Badge · Más popular"] { left: auto !important; right: 16px; }
 
   [data-name="Deck · testimonios apilados"] {
     width: 100% !important;

@@ -325,20 +325,6 @@
     border-color: #111;
     box-shadow: 0 14px 22.5px #00000021;
   }
-  .mp-m-popular {
-    position: absolute;
-    top: 34.5px;
-    right: 2.33px;
-    height: 34px;
-    padding: 8px 18px;
-    border-radius: 999px;
-    background: #fff;
-    color: #111;
-    font-size: 15px;
-    font-weight: 600;
-    box-shadow: 0 8px 28px -6px #0000000f;
-    box-sizing: border-box;
-  }
   .mp-m-plan header { display: flex; flex-direction: column; gap: 8px; }
   .mp-m-plan h3 { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.12; letter-spacing: -0.39px; color: #14110f; }
   .mp-m-plan.is-dark h3 { color: #fff; }

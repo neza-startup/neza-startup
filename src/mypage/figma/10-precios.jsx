@@ -200,11 +200,6 @@ export default function Precios() {
               ¡Quiero este plan!
             </p>
           </a>
-          <div className="-translate-x-1/2 absolute bg-white content-stretch flex items-center justify-center left-[calc(50%+109.34px)] overflow-clip px-[18px] py-[8px] rounded-[999px] shadow-[0px_8px_28px_-6px_#0000000f] top-[34.5px]" data-node-id="651:8116" data-name="Badge · Más popular">
-            <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[15px] whitespace-nowrap" data-node-id="651:8117">
-              Más popular
-            </p>
-          </div>
         </div>
         <div className="bg-white border border-[#e4e4e7] border-solid content-stretch drop-shadow-[0px_8px_14px_#0000000f] flex flex-[1_0_0] flex-col gap-[24px] items-start min-w-px pb-[32px] pt-[36px] px-[32px] relative rounded-[28px] self-stretch" data-node-id="651:8118" data-name="Plan · Pro">
           <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start not-italic relative shrink-0 w-full" data-node-id="651:8119" data-name="Encabezado">

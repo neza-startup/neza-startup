@@ -25,7 +25,6 @@ const PLANS = {
     price: '$199',
     once: '+ $999 pago único',
     dark: true,
-    badge: true,
     features: [
       'Todo lo del plan Básico',
       'Catálogo de productos o menú digital',
@@ -73,7 +72,6 @@ export default function PreciosMobile() {
         ))}
       </div>
       <article className={plan.dark ? 'mp-m-plan is-dark' : 'mp-m-plan'}>
-        {plan.badge ? <span className="mp-m-popular">Más popular</span> : null}
         <header>
           <h3 className="mp-m-nowrap">{plan.name}</h3>
           <p>{plan.blurb}</p>
