@@ -989,7 +989,7 @@ a {
     color: #5e5750;
   }
   [data-name="Ilustración · Mini páginas"] {
-    height: 330px !important;
+    height: 317px !important;
     background: #f4f4f6;
     border: 1px solid #e4e4e7;
     border-radius: 28px;
@@ -999,7 +999,7 @@ a {
     overscroll-behavior-x: contain;
     touch-action: pan-x pan-y;
     scrollbar-width: none;
-    padding: 16px 16px 0;
+    padding: 16px;
     justify-content: flex-start !important;
     align-items: flex-start !important;
   }
@@ -1009,6 +1009,13 @@ a {
     transform: scale(0.85);
     transform-origin: top left;
     margin-left: 0;
+    align-items: flex-start !important;
+  }
+  [data-name="Ilustración · Mini páginas"] [data-name="Mini wrap"] {
+    padding-top: 0 !important;
+  }
+  [data-name="Ilustración · Mini páginas"] [data-name^="Mini page ·"] p {
+    white-space: nowrap !important;
   }
 
   [data-name="Comparación · dos tarjetas"],
