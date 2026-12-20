@@ -399,7 +399,7 @@ export default function ModulosD10Escalonada() {
             <div className="bg-[#f8f8f9] h-[218px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11928" data-name="Ilustración · Agenda de citas">
               <div className="absolute content-stretch flex flex-col gap-[12px] items-center left-[65.33px] top-[50.5px]" data-node-id="821:11929" data-name="Mini agenda (ejemplo)">
                 <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#52525b] text-[11px] whitespace-nowrap" data-node-id="821:11930">
-                  Diciembre · elige tu día
+                  Diciembre
                 </p>
                 <div className="[word-break:break-word] content-stretch flex gap-[6px] items-center leading-[normal] not-italic relative shrink-0 whitespace-nowrap" data-node-id="821:11931" data-name="Días">
                   <div className="bg-white border border-[#e4e4e7] border-solid content-stretch drop-shadow-[0px_2px_3px_#14120f0a] flex flex-col h-[54px] items-center justify-center relative rounded-[12px] shrink-0 w-[46px]" data-node-id="821:11932" data-name="Día · Lun">

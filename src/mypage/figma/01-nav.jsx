@@ -91,7 +91,7 @@ export default function Nav() {
           </a>
           <span className="mp-nav-divider" aria-hidden="true" />
           <a className="mp-nav-mypage" href="#inicio" aria-label="myPage, volver arriba" onClick={goTop}>
-            <img alt="" src={imgLinkOutline} width="17" height="17" />
+            <img alt="" src={imgLinkOutline} width="16" height="16" />
             <span>myPage</span>
           </a>
         </div>
