@@ -50,7 +50,7 @@
   .mp-m-pill {
     display: flex;
     align-items: center;
-    gap: 6px;
+    justify-content: center;
     height: 34px;
     padding: 8px 16px;
     background: #fff;
@@ -58,7 +58,6 @@
     border-radius: 999px;
   }
   .mp-m-pill p { margin: 0; font-size: 13px; font-weight: 600; color: #14110f; }
-  .mp-m-pill-icon { width: 14px; height: 14px; object-fit: contain; }
   .mp-m-h1 {
     margin: 0;
     display: flex;

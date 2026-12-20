@@ -3,7 +3,6 @@ import PhoneCafe from '../figma/02-hero/865-863.jsx'
 import PhoneBarberia from '../figma/02-hero/865-1068.jsx'
 
 const dots = '/mypage/02-hero/dots--5fe02047.png'
-const wand = '/mypage/02-hero/fa-wand-magic-sparkles--dcddad20.svg'
 const pin = '/mypage/02-hero/fa-location-dot--da124ef0.svg'
 const palette = '/mypage/02-hero/fa-palette--f9f3605c.svg'
 const grid = '/mypage/02-hero/fa-table-cells-large--d54fee4a.svg'
@@ -29,7 +28,6 @@ export default function HeroMobile() {
       </div>
       <div className="mp-m-hero-col">
         <div className="mp-m-pill">
-          <Glyph src={wand} className="mp-m-pill-icon" />
           <p className="mp-m-nowrap">Link en bio personalizado</p>
         </div>
         <h1 className="mp-m-h1">
