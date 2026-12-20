@@ -228,7 +228,7 @@ export default function ComoFunciona() {
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:333" data-name="Mini page · Barbería (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:334" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(47, 107, 255) 8.3333%, rgb(15, 23, 42) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:335" data-name="Body">
-                <div className="bg-[#111] border-[3.259px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:336" data-name="Avatar">
+                <div className="bg-[#2f6bff] border-[3px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:336" data-name="Avatar">
                   <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[17.381px] text-white whitespace-nowrap" data-node-id="693:337">
                     DB
                   </p>
@@ -258,7 +258,7 @@ export default function ComoFunciona() {
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:346" data-name="Mini page · Relojería (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:347" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(173, 142, 94) 8.3333%, rgb(30, 41, 59) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:348" data-name="Body">
-                <div className="bg-[#111] border-[3.259px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:349" data-name="Avatar">
+                <div className="bg-[#ad8e5e] border-[3px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:349" data-name="Avatar">
                   <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[17.381px] text-white whitespace-nowrap" data-node-id="693:350">
                     TF
                   </p>
@@ -288,7 +288,7 @@ export default function ComoFunciona() {
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:359" data-name="Mini page · Café (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:360" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(194, 98, 31) 8.3333%, rgb(240, 160, 64) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:361" data-name="Body">
-                <div className="bg-[#111] border-[3.259px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:362" data-name="Avatar">
+                <div className="bg-[#c2621f] border-[3px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:362" data-name="Avatar">
                   <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[17.381px] text-white whitespace-nowrap" data-node-id="693:363">
                     CP
                   </p>
@@ -318,7 +318,7 @@ export default function ComoFunciona() {
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:372" data-name="Mini page · Boutique (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:373" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(219, 39, 119) 8.3333%, rgb(249, 168, 212) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:374" data-name="Body">
-                <div className="bg-[#111] border-[3.259px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:375" data-name="Avatar">
+                <div className="bg-[#db2777] border-[3px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:375" data-name="Avatar">
                   <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[17.381px] text-white whitespace-nowrap" data-node-id="693:376">
                     BL
                   </p>
@@ -348,7 +348,7 @@ export default function ComoFunciona() {
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:385" data-name="Mini page · Consultorio (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:386" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(13, 148, 136) 8.3333%, rgb(94, 234, 212) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:387" data-name="Body">
-                <div className="bg-[#111] border-[3.259px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:388" data-name="Avatar">
+                <div className="bg-[#0d9488] border-[3px] border-solid border-white content-stretch flex items-center justify-center relative rounded-[1085.229px] shrink-0 size-[56.488px]" data-node-id="693:388" data-name="Avatar">
                   <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[17.381px] text-white whitespace-nowrap" data-node-id="693:389">
                     CM
                   </p>
