@@ -133,7 +133,7 @@ export default function ComoFunciona() {
           </div>
           <div className="h-[20px] relative shrink-0 w-[10px]" data-node-id="693:280" data-name="Espacio" />
           <div className="bg-[#f9efe9] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:281" data-name="Ilustración · paso 2">
-            <div className="h-[42px] relative shrink-0 w-[226px]" data-node-id="693:282" data-name="Swatches">
+            <div className="h-[34px] relative shrink-0 w-[218px]" data-node-id="693:282" data-name="Swatches">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSwatches} />
             </div>
           </div>

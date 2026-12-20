@@ -1017,7 +1017,7 @@ a {
   .mp-como-ok { color: #18181b; font-size: 14px; font-weight: 600; border: 1px solid #e4e4e7; border-radius: 14px 14px 4px 14px; }
   .mp-como-link { font-size: 13px; font-weight: 600; color: #18181b; border: 1px solid #e4e4e7; border-radius: 12px; }
   .mp-como-link img { width: 14px; height: 14px; }
-  .mp-como-swatches { width: 226px; height: 42px; object-fit: contain; }
+  .mp-como-swatches { width: 218px; height: 34px; object-fit: contain; }
   .mp-como-panel h3 {
     margin: 18px 0 0;
     font-size: 22px;
