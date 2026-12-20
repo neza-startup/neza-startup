@@ -227,7 +227,7 @@ export default function TileRelojeria() {
                   </div>
                 </div>
               </div>
-              <div className="bg-[#0f172a] border-[1.769px] border-solid border-white content-stretch drop-shadow-[0px_2.653px_3.095px_#1e1b4b26] flex items-center justify-center relative rounded-[441.747px] shrink-0 size-[31.838px]" data-node-id="942:486" data-name="Logo · ejemplo">
+              <div className="bg-[#ad8e5e] border-[1.769px] border-solid border-white content-stretch drop-shadow-[0px_2.653px_3.095px_#1e1b4b26] flex items-center justify-center relative rounded-[441.747px] shrink-0 size-[31.838px]" data-node-id="942:486" data-name="Logo · ejemplo">
                 <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[10.613px] text-white whitespace-nowrap" data-node-id="942:488">
                   TF
                 </p>

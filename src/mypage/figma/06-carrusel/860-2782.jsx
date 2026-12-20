@@ -214,7 +214,7 @@ export default function MockupIPhone16ProRelojeriaFadePrevio095Oculto() {
                 </div>
               </div>
             </div>
-            <div className="bg-[#0f172a] border-[2.704px] border-solid border-white content-stretch drop-shadow-[0px_4.056px_4.732px_#1e1b4b26] flex items-center justify-center relative rounded-[675.383px] shrink-0 size-[48.676px]" data-node-id="860:2841" data-name="Logo · ejemplo">
+            <div className="bg-[#ad8e5e] border-[2.704px] border-solid border-white content-stretch drop-shadow-[0px_4.056px_4.732px_#1e1b4b26] flex items-center justify-center relative rounded-[675.383px] shrink-0 size-[48.676px]" data-node-id="860:2841" data-name="Logo · ejemplo">
               <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[16.225px] text-white whitespace-nowrap" data-node-id="860:2842">
                 TF
               </p>

@@ -213,7 +213,7 @@ export default function TileBarberia() {
                   </div>
                 </div>
               </div>
-              <div className="bg-[#0f172a] border-[3.118px] border-solid border-white content-stretch drop-shadow-[0px_4.677px_5.457px_#1e1b4b26] flex items-center justify-center relative rounded-[778.782px] shrink-0 size-[56.128px]" data-node-id="945:486" data-name="Logo · ejemplo">
+              <div className="bg-[#2f6bff] border-[3.118px] border-solid border-white content-stretch drop-shadow-[0px_4.677px_5.457px_#1e1b4b26] flex items-center justify-center relative rounded-[778.782px] shrink-0 size-[56.128px]" data-node-id="945:486" data-name="Logo · ejemplo">
                 <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[18.709px] text-white whitespace-nowrap" data-node-id="945:487">
                   DB
                 </p>

@@ -211,7 +211,7 @@ export default function MockupIPhone16ProBarberia() {
                 </div>
               </div>
             </div>
-            <div className="bg-[#0f172a] border-[3.173px] border-solid border-white content-stretch drop-shadow-[0px_4.76px_5.553px_#1e1b4b26] flex items-center justify-center relative rounded-[792.541px] shrink-0 size-[57.12px]" data-node-id="860:3443" data-name="Logo · ejemplo">
+            <div className="bg-[#2f6bff] border-[3.173px] border-solid border-white content-stretch drop-shadow-[0px_4.76px_5.553px_#1e1b4b26] flex items-center justify-center relative rounded-[792.541px] shrink-0 size-[57.12px]" data-node-id="860:3443" data-name="Logo · ejemplo">
               <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[19.04px] text-white whitespace-nowrap" data-node-id="860:3444">
                 DB
               </p>
