@@ -1006,8 +1006,9 @@ a {
   [data-name="Ilustración · Mini páginas"]::-webkit-scrollbar { display: none; }
   [data-name="Mini pages"] {
     gap: 19.2px !important;
-    transform: scale(0.85);
-    transform-origin: top left;
+    width: max-content !important;
+    zoom: 0.85;
+    transform: none;
     margin-left: 0;
     align-items: flex-start !important;
   }
