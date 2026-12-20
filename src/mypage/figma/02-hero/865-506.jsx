@@ -9,7 +9,7 @@ export default function PillNuevoMyPagePorNezaStartup() {
         </div>
       </div>
       <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#14110f] text-[13px] whitespace-nowrap" data-node-id="865:510">
-        myPage · Link en bio personalizado
+        Link en bio personalizado
       </p>
     </div>
   );

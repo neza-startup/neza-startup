@@ -30,7 +30,7 @@ export default function HeroMobile() {
       <div className="mp-m-hero-col">
         <div className="mp-m-pill">
           <Glyph src={wand} className="mp-m-pill-icon" />
-          <p className="mp-m-nowrap">myPage · Link en bio personalizado</p>
+          <p className="mp-m-nowrap">Link en bio personalizado</p>
         </div>
         <h1 className="mp-m-h1">
           <span className="mp-m-nowrap">Todos tus links en</span>
