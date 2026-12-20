@@ -993,11 +993,17 @@ a {
     background: #f4f4f6;
     border: 1px solid #e4e4e7;
     border-radius: 28px;
-    overflow: hidden;
-    padding: 16px 0 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none;
+    padding: 16px 16px 0;
     justify-content: flex-start !important;
     align-items: flex-start !important;
   }
+  [data-name="Ilustración · Mini páginas"]::-webkit-scrollbar { display: none; }
   [data-name="Mini pages"] {
     gap: 19.2px !important;
     transform: scale(0.85);
