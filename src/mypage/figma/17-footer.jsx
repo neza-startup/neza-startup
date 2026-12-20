@@ -4,7 +4,7 @@ const imgFaEnvelope = '/mypage/17-footer/fa-envelope--3189a2fb.svg';
 
 export default function Footer() {
   return (
-    <div className="bg-white border-[#e4e4e7] border-solid border-t content-stretch flex flex-col gap-[36px] items-start pb-[40px] pt-[110px] px-[80px] relative size-full" data-node-id="651:8487" data-name="Footer">
+    <div className="mp-desk-swap bg-white border-[#e4e4e7] border-solid border-t content-stretch flex flex-col gap-[36px] items-start pb-[40px] pt-[110px] px-[80px] relative size-full" data-node-id="651:8487" data-name="Footer">
       <div className="content-stretch flex items-start justify-between relative shrink-0 w-full" data-node-id="651:8488" data-name="Footer row">
         <div className="content-stretch flex flex-col gap-[12px] items-start relative shrink-0" data-node-id="651:8489" data-name="Footer brand">
           <div className="content-stretch flex gap-[10px] items-center relative shrink-0" data-node-id="651:8490" data-name="Frame">
@@ -74,7 +74,7 @@ export default function Footer() {
       </div>
       <div className="bg-[#e4e4e7] h-px relative shrink-0 w-full" data-node-id="651:8510" data-name="Divider" />
       <p className="[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#71717a] text-[13px] whitespace-nowrap" data-node-id="651:8511">
-        © 2026 Neza Startup · Hecho con cariño en Cuernavaca y CDMX
+        © 2026 Neza Startup. All rights reserved.
       </p>
     </div>
   );

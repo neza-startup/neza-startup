@@ -26,6 +26,7 @@ import PreciosMobile from './mobile/PreciosMobile.jsx'
 import MosaicoMobile from './mobile/MosaicoMobile.jsx'
 import IconosMobile from './mobile/IconosMobile.jsx'
 import ModulosMobile from './mobile/ModulosMobile.jsx'
+import FooterMobile from './mobile/FooterMobile.jsx'
 
 function Section({ id, height, children, className = '' }) {
   return (
@@ -117,7 +118,7 @@ export default function App() {
           <Section height={804}><ModulosIconos /><IconosMobile /></Section>
           <Section id="faq"><Faq /></Section>
           <Section height={588}><Cotizacion /></Section>
-          <Section height={397}><Footer /></Section>
+          <Section height={397}><Footer /><FooterMobile /></Section>
         </div>
       </div>
       {createPortal(
