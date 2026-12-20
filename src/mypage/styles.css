@@ -235,7 +235,9 @@ a {
 .carrusel-header { left: 230px; top: 110px; width: 980px; }
 .carrusel-header > * { width: 980px !important; }
 .carrusel-content { position: absolute; left: 80px; top: 271px; width: 1280px; height: 850px; }
-.carrusel-tabs { left: 222.5px; top: 0; }
+.carrusel-tabs-wrap { position: absolute; left: 222.5px; top: 0; width: max-content; }
+.carrusel-tabs { left: 0; top: 0; }
+.carrusel-tabs-fade { display: none; }
 .carrusel-stage {
   position: absolute;
   left: 0;
@@ -488,6 +490,13 @@ a {
 [data-name="Ilustración · Mini páginas"] [data-name="Body"] {
   gap: 10px;
   padding-bottom: 18px;
+}
+
+.mp-canvas img[src*="/fa-"],
+.mp-canvas img[src*="chevron"],
+.mp-canvas img[src*="whatsapp"] {
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .mp-section:not(.is-in) { opacity: 0; }
@@ -810,21 +819,46 @@ a {
   }
 
   .mp-carrusel { height: auto; padding-bottom: 48px; }
-  .carrusel-header, .carrusel-content, .carrusel-tabs, .carrusel-stage { position: relative; left: auto; top: auto; width: 100%; }
+  .carrusel-header, .carrusel-content, .carrusel-tabs-wrap, .carrusel-tabs, .carrusel-stage { position: relative; left: auto; top: auto; width: 100%; }
   .carrusel-header { padding: 48px 20px 0; }
   .carrusel-content { height: auto; padding: 0 16px; }
+  .carrusel-tabs-wrap {
+    position: relative;
+    width: calc(100% + 32px);
+    margin-left: -16px;
+    margin-right: -16px;
+  }
   .carrusel-tabs {
     display: block;
     box-sizing: border-box;
-    width: calc(100% + 32px) !important;
-    margin-left: -16px;
-    margin-right: -16px;
+    width: 100% !important;
+    margin-left: 0;
+    margin-right: 0;
     padding: 0 20px;
     overflow-x: auto;
     overflow-y: hidden;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
   }
+  .carrusel-tabs-fade {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 28px;
+    pointer-events: none;
+    z-index: 3;
+  }
+  .carrusel-tabs-fade-left {
+    left: 0;
+    background: linear-gradient(90deg, #FFFFFF 0%, rgba(255,255,255,0) 100%);
+  }
+  .carrusel-tabs-fade-right {
+    right: 0;
+    background: linear-gradient(90deg, rgba(255,255,255,0) 0%, #FFFFFF 100%);
+  }
+  .carrusel-tabs-fade.is-start,
+  .carrusel-tabs-fade.is-end { opacity: 0; }
   .carrusel-tabs::-webkit-scrollbar { display: none; }
   .carrusel-tabs > * {
     display: flex;
@@ -1195,13 +1229,13 @@ a {
     position: relative;
     width: calc(100% + 40px);
     margin: 0 -20px;
-    height: 86px;
+    height: 90px;
   }
   .mp-m-mod-dock {
     display: flex;
     gap: 15px;
-    height: 86px;
-    padding: 4px 28px 4px 20px;
+    height: 90px;
+    padding: 6px 28px 6px 20px;
     overflow-x: auto;
     overflow-y: hidden;
     -webkit-overflow-scrolling: touch;
@@ -1212,14 +1246,21 @@ a {
   .mp-m-mod-fade {
     position: absolute;
     top: 0;
-    right: 0;
     bottom: 0;
     width: 40px;
     pointer-events: none;
     z-index: 5;
+  }
+  .mp-m-mod-fade-right {
+    right: 0;
     background: linear-gradient(90deg, rgba(255,255,255,0) 0%, #FFFFFF 100%);
   }
-  .mp-m-mod-fade.is-end { opacity: 0; }
+  .mp-m-mod-fade-left {
+    left: 0;
+    background: linear-gradient(90deg, #FFFFFF 0%, rgba(255,255,255,0) 100%);
+  }
+  .mp-m-mod-fade.is-end,
+  .mp-m-mod-fade.is-start { opacity: 0; }
   .mp-m-mod-item {
     display: flex;
     flex-direction: column;
@@ -1239,6 +1280,10 @@ a {
     justify-content: center;
     width: 54px;
     height: 54px;
+    min-width: 54px;
+    min-height: 54px;
+    flex-shrink: 0;
+    aspect-ratio: 1 / 1;
     border-radius: 17px;
     box-sizing: border-box;
   }
@@ -1255,15 +1300,20 @@ a {
     justify-content: center;
     width: 44px;
     height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    flex-shrink: 0;
+    aspect-ratio: 1 / 1;
     border-radius: 13px;
+    box-sizing: border-box;
   }
   .mp-m-mod-item.is-on .mp-m-mod-badge {
     box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
   }
   .mp-m-mod-badge img {
-    width: auto;
-    height: 21px;
-    max-width: 22px;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
     object-fit: contain;
     display: block;
   }

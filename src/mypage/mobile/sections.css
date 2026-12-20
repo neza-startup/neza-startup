@@ -142,7 +142,7 @@
     font-size: 13.642px;
     font-weight: 700;
   }
-  .mp-m-wa-icon { width: 16.371px; height: 16.371px; }
+  .mp-m-wa-icon { width: 16.371px; height: 16.371px; object-fit: contain; flex-shrink: 0; }
   .mp-m-chip {
     background: #fff;
     border: 0.909px solid #e4e4e7;
@@ -159,7 +159,7 @@
   .mp-m-chip-tile { width: 27.285px; height: 27.285px; border-radius: 8.185px; display: flex; align-items: center; justify-content: center; }
   .mp-m-chip-gold { background: #ad8e5e; }
   .mp-m-chip-amber { background: #f59e0b; }
-  .mp-m-chip-glyph { width: 16.371px; height: 16.371px; }
+  .mp-m-chip-glyph { width: 16.371px; height: 16.371px; object-fit: contain; flex-shrink: 0; }
   .mp-m-toast {
     background: #fff;
     border: 0.8px solid #e4e4e7;
@@ -175,9 +175,9 @@
   .mp-m-toast em { font-style: normal; font-size: 10.4px; font-weight: 400; color: #71717a; }
   .mp-m-toast-cal, .mp-m-toast-wa { display: flex; align-items: center; justify-content: center; flex: none; }
   .mp-m-toast-cal { width: 25.68px; height: 25.68px; border-radius: 999px; background: #3b82f6; }
-  .mp-m-toast-glyph { width: 15.408px; height: 15.408px; }
+  .mp-m-toast-glyph { width: 15.408px; height: 15.408px; object-fit: contain; flex-shrink: 0; }
   .mp-m-toast-wa { width: 15.408px; height: 15.408px; border-radius: 12.8px; background: #25d366; }
-  .mp-m-toast-wa-glyph { width: 12px; height: 12px; }
+  .mp-m-toast-wa-glyph { width: 12px; height: 12px; object-fit: contain; flex-shrink: 0; }
   .mp-m-ctas { display: flex; flex-direction: column; gap: 12px; width: 100%; }
   .mp-m-cta {
     display: flex;
@@ -196,7 +196,7 @@
   }
   .mp-m-cta-dark { background: #111; color: #fff; }
   .mp-m-cta-light { background: #fff; color: #14110f; border: 1px solid #e4e4e7; height: 57px; }
-  .mp-m-cta-icon, .mp-m-cta-arrow { width: 20px; height: 20px; }
+  .mp-m-cta-icon, .mp-m-cta-arrow { width: 20px; height: 20px; object-fit: contain; flex-shrink: 0; }
 
   .mp-m-block, .mp-m-icons {
     background: #fff;

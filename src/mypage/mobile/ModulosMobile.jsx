@@ -219,6 +219,7 @@ const ART = [MiniCatalog, MiniWhatsApp, MiniPromos, MiniMenu, MiniFilters, MiniL
 export default function ModulosMobile() {
   const [activeIndex, setActiveIndex] = useState(0)
   const [dockAtEnd, setDockAtEnd] = useState(false)
+  const [dockAtStart, setDockAtStart] = useState(true)
   const dockRef = useRef(null)
   const itemRefs = useRef([])
   const touchX = useRef(null)
@@ -229,6 +230,7 @@ export default function ModulosMobile() {
     const dock = dockRef.current
     if (!dock) return
     setDockAtEnd(dock.scrollLeft + dock.clientWidth >= dock.scrollWidth - 2)
+    setDockAtStart(dock.scrollLeft <= 4)
   }
 
   useEffect(() => {
@@ -284,7 +286,8 @@ export default function ModulosMobile() {
               </button>
             ))}
           </div>
-          <div className={dockAtEnd ? 'mp-m-mod-fade is-end' : 'mp-m-mod-fade'} aria-hidden="true" />
+          <div className={dockAtStart ? 'mp-m-mod-fade mp-m-mod-fade-left is-start' : 'mp-m-mod-fade mp-m-mod-fade-left'} aria-hidden="true" />
+          <div className={dockAtEnd ? 'mp-m-mod-fade mp-m-mod-fade-right is-end' : 'mp-m-mod-fade mp-m-mod-fade-right'} aria-hidden="true" />
         </div>
         <div className="mp-m-mod-panel">
           <div

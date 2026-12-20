@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Header from './figma/06-carrusel/860-1994.jsx'
 import Tabs from './figma/06-carrusel/860-2000.jsx'
 import Boutique from './figma/06-carrusel/860-2178.jsx'
@@ -37,8 +37,27 @@ function Dots({ active }) {
 
 export default function Carrusel() {
   const [active, setActive] = useState(0)
+  const [tabsAtStart, setTabsAtStart] = useState(true)
+  const [tabsAtEnd, setTabsAtEnd] = useState(false)
+  const tabsRef = useRef(null)
   const count = ITEMS.length
   const item = ITEMS[active]
+
+  useEffect(() => {
+    const tabs = tabsRef.current
+    if (!tabs) return undefined
+    const sync = () => {
+      setTabsAtStart(tabs.scrollLeft <= 4)
+      setTabsAtEnd(tabs.scrollLeft + tabs.clientWidth >= tabs.scrollWidth - 2)
+    }
+    sync()
+    tabs.addEventListener('scroll', sync, { passive: true })
+    window.addEventListener('resize', sync)
+    return () => {
+      tabs.removeEventListener('scroll', sync)
+      window.removeEventListener('resize', sync)
+    }
+  }, [])
 
   function shift(delta) {
     setActive((current) => (current + delta + count) % count)
@@ -48,7 +67,11 @@ export default function Carrusel() {
     <div className="mp-carrusel" data-name="Carrusel · Shots">
       <div className="slot slot-auto carrusel-header"><Header /></div>
       <div className="carrusel-content">
-        <div className="slot slot-auto carrusel-tabs"><Tabs active={active} onSelect={setActive} /></div>
+        <div className="carrusel-tabs-wrap">
+          <div className="slot slot-auto carrusel-tabs" ref={tabsRef}><Tabs active={active} onSelect={setActive} /></div>
+          <div className={tabsAtStart ? 'carrusel-tabs-fade carrusel-tabs-fade-left is-start' : 'carrusel-tabs-fade carrusel-tabs-fade-left'} aria-hidden="true" />
+          <div className={tabsAtEnd ? 'carrusel-tabs-fade carrusel-tabs-fade-right is-end' : 'carrusel-tabs-fade carrusel-tabs-fade-right'} aria-hidden="true" />
+        </div>
         <div className="carrusel-stage">
           {ITEMS.map((entry, index) => {
             const offset = (index - active + count) % count
