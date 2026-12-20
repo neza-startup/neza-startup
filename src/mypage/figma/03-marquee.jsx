@@ -1,5 +1,4 @@
 const imgFaLink = '/mypage/03-marquee/fa-link--2a365685.svg';
-const imgSeparadorPunto = '/mypage/03-marquee/separador-punto--bc650fbf.svg';
 const imgFaBagShopping = '/mypage/03-marquee/fa-bag-shopping--e721f1b8.svg';
 const imgFaCalendar = '/mypage/03-marquee/fa-calendar--f585655a.svg';
 const imgFaUtensils = '/mypage/03-marquee/fa-utensils--c3909514.svg';
@@ -23,9 +22,6 @@ export default function SliderMarqueeAutoScrollLoop() {
             Links y redes
           </p>
         </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4808" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
-        </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4809" data-name="Item · Catálogo">
           <div className="bg-[#3b82f6] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:345" data-name="Badge · Catálogo">
             <div className="relative shrink-0 size-[10.063px]" data-node-id="826:346" data-name="Icon · FA bag-shopping">
@@ -37,9 +33,6 @@ export default function SliderMarqueeAutoScrollLoop() {
           <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[19px] whitespace-nowrap" data-node-id="651:4815">
             Catálogo
           </p>
-        </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4816" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
         </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4817" data-name="Item · Agenda">
           <div className="bg-[#8b5cf6] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:349" data-name="Badge · Agenda">
@@ -53,9 +46,6 @@ export default function SliderMarqueeAutoScrollLoop() {
             Agenda
           </p>
         </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4823" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
-        </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4824" data-name="Item · Menú digital">
           <div className="bg-[#c2621f] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:353" data-name="Badge · Menú digital">
             <div className="relative shrink-0 size-[10.063px]" data-node-id="826:354" data-name="Icon · FA utensils">
@@ -67,9 +57,6 @@ export default function SliderMarqueeAutoScrollLoop() {
           <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[19px] whitespace-nowrap" data-node-id="651:4831">
             Menú digital
           </p>
-        </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4832" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
         </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4833" data-name="Item · WhatsApp">
           <div className="bg-[#16a34a] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:357" data-name="Badge · WhatsApp">
@@ -83,9 +70,6 @@ export default function SliderMarqueeAutoScrollLoop() {
             WhatsApp
           </p>
         </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4838" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
-        </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4839" data-name="Item · Ubicación">
           <div className="bg-[#0d9488] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:361" data-name="Badge · Ubicación">
             <div className="relative shrink-0 size-[10.063px]" data-node-id="826:362" data-name="Icon · FA location-dot">
@@ -97,9 +81,6 @@ export default function SliderMarqueeAutoScrollLoop() {
           <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[19px] whitespace-nowrap" data-node-id="651:4842">
             Ubicación
           </p>
-        </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4843" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
         </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4844" data-name="Item · Reseñas">
           <div className="bg-[#c2621f] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:365" data-name="Badge · Reseñas">
@@ -113,9 +94,6 @@ export default function SliderMarqueeAutoScrollLoop() {
             Reseñas
           </p>
         </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4848" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
-        </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4849" data-name="Item · Links y redes">
           <div className="bg-[#db2777] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:369" data-name="Badge · Links y redes">
             <div className="relative shrink-0 size-[10.063px]" data-node-id="826:370" data-name="Icon · FA link">
@@ -127,9 +105,6 @@ export default function SliderMarqueeAutoScrollLoop() {
           <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[19px] whitespace-nowrap" data-node-id="651:4855">
             Links y redes
           </p>
-        </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4856" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
         </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4857" data-name="Item · Catálogo">
           <div className="bg-[#3b82f6] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:373" data-name="Badge · Catálogo">
@@ -143,9 +118,6 @@ export default function SliderMarqueeAutoScrollLoop() {
             Catálogo
           </p>
         </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4864" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
-        </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4865" data-name="Item · Agenda">
           <div className="bg-[#8b5cf6] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:377" data-name="Badge · Agenda">
             <div className="relative shrink-0 size-[10.063px]" data-node-id="826:378" data-name="Icon · FA calendar">
@@ -157,9 +129,6 @@ export default function SliderMarqueeAutoScrollLoop() {
           <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[19px] whitespace-nowrap" data-node-id="651:4870">
             Agenda
           </p>
-        </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4871" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
         </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4872" data-name="Item · Menú digital">
           <div className="bg-[#c2621f] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:381" data-name="Badge · Menú digital">
@@ -173,9 +142,6 @@ export default function SliderMarqueeAutoScrollLoop() {
             Menú digital
           </p>
         </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4880" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
-        </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4881" data-name="Item · WhatsApp">
           <div className="bg-[#16a34a] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:385" data-name="Badge · WhatsApp">
             <div className="relative shrink-0 size-[10.063px]" data-node-id="826:386" data-name="Icon · FA whatsapp">
@@ -187,9 +153,6 @@ export default function SliderMarqueeAutoScrollLoop() {
           <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[19px] whitespace-nowrap" data-node-id="651:4885">
             WhatsApp
           </p>
-        </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4886" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
         </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4887" data-name="Item · Ubicación">
           <div className="bg-[#0d9488] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:389" data-name="Badge · Ubicación">
@@ -203,9 +166,6 @@ export default function SliderMarqueeAutoScrollLoop() {
             Ubicación
           </p>
         </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4891" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
-        </div>
         <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0" data-node-id="651:4892" data-name="Item · Reseñas">
           <div className="bg-[#c2621f] content-stretch flex items-center justify-center relative rounded-[6px] shrink-0 size-[23px]" data-node-id="826:393" data-name="Badge · Reseñas">
             <div className="relative shrink-0 size-[10.063px]" data-node-id="826:394" data-name="Icon · FA star">
@@ -217,9 +177,6 @@ export default function SliderMarqueeAutoScrollLoop() {
           <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[19px] whitespace-nowrap" data-node-id="651:4895">
             Reseñas
           </p>
-        </div>
-        <div className="relative shrink-0 size-[4px]" data-node-id="651:4896" data-name="Separador · punto">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSeparadorPunto} />
         </div>
       </div>
       <div className="absolute bg-gradient-to-r bottom-0 from-white left-0 to-[#ffffff00] top-0 w-[110px]" data-node-id="651:4897" data-name="Fade · izquierda" />
