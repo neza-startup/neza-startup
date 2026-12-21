@@ -8,8 +8,8 @@ const mail = '/mypage/17-footer/fa-envelope-muted.svg'
 const LINK_ROWS = [
   NAV_LINKS.slice(0, 2),
   NAV_LINKS.slice(2, 4),
-  NAV_LINKS.slice(4, 7),
-  NAV_LINKS.slice(7, 9),
+  NAV_LINKS.slice(4, 6),
+  NAV_LINKS.slice(6, 9),
 ]
 
 function goTop(event) {

@@ -4,7 +4,7 @@ export const NAV_LINKS = [
   ['#personalizacion', 'Diseño personalizado'],
   ['#como-funciona', 'Cómo funciona'],
   ['#ventajas', 'Ventajas y beneficios'],
-  ['#precios', 'Precios'],
+  ['#precios', 'Planes y precios'],
   ['#testimonios', 'Testimonios'],
   ['#contacto', 'Contáctanos'],
   ['#faq', 'Preguntas frecuentes'],

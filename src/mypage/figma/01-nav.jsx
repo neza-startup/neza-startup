@@ -88,7 +88,7 @@ export default function Nav() {
             <span>myPage</span>
           </a>
         </div>
-        <div className="mp-nav-links -translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex font-medium gap-[8px] items-center leading-[normal] left-[calc(50%-18px)] not-italic text-[#5e5750] text-[12px] top-1/2 whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
+        <div className="mp-nav-links -translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex font-medium gap-[6px] items-center leading-[normal] left-[calc(50%-18px)] not-italic text-[#5e5750] text-[11.5px] top-1/2 whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
           {NAV_LINKS.map(([href, label]) => (
             <a key={href} href={href} className="relative shrink-0">
               {label}

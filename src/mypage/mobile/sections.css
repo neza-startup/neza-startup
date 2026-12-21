@@ -600,7 +600,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
+    gap: 16px;
     flex-wrap: nowrap;
   }
   .mp-m-footer .mp-m-footer-row a,
