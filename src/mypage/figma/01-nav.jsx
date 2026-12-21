@@ -10,10 +10,11 @@ const imgWhatsappGreen = '/mypage/01-nav/fa-whatsapp-green.svg';
 const LINKS = [
   ['#que-incluye', 'Módulos y funciones'],
   ['#ejemplos', 'Ejemplos'],
+  ['#personalizacion', 'Diseño personalizado'],
   ['#como-funciona', 'Cómo funciona'],
   ['#precios', 'Precios'],
-  ['#faq', 'Preguntas frecuentes'],
   ['#contacto', 'Contáctanos'],
+  ['#faq', 'Preguntas frecuentes'],
 ]
 
 export default function Nav() {
@@ -96,25 +97,12 @@ export default function Nav() {
             <span>myPage</span>
           </a>
         </div>
-        <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex font-medium gap-[36px] items-center leading-[normal] left-1/2 not-italic text-[#5e5750] text-[15px] top-1/2 whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
-          <a href="#que-incluye" className="relative shrink-0" data-node-id="651:4398">
-            Módulos y funciones
-          </a>
-          <a href="#ejemplos" className="relative shrink-0" data-node-id="651:4399">
-            Ejemplos
-          </a>
-          <a href="#como-funciona" className="relative shrink-0" data-node-id="651:4400">
-            Cómo funciona
-          </a>
-          <a href="#precios" className="relative shrink-0" data-node-id="651:4401">
-            Precios
-          </a>
-          <a href="#faq" className="relative shrink-0" data-node-id="651:4402">
-            Preguntas frecuentes
-          </a>
-          <a href="#contacto" className="relative shrink-0">
-            Contáctanos
-          </a>
+        <div className="mp-nav-links -translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex font-medium gap-[18px] items-center leading-[normal] left-1/2 not-italic text-[#5e5750] text-[14px] top-1/2 whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
+          {LINKS.map(([href, label]) => (
+            <a key={href} href={href} className="relative shrink-0">
+              {label}
+            </a>
+          ))}
         </div>
         <a href="https://wa.me/527774447232" target="_blank" rel="noreferrer" className="bg-[#111] content-stretch flex gap-[10px] items-center justify-center px-[18px] py-[11px] relative rounded-[999px] shrink-0" data-node-id="651:4403" data-name="Button · Quiero mi página">
           <div className="overflow-clip relative shrink-0 size-[16px]" data-node-id="651:4404" data-name="Icon · FA whatsapp">
