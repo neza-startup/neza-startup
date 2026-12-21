@@ -18,7 +18,7 @@ import Formulario from './figma/13-form-rapido.jsx'
 import ModulosIconos from './figma/14-modulos-iconos.jsx'
 import Faq from './figma/15-faq.jsx'
 import Cotizacion from './figma/16-cotizacion.jsx'
-import Footer from './figma/17-footer.jsx'
+import FooterWide from './FooterWide.jsx'
 import WhatsApp from './figma/18-whatsapp-flotante.jsx'
 import HeroMobile from './mobile/HeroMobile.jsx'
 import ComparacionMobile from './mobile/ComparacionMobile.jsx'
@@ -118,7 +118,7 @@ export default function App() {
           <Section height={804}><ModulosIconos /><IconosMobile /></Section>
           <Section id="faq"><Faq /></Section>
           <Section height={588}><Cotizacion /></Section>
-          <Section height={397}><Footer /><FooterMobile /></Section>
+          <Section className="mp-footer-section"><FooterWide /><FooterMobile /></Section>
         </div>
       </div>
       {createPortal(

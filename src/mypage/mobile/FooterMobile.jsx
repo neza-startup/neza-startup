@@ -32,7 +32,7 @@ function LinkRow({ links }) {
 
 export default function FooterMobile() {
   return (
-    <footer className="mp-m-only mp-m-footer">
+    <footer className="mp-m-footer">
       <div className="mp-m-footer-lockup">
         <a className="mp-m-footer-neza" href="/" aria-label="Neza Startup">
           <img alt="" src={star} width="18" height="18" />
