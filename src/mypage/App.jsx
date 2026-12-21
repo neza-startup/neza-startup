@@ -110,7 +110,7 @@ export default function App() {
           <Section id="ejemplos" height={1231}><Carrusel /></Section>
           <Section id="personalizacion" height={799.5}><Personalizada /></Section>
           <Section id="como-funciona" height={1309}><ComoFunciona /></Section>
-          <Section height={1128}><Comparacion /><ComparacionMobile /></Section>
+          <Section id="ventajas" height={1128}><Comparacion /><ComparacionMobile /></Section>
           <Section id="precios" height={1012}><Precios /><PreciosMobile /></Section>
           <Section height={852}><Testimonio /></Section>
           <Section height={922.5}><Mosaico /><MosaicoMobile /></Section>
