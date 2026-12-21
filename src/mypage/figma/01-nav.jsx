@@ -13,6 +13,7 @@ const LINKS = [
   ['#como-funciona', 'Cómo funciona'],
   ['#precios', 'Precios'],
   ['#faq', 'Preguntas frecuentes'],
+  ['#contacto', 'Contáctanos'],
 ]
 
 export default function Nav() {
@@ -110,6 +111,9 @@ export default function Nav() {
           </a>
           <a href="#faq" className="relative shrink-0" data-node-id="651:4402">
             Preguntas frecuentes
+          </a>
+          <a href="#contacto" className="relative shrink-0">
+            Contáctanos
           </a>
         </div>
         <a href="https://wa.me/527774447232" target="_blank" rel="noreferrer" className="bg-[#111] content-stretch flex gap-[10px] items-center justify-center px-[18px] py-[11px] relative rounded-[999px] shrink-0" data-node-id="651:4403" data-name="Button · Quiero mi página">
