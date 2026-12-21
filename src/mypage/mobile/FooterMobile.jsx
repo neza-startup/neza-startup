@@ -4,13 +4,13 @@ const wa = '/mypage/17-footer/fa-whatsapp-green.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
 
 const ROW_ONE = [
-  ['#que-incluye', 'Qué incluye'],
+  ['#que-incluye', 'Módulos'],
   ['#ejemplos', 'Ejemplos'],
   ['#como-funciona', 'Cómo funciona'],
 ]
 const ROW_TWO = [
   ['#precios', 'Precios'],
-  ['#faq', 'FAQ'],
+  ['#faq', 'Preguntas frecuentes'],
 ]
 
 function goTop(event) {

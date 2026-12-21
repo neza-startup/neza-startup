@@ -27,7 +27,7 @@ export default function Footer() {
               Producto
             </p>
             <a href="#que-incluye" className=" font-normal relative shrink-0 text-[#52525b] text-[14.5px]" data-node-id="651:8500">
-              Qué incluye
+              Módulos
             </a>
             <a href="#ejemplos" className=" font-normal relative shrink-0 text-[#52525b] text-[14.5px]" data-node-id="651:8501">
               Ejemplos
@@ -39,7 +39,7 @@ export default function Footer() {
               Precios
             </a>
             <a href="#faq" className=" font-normal relative shrink-0 text-[#52525b] text-[14.5px]" data-node-id="651:8504">
-              FAQ
+              Preguntas frecuentes
             </a>
           </div>
           <div className="content-stretch flex flex-col gap-[10px] items-start relative shrink-0" data-node-id="651:8505" data-name="Frame">
