@@ -112,7 +112,7 @@ export default function App() {
           <Section id="como-funciona" height={1309}><ComoFunciona /></Section>
           <Section id="ventajas" height={1128}><Comparacion /><ComparacionMobile /></Section>
           <Section id="precios" height={1012}><Precios /><PreciosMobile /></Section>
-          <Section height={852}><Testimonio /></Section>
+          <Section id="testimonios" height={852}><Testimonio /></Section>
           <Section height={922.5}><Mosaico /><MosaicoMobile /></Section>
           <Section id="contacto"><Formulario /></Section>
           <Section height={804}><ModulosIconos /><IconosMobile /></Section>

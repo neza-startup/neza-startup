@@ -5,10 +5,12 @@ const link = '/mypage/01-nav/icon-link-outline.svg'
 const wa = '/mypage/17-footer/fa-whatsapp-green.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
 
-const LINK_ROWS = []
-for (let index = 0; index < NAV_LINKS.length; index += 2) {
-  LINK_ROWS.push(NAV_LINKS.slice(index, index + 2))
-}
+const LINK_ROWS = [
+  NAV_LINKS.slice(0, 2),
+  NAV_LINKS.slice(2, 4),
+  NAV_LINKS.slice(4, 7),
+  NAV_LINKS.slice(7, 9),
+]
 
 function goTop(event) {
   event.preventDefault()

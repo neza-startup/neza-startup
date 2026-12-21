@@ -5,6 +5,7 @@ export const NAV_LINKS = [
   ['#como-funciona', 'Cómo funciona'],
   ['#ventajas', 'Ventajas y beneficios'],
   ['#precios', 'Precios'],
+  ['#testimonios', 'Testimonios'],
   ['#contacto', 'Contáctanos'],
   ['#faq', 'Preguntas frecuentes'],
 ]
