@@ -8,7 +8,7 @@ const imgLinkOutline = '/mypage/01-nav/icon-link-outline.svg';
 const imgWhatsappGreen = '/mypage/01-nav/fa-whatsapp-green.svg';
 
 const LINKS = [
-  ['#que-incluye', 'Módulos'],
+  ['#que-incluye', 'Módulos y funciones'],
   ['#ejemplos', 'Ejemplos'],
   ['#como-funciona', 'Cómo funciona'],
   ['#precios', 'Precios'],
@@ -97,7 +97,7 @@ export default function Nav() {
         </div>
         <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex font-medium gap-[36px] items-center leading-[normal] left-1/2 not-italic text-[#5e5750] text-[15px] top-1/2 whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
           <a href="#que-incluye" className="relative shrink-0" data-node-id="651:4398">
-            Módulos
+            Módulos y funciones
           </a>
           <a href="#ejemplos" className="relative shrink-0" data-node-id="651:4399">
             Ejemplos

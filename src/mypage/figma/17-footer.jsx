@@ -27,7 +27,7 @@ export default function Footer() {
               Producto
             </p>
             <a href="#que-incluye" className=" font-normal relative shrink-0 text-[#52525b] text-[14.5px]" data-node-id="651:8500">
-              Módulos
+              Módulos y funciones
             </a>
             <a href="#ejemplos" className=" font-normal relative shrink-0 text-[#52525b] text-[14.5px]" data-node-id="651:8501">
               Ejemplos
