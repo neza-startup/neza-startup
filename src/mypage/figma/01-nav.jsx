@@ -1,22 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
+import { NAV_LINKS } from '../navLinks.js'
 
 const imgIconLink = '/mypage/01-nav/icon-link--8c96f808.svg';
 const imgFaWhatsapp = '/mypage/01-nav/fa-whatsapp--171d38d5.svg';
 const imgStarNeza = '/mypage/01-nav/icon-star-neza.svg';
 const imgLinkOutline = '/mypage/01-nav/icon-link-outline.svg';
 const imgWhatsappGreen = '/mypage/01-nav/fa-whatsapp-green.svg';
-
-const LINKS = [
-  ['#que-incluye', 'Módulos y funciones'],
-  ['#ejemplos', 'Ejemplos'],
-  ['#personalizacion', 'Diseño personalizado'],
-  ['#como-funciona', 'Cómo funciona'],
-  ['#ventajas', 'Ventajas y beneficios'],
-  ['#precios', 'Precios'],
-  ['#contacto', 'Contáctanos'],
-  ['#faq', 'Preguntas frecuentes'],
-]
 
 export default function Nav() {
   const [open, setOpen] = useState(false)
@@ -99,7 +89,7 @@ export default function Nav() {
           </a>
         </div>
         <div className="mp-nav-links -translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex font-medium gap-[10px] items-center leading-[normal] left-[calc(50%-18px)] not-italic text-[#5e5750] text-[13px] top-1/2 whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
-          {LINKS.map(([href, label]) => (
+          {NAV_LINKS.map(([href, label]) => (
             <a key={href} href={href} className="relative shrink-0">
               {label}
             </a>
@@ -146,7 +136,7 @@ export default function Nav() {
         className={open ? 'mp-nav-panel is-open' : 'mp-nav-panel'}
         hidden={!open}
       >
-        {LINKS.map(([href, label]) => (
+        {NAV_LINKS.map(([href, label]) => (
           <a key={href} href={href} onClick={(event) => goTo(event, href)}>{label}</a>
         ))}
       </div>

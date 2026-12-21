@@ -593,6 +593,9 @@
     align-items: center;
     gap: 8px;
   }
+  .mp-m-footer-links {
+    gap: 10px;
+  }
   .mp-m-footer-row {
     display: flex;
     align-items: center;

@@ -1,15 +1,9 @@
+import { NAV_LINKS } from './navLinks.js'
+
 const star = '/mypage/01-nav/icon-star-neza.svg'
 const link = '/mypage/01-nav/icon-link-outline.svg'
 const wa = '/mypage/17-footer/fa-whatsapp-green.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
-
-const LINKS = [
-  ['#que-incluye', 'Módulos y funciones'],
-  ['#ejemplos', 'Ejemplos'],
-  ['#como-funciona', 'Cómo funciona'],
-  ['#precios', 'Precios'],
-  ['#faq', 'Preguntas frecuentes'],
-]
 
 function goTop(event) {
   event.preventDefault()
@@ -40,7 +34,7 @@ export default function FooterWide() {
           <div className="mp-wide-footer-cols">
             <div className="mp-wide-footer-col">
               <p className="mp-wide-footer-heading">Producto</p>
-              {LINKS.map(([href, label]) => (
+              {NAV_LINKS.map(([href, label]) => (
                 <a key={href} href={href}>{label}</a>
               ))}
             </div>

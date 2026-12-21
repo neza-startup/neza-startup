@@ -1,17 +1,14 @@
+import { NAV_LINKS } from '../navLinks.js'
+
 const star = '/mypage/01-nav/icon-star-neza.svg'
 const link = '/mypage/01-nav/icon-link-outline.svg'
 const wa = '/mypage/17-footer/fa-whatsapp-green.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
 
-const ROW_ONE = [
-  ['#que-incluye', 'Módulos y funciones'],
-  ['#ejemplos', 'Ejemplos'],
-  ['#como-funciona', 'Cómo funciona'],
-]
-const ROW_TWO = [
-  ['#precios', 'Precios'],
-  ['#faq', 'Preguntas frecuentes'],
-]
+const LINK_ROWS = []
+for (let index = 0; index < NAV_LINKS.length; index += 2) {
+  LINK_ROWS.push(NAV_LINKS.slice(index, index + 2))
+}
 
 function goTop(event) {
   event.preventDefault()
@@ -49,8 +46,9 @@ export default function FooterMobile() {
       <div className="mp-m-footer-section">
         <p className="mp-m-footer-heading">Producto</p>
         <div className="mp-m-footer-links">
-          <LinkRow links={ROW_ONE} />
-          <LinkRow links={ROW_TWO} />
+          {LINK_ROWS.map((links) => (
+            <LinkRow key={links[0][0]} links={links} />
+          ))}
         </div>
       </div>
 
