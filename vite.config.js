@@ -1,5 +1,6 @@
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig, loadEnv } from 'vite'
 import { MESSAGES, handleLeadRequest } from './src/mysellos/lead.js'
@@ -58,6 +59,11 @@ function mysellosLeadDevPlugin() {
         req.url = `/myreviews.html${query}`
         return next()
       }
+      if (path === '/mypage' || path === '/mypage/') {
+        const query = (req.url || '').includes('?') ? req.url.slice(req.url.indexOf('?')) : ''
+        req.url = `/mypage.html${query}`
+        return next()
+      }
       if (path !== '/api/mysellos-lead') return next()
 
       const send = (status, body) => {
@@ -103,7 +109,7 @@ function mysellosLeadDevPlugin() {
 }
 
 export default defineConfig({
-  plugins: [react(), mysellosLeadDevPlugin()],
+  plugins: [react(), tailwindcss(), mysellosLeadDevPlugin()],
   build: {
     rollupOptions: {
       input: {
@@ -112,6 +118,7 @@ export default defineConfig({
         drinkin: resolve(root, 'drinkin.html'),
         drinkinV4: resolve(root, 'drinkin-v4.html'),
         myreviews: resolve(root, 'myreviews.html'),
+        mypage: resolve(root, 'mypage.html'),
       },
     },
   },
