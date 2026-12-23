@@ -67,7 +67,7 @@ export default function FooterMobile() {
         <p className="mp-m-footer-heading">Neza Startup</p>
         <div className="mp-m-footer-info">
           <p className="mp-m-footer-place">Cuernavaca y CDMX, México</p>
-          <a className="mp-m-footer-line mp-m-footer-phone" href="https://wa.me/527774447232" target="_blank" rel="noopener noreferrer">
+          <a className="mp-m-footer-line mp-m-footer-phone" href="tel:+527774447232">
             <span className="mp-m-footer-icon">
               <img alt="" src={phone} width="15" height="15" />
             </span>
