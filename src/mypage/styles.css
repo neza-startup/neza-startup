@@ -1144,8 +1144,8 @@ a {
     box-sizing: border-box;
   }
   .mp-como-tabs button.is-on .mp-como-slot {
-    border-color: #111;
-    background: #fff;
+    border-color: transparent;
+    background: transparent;
   }
   .mp-como-num {
     width: 36px;
@@ -1157,6 +1157,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
   }
   .mp-como-tabs button:not(.is-on) .mp-como-num { color: #a1a1aa; }
   .mp-como-label {
