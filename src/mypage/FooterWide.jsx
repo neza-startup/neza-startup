@@ -2,8 +2,17 @@ import { NAV_LINKS } from './navLinks.js'
 
 const star = '/mypage/01-nav/icon-star-neza.svg'
 const link = '/mypage/01-nav/icon-link-outline.svg'
-const wa = '/mypage/17-footer/fa-whatsapp--cb10d445.svg'
+const phone = '/mypage/17-footer/icon-phone-outline.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
+const instagram = '/mypage/17-footer/fa-instagram-gray.svg'
+const facebook = '/mypage/17-footer/fa-facebook-gray.svg'
+const whatsapp = '/mypage/17-footer/fa-whatsapp-social-gray.svg'
+
+const SOCIAL_LINKS = [
+  ['https://www.instagram.com/neza.startup', instagram, '@neza.startup', 'instagram', 14.875, 17],
+  ['https://www.facebook.com/neza.startup', facebook, 'Neza Startup', 'facebook', 17, 17],
+  ['https://wa.me/527774447232', whatsapp, 'WhatsApp', 'whatsapp', 14.875, 17],
+]
 
 function goTop(event) {
   event.preventDefault()
@@ -30,6 +39,22 @@ export default function FooterWide() {
               </a>
             </div>
             <p className="mp-wide-footer-tagline">Todos tus links en una sola página.</p>
+            <div className="mp-wide-footer-social">
+              {SOCIAL_LINKS.map(([href, src, label, kind, width, height]) => (
+                <a
+                  key={kind}
+                  className="mp-wide-footer-social-row"
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span className="mp-wide-footer-social-icon">
+                    <img alt="" src={src} width={width} height={height} />
+                  </span>
+                  <span>{label}</span>
+                </a>
+              ))}
+            </div>
           </div>
           <div className="mp-wide-footer-cols">
             <div className="mp-wide-footer-col">
@@ -41,9 +66,9 @@ export default function FooterWide() {
             <div className="mp-wide-footer-col">
               <p className="mp-wide-footer-heading">Neza Startup</p>
               <p className="mp-wide-footer-place">Cuernavaca y CDMX, México</p>
-              <a className="mp-wide-footer-line" href="https://wa.me/527774447232" target="_blank" rel="noreferrer">
+              <a className="mp-wide-footer-line mp-wide-footer-phone" href="https://wa.me/527774447232" target="_blank" rel="noopener noreferrer">
                 <span className="mp-wide-footer-icon">
-                  <img alt="" src={wa} width="11.4844" height="13.125" />
+                  <img alt="" src={phone} width="15" height="15" />
                 </span>
                 <span>+52 777 444 7232</span>
               </a>

@@ -637,11 +637,37 @@
     overflow: visible;
   }
   .mp-m-footer-line img { width: 11.4844px; height: 13.125px; }
+  .mp-m-footer-phone img { width: 15px; height: 15px; }
   .mp-m-footer-mail img { width: 13.125px; height: 13.125px; }
+  .mp-m-footer-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  .mp-m-footer-social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex: none;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 1px solid #E4E4E7;
+    border-radius: 99px;
+    text-decoration: none;
+  }
+  .mp-m-footer-social-icon img {
+    display: block;
+    flex: none;
+    object-fit: contain;
+  }
   .mp-m-footer-rule {
     width: 100%;
     height: 1px;
-    margin-top: 24px;
+    margin-top: 20px;
     background: #E4E4E7;
   }
   .mp-m-footer .mp-m-footer-copy {
