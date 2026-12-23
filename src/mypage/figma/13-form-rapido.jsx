@@ -154,7 +154,7 @@ export default function FormRapidoSoloCaja() {
           </p>
         </button>
         <p className="[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#71717a] text-[13px] text-center w-full" data-node-id="882:491">
-          Te contactamos por WhatsApp · Sin compromiso
+          Mándanos mensaje por WhatsApp, sin compromiso
         </p>
       </div>
     </form>
