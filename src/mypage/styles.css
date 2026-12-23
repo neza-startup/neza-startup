@@ -433,12 +433,24 @@ a {
 [data-name="Slider · marquee (auto-scroll, loop)"] {
   overflow: hidden;
 }
+.mp-marquee-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  display: block;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
 @media (prefers-reduced-motion: no-preference) {
   [data-name="Slider · marquee (auto-scroll, loop)"] {
     justify-content: flex-start;
   }
   [data-name="Fila · contenido x2"] {
-    animation: mp-marquee 36s linear infinite;
+    animation: mp-marquee 72s linear infinite;
   }
   [data-name="Slider · marquee (auto-scroll, loop)"]:hover [data-name="Fila · contenido x2"] {
     animation-play-state: paused;
