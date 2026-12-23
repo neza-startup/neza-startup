@@ -296,7 +296,7 @@ export default function ModulosD10Escalonada() {
               Tus clientes encuentran lo que buscan en segundos.
             </p>
           </div>
-          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[30px]" data-node-id="821:11899" data-name="Módulo · Ubicación y horarios">
+          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11899" data-name="Módulo · Ubicación y horarios">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11900" data-name="Ilustración · Ubicación y horarios">
               <div className="absolute inset-0 content-stretch flex flex-col gap-[7px] items-center justify-center" data-node-id="821:11901" data-name="Mini ubicación (ejemplo)">
                 <div className="relative shrink-0 size-[41px]" data-node-id="821:11902" data-name="Pin">
