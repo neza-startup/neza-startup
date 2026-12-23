@@ -67,7 +67,7 @@ export default function FooterWide() {
                 <span className="mp-wide-footer-icon">
                   <img alt="" src={globe} width="15" height="15" />
                 </span>
-                <span>www.nezastartup.com</span>
+                <span>nezastartup.com</span>
               </a>
               <div className="mp-wide-footer-social">
                 {SOCIAL_LINKS.map(([href, src, label, kind, width, height]) => (

@@ -84,7 +84,7 @@ export default function FooterMobile() {
             <span className="mp-m-footer-icon">
               <img alt="" src={globe} width="15" height="15" />
             </span>
-            <span>www.nezastartup.com</span>
+            <span>nezastartup.com</span>
           </a>
         </div>
       </div>
