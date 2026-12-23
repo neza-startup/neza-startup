@@ -709,6 +709,7 @@ a {
   [data-name="Nav links"],
   .mp-nav-more { display: none; }
   [data-name="Button · Quiero mi página"] { display: none !important; }
+  #contacto button[data-name="Button · Quiero mi página"] { display: flex !important; }
   [data-name="Nav pill"] {
     border-radius: 999px;
     flex-wrap: nowrap;
