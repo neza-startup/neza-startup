@@ -18,7 +18,7 @@ const MOBILE_STEPS = [
 function MobileArt({ step }) {
   if (step === 0) {
     return (
-      <div className="mp-como-art" style={{ background: '#e8f6ed' }}>
+      <div className="mp-como-art" style={{ background: '#f4f4f6' }}>
         <div className="mp-como-bubble">
           <img alt="" src={imgWhatsappFilled} />
           <span>Cortes y barba</span>
@@ -28,14 +28,14 @@ function MobileArt({ step }) {
   }
   if (step === 1) {
     return (
-      <div className="mp-como-art" style={{ background: '#f9efe9' }}>
+      <div className="mp-como-art" style={{ background: '#f4f4f6' }}>
         <img alt="" className="mp-como-swatches" src={imgSwatches} />
       </div>
     );
   }
   if (step === 2) {
     return (
-      <div className="mp-como-art" style={{ background: '#ebf3fe' }}>
+      <div className="mp-como-art" style={{ background: '#f4f4f6' }}>
         <div className="mp-como-ok">
           <img alt="" src={imgCheck} />
           <span>¡Aprobado!</span>
@@ -44,7 +44,7 @@ function MobileArt({ step }) {
     );
   }
   return (
-    <div className="mp-como-art" style={{ background: '#f3effe' }}>
+    <div className="mp-como-art" style={{ background: '#f4f4f6' }}>
       <div className="mp-como-link">
         <span>mypage.mx/tunegocio</span>
         <img alt="" src={imgFaInstagram} />
@@ -109,7 +109,7 @@ export default function ComoFunciona() {
             </div>
           </div>
           <div className="h-[20px] relative shrink-0 w-[10px]" data-node-id="693:265" data-name="Espacio" />
-          <div className="bg-[#e8f6ed] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:266" data-name="Ilustración · paso 1">
+          <div className="bg-[#f4f4f6] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:266" data-name="Ilustración · paso 1">
             <div className="bg-[#26d466] content-stretch flex gap-[8px] items-center overflow-clip px-[14px] py-[10px] relative rounded-bl-[4px] rounded-br-[14px] rounded-tl-[14px] rounded-tr-[14px] shadow-[0px_4px_12px_-2px_#12121712] shrink-0" data-node-id="693:267" data-name="Burbuja · WhatsApp">
               <div className="relative shrink-0 size-[20px]" data-node-id="693:268" data-name="whatsapp filled">
                 <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWhatsappFilled} />
@@ -137,7 +137,7 @@ export default function ComoFunciona() {
             </div>
           </div>
           <div className="h-[20px] relative shrink-0 w-[10px]" data-node-id="693:280" data-name="Espacio" />
-          <div className="bg-[#f9efe9] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:281" data-name="Ilustración · paso 2">
+          <div className="bg-[#f4f4f6] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:281" data-name="Ilustración · paso 2">
             <div className="h-[34px] relative shrink-0 w-[218px]" data-node-id="693:282" data-name="Swatches">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSwatches} />
             </div>
@@ -160,7 +160,7 @@ export default function ComoFunciona() {
             </div>
           </div>
           <div className="h-[20px] relative shrink-0 w-[10px]" data-node-id="693:296" data-name="Espacio" />
-          <div className="bg-[#ebf3fe] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:297" data-name="Ilustración · paso 3">
+          <div className="bg-[#f4f4f6] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:297" data-name="Ilustración · paso 3">
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[8px] items-center overflow-clip px-[14px] py-[10px] relative rounded-bl-[14px] rounded-br-[4px] rounded-tl-[14px] rounded-tr-[14px] shadow-[0px_4px_12px_-2px_#12121712] shrink-0" data-node-id="693:298" data-name="Burbuja · Me encanta">
               <div className="relative shrink-0 size-[20px]" data-node-id="693:299" data-name="Check">
                 <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheck} />
@@ -193,7 +193,7 @@ export default function ComoFunciona() {
             </div>
           </div>
           <div className="h-[20px] relative shrink-0 w-[10px]" data-node-id="693:310" data-name="Espacio" />
-          <div className="bg-[#f3effe] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:311" data-name="Ilustración · paso 4">
+          <div className="bg-[#f4f4f6] content-stretch flex flex-col h-[100px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="693:311" data-name="Ilustración · paso 4">
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[8px] items-center overflow-clip pl-[12px] pr-[10px] py-[9px] relative rounded-[12px] shadow-[0px_4px_12px_-2px_#12121712] shrink-0" data-node-id="693:312" data-name="Link chip">
               <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#18181b] text-[13px] whitespace-nowrap" data-node-id="693:313">
                 mypage.mx/tunegocio
