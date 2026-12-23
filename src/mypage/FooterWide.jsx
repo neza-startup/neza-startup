@@ -39,22 +39,6 @@ export default function FooterWide() {
               </a>
             </div>
             <p className="mp-wide-footer-tagline">Todos tus links en una sola página.</p>
-            <div className="mp-wide-footer-social">
-              {SOCIAL_LINKS.map(([href, src, label, kind, width, height]) => (
-                <a
-                  key={kind}
-                  className="mp-wide-footer-social-row"
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span className="mp-wide-footer-social-icon">
-                    <img alt="" src={src} width={width} height={height} />
-                  </span>
-                  <span>{label}</span>
-                </a>
-              ))}
-            </div>
           </div>
           <div className="mp-wide-footer-cols">
             <div className="mp-wide-footer-col">
@@ -78,6 +62,22 @@ export default function FooterWide() {
                 </span>
                 <span>contact@nezastartup.com</span>
               </a>
+              <div className="mp-wide-footer-social">
+                {SOCIAL_LINKS.map(([href, src, label, kind, width, height]) => (
+                  <a
+                    key={kind}
+                    className="mp-wide-footer-social-row"
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span className="mp-wide-footer-social-icon">
+                      <img alt="" src={src} width={width} height={height} />
+                    </span>
+                    <span>{label}</span>
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
         </div>
