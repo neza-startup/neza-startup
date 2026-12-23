@@ -1519,6 +1519,7 @@ a {
     white-space: nowrap;
   }
   .mp-m-mod-item.is-on .mp-m-mod-label {
+    color: #111;
     font-weight: 700;
   }
   .mp-m-mod-panel {

@@ -296,7 +296,7 @@ export default function ModulosMobile() {
                     )}
                   </span>
                 </span>
-                <span className="mp-m-mod-label" style={index === activeIndex ? { color: item.color } : undefined}>{item.dock}</span>
+                <span className="mp-m-mod-label">{item.dock}</span>
               </button>
             ))}
           </div>
