@@ -2050,6 +2050,7 @@ a {
   .mp-wide-footer-line img { width: 11.4844px; height: 13.125px; }
   .mp-wide-footer-phone img { width: 15px; height: 15px; }
   .mp-wide-footer-mail img { width: 13.125px; height: 13.125px; }
+  .mp-wide-footer-web img { width: 15px; height: 15px; }
   .mp-wide-footer-social {
     display: flex;
     flex-direction: column;

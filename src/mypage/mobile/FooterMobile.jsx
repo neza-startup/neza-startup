@@ -4,6 +4,7 @@ const star = '/mypage/01-nav/icon-star-neza.svg'
 const link = '/mypage/01-nav/icon-link-outline.svg'
 const phone = '/mypage/17-footer/icon-phone-outline.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
+const globe = '/mypage/17-footer/icon-globe-outline.svg'
 const instagram = '/mypage/17-footer/fa-instagram-gray.svg'
 const facebook = '/mypage/17-footer/fa-facebook-gray.svg'
 const whatsapp = '/mypage/17-footer/fa-whatsapp-social-gray.svg'
@@ -78,6 +79,12 @@ export default function FooterMobile() {
               <img alt="" src={mail} width="13.125" height="13.125" />
             </span>
             <span>contact@nezastartup.com</span>
+          </a>
+          <a className="mp-m-footer-line mp-m-footer-web" href="https://www.nezastartup.com" target="_blank" rel="noopener noreferrer">
+            <span className="mp-m-footer-icon">
+              <img alt="" src={globe} width="15" height="15" />
+            </span>
+            <span>www.nezastartup.com</span>
           </a>
         </div>
       </div>
