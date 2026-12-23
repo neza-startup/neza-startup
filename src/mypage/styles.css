@@ -1158,7 +1158,7 @@ a {
     align-items: center;
     justify-content: center;
   }
-  .mp-como-tabs button:not(.is-on) .mp-como-num { color: #52525b; }
+  .mp-como-tabs button:not(.is-on) .mp-como-num { color: #a1a1aa; }
   .mp-como-label {
     font-size: 12px;
     line-height: 16px;
@@ -1499,7 +1499,7 @@ a {
   }
   .mp-m-mod-item:not(.is-on) .mp-m-mod-badge img {
     filter: brightness(0) saturate(100%);
-    opacity: 0.45;
+    opacity: 0.2;
   }
   .mp-m-mod-label {
     font-size: 12px;
