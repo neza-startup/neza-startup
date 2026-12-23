@@ -10,8 +10,8 @@ const whatsapp = '/mypage/17-footer/fa-whatsapp-social-gray.svg'
 
 const SOCIAL_LINKS = [
   ['https://www.instagram.com/neza.startup', instagram, '@neza.startup', 'instagram', 14.875, 17],
-  ['https://www.facebook.com/neza.startup', facebook, 'Neza Startup', 'facebook', 17, 17],
-  ['https://wa.me/527774447232', whatsapp, 'WhatsApp', 'whatsapp', 14.875, 17],
+  ['https://www.facebook.com/neza.startup', facebook, '/neza.startup', 'facebook', 17, 17],
+  ['https://wa.me/527774447232', whatsapp, '+52 777 444 7232', 'whatsapp', 14.875, 17],
 ]
 
 function goTop(event) {
