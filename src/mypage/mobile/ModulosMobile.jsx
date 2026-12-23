@@ -17,8 +17,6 @@ const imgFaMagnifyingGlass = '/mypage/05-modulos/fa-magnifying-glass--19e175d8.s
 const imgChevronAbajo = '/mypage/05-modulos/chevron-abajo--af80f16f.svg'
 const imgQuitar = '/mypage/05-modulos/quitar--d8e9cb67.svg'
 const imgSwitchOn = '/mypage/05-modulos/switch-on--7b1afac6.svg'
-const imgAnilloExterior = '/mypage/05-modulos/anillo-exterior--ff3acf7c.svg'
-const imgAnilloMedio = '/mypage/05-modulos/anillo-medio--3219e19c.svg'
 const imgFaLocationDot = '/mypage/05-modulos/fa-location-dot--3e51fcb1.svg'
 const imgFaArrowRight = '/mypage/05-modulos/fa-arrow-right--bf80c850.svg'
 const imgFaStar = '/mypage/05-modulos/fa-star--80c07746.svg'
@@ -62,7 +60,6 @@ function MiniCatalog() {
   return (
     <div className="mp-m-mod-row">
       <ProductCard name="Producto uno" price="$299" />
-      <ProductCard name="Producto dos" price="$449" />
     </div>
   )
 }
@@ -115,7 +112,6 @@ function MiniMenu() {
     <div className="mp-m-mod-menu">
       <MenuItem name="Café de olla" note="Taza chica" price="$45" />
       <MenuItem name="Capuchino" note="Con leche" price="$60" />
-      <MenuItem name="Pan dulce" note="Pieza" price="$25" />
     </div>
   )
 }
@@ -150,8 +146,6 @@ function MiniLocation() {
   return (
     <div className="mp-m-mod-stack">
       <div className="mp-m-mod-pin">
-        <img alt="" className="mp-m-mod-ring-out" src={imgAnilloExterior} />
-        <img alt="" className="mp-m-mod-ring-mid" src={imgAnilloMedio} />
         <div className="mp-m-mod-pin-dot">
           <span className="mp-m-mod-ico mp-m-mod-ico-pin"><img alt="" src={imgFaLocationDot} /></span>
         </div>
@@ -166,7 +160,7 @@ function MiniLocation() {
 }
 
 function MiniAgenda() {
-  const days = [['Lun', '14'], ['Mar', '15', true], ['Mié', '16'], ['Jue', '17'], ['Vie', '18']]
+  const days = [['Lun', '14'], ['Mar', '15', true], ['Mié', '16']]
   return (
     <div className="mp-m-mod-stack">
       <p className="mp-m-mod-agenda-label">Diciembre</p>
@@ -181,7 +175,6 @@ function MiniAgenda() {
       <div className="mp-m-mod-hours">
         <span>10:00</span>
         <span className="is-on">11:30</span>
-        <span>13:00</span>
       </div>
     </div>
   )

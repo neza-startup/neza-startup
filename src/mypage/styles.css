@@ -1666,7 +1666,7 @@ a {
     display: block;
   }
 
-  .mp-m-mod-row { display: flex; gap: 10px; }
+  .mp-m-mod-row { display: flex; gap: 10px; justify-content: center; }
   .mp-m-mod-card {
     width: 110px;
     background: #fff;
@@ -1821,9 +1821,6 @@ a {
   .mp-m-mod-switch { width: 28px; height: 16px; position: relative; display: block; }
   .mp-m-mod-switch img { position: absolute; inset: 0; width: 100%; height: 100%; }
   .mp-m-mod-pin { position: relative; width: 72px; height: 72px; }
-  .mp-m-mod-ring-out, .mp-m-mod-ring-mid { position: absolute; display: block; }
-  .mp-m-mod-ring-out { inset: 0; width: 72px; height: 72px; }
-  .mp-m-mod-ring-mid { left: 10px; top: 10px; width: 52px; height: 52px; }
   .mp-m-mod-pin-dot {
     position: absolute;
     left: 19px;

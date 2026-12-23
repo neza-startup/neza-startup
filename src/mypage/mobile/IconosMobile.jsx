@@ -9,15 +9,15 @@ const sliders = '/mypage/14-modulos-iconos/fa-sliders-tint.svg'
 const wa = '/mypage/14-modulos-iconos/fa-whatsapp-tint.svg'
 
 const ITEMS = [
-  ['#dae4f6', bag, 'Catálogo de productos'],
-  ['#e8dffd', calendar, 'Agenda de citas'],
-  ['#f3e0d3', utensils, 'Menú digital'],
-  ['#f9dce9', link, 'Links y redes'],
-  ['#cee9e7', pin, 'Ubicación y horarios'],
-  ['#f3e0d3', star, 'Reseñas en Google'],
-  ['#f9dce9', tag, 'Promociones y cupones'],
-  ['#dae4f6', sliders, 'Búsqueda y filtros'],
-  ['#ccebd7', wa, 'Botón de WhatsApp'],
+  [bag, 'Catálogo de productos'],
+  [calendar, 'Agenda de citas'],
+  [utensils, 'Menú digital'],
+  [link, 'Links y redes'],
+  [pin, 'Ubicación y horarios'],
+  [star, 'Reseñas en Google'],
+  [tag, 'Promociones y cupones'],
+  [sliders, 'Búsqueda y filtros'],
+  [wa, 'Botón de WhatsApp'],
 ]
 
 export default function IconosMobile() {
@@ -28,9 +28,9 @@ export default function IconosMobile() {
         <p>Los módulos que sí te sirven, hechos a tu medida.</p>
       </header>
       <ul className="mp-m-icon-grid">
-        {ITEMS.map(([color, src, label]) => (
+        {ITEMS.map(([src, label]) => (
           <li key={label}>
-            <span style={{ background: color }}><img alt="" src={src} /></span>
+            <span><img alt="" src={src} /></span>
             {label}
           </li>
         ))}
