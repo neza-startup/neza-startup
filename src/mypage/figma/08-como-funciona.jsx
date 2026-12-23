@@ -9,10 +9,10 @@ const imgFaFacebook = '/mypage/08-como-funciona/fa-facebook--5575a766.svg';
 const imgFaWhatsapp = '/mypage/08-como-funciona/fa-whatsapp--851f16f3.svg';
 
 const MOBILE_STEPS = [
-  { n: '1', label: '1. Idea', color: '#16a34a', fill: 'rgba(22, 163, 74, 0.10)', title: 'Nos cuentas de tu negocio', body: 'Platicamos por WhatsApp sobre lo que vendes, redes y lo que quieres lograr.' },
-  { n: '2', label: '2. Diseño', color: '#c2621f', fill: 'rgba(194, 98, 31, 0.10)', title: 'Diseñamos tu página', body: 'Armamos tu página personalizada con tus colores, tu logo y tus módulos.' },
-  { n: '3', label: '3. Revisión', color: '#3b82f6', fill: 'rgba(59, 130, 246, 0.10)', title: 'La revisamos juntos', body: 'Ves cómo va quedando y hacemos los ajustes que sean necesarios.' },
-  { n: '4', label: '4. Publicar', color: '#8b5cf6', fill: 'rgba(139, 92, 246, 0.10)', title: 'La publicas y la compartes', body: 'Pones tu link en tu bio, en WhatsApp o donde tus clientes te encuentren.' },
+  { n: '1', label: '1. Idea', color: '#16a34a', fill: '#e8f6ed', title: 'Nos cuentas de tu negocio', body: 'Platicamos por WhatsApp sobre lo que vendes, redes y lo que quieres lograr.' },
+  { n: '2', label: '2. Diseño', color: '#c2621f', fill: '#f9efe9', title: 'Diseñamos tu página', body: 'Armamos tu página personalizada con tus colores, tu logo y tus módulos.' },
+  { n: '3', label: '3. Revisión', color: '#3b82f6', fill: '#ebf3fe', title: 'La revisamos juntos', body: 'Ves cómo va quedando y hacemos los ajustes que sean necesarios.' },
+  { n: '4', label: '4. Publicar', color: '#8b5cf6', fill: '#f3effe', title: 'La publicas y la compartes', body: 'Pones tu link en tu bio, en WhatsApp o donde tus clientes te encuentren.' },
 ];
 
 function MobileArt({ step }) {
