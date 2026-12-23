@@ -21,7 +21,7 @@ function MobileArt({ step }) {
       <div className="mp-como-art" style={{ background: '#f4f4f6' }}>
         <div className="mp-como-bubble">
           <img alt="" src={imgWhatsappFilled} />
-          <span>Cortes y barba</span>
+          <span>Soy una Barbería</span>
         </div>
       </div>
     );
@@ -115,7 +115,7 @@ export default function ComoFunciona() {
                 <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWhatsappFilled} />
               </div>
               <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[14px] text-white whitespace-nowrap" data-node-id="693:271">
-                Cortes y barba
+                Soy una Barbería
               </p>
             </div>
           </div>
