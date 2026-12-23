@@ -298,7 +298,7 @@ export default function ModulosD10Escalonada() {
           </div>
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11899" data-name="Módulo · Ubicación y horarios">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11900" data-name="Ilustración · Ubicación y horarios">
-              <div className="absolute content-stretch flex flex-col gap-[10px] items-center left-[115.33px] top-[10.5px]" data-node-id="821:11901" data-name="Mini ubicación (ejemplo)">
+              <div className="absolute inset-x-0 top-[10.5px] content-stretch flex flex-col gap-[10px] items-center" data-node-id="821:11901" data-name="Mini ubicación (ejemplo)">
                 <div className="relative shrink-0 size-[72px]" data-node-id="821:11902" data-name="Pin">
                   <div className="absolute bg-[#0d9488] content-stretch drop-shadow-[0px_3px_4px_#14120f2e] flex items-center justify-center left-[15.5px] rounded-[99px] size-[41px] top-[15.5px]" data-node-id="821:11905" data-name="Pin círculo">
                     <div className="relative shrink-0 size-[19px]" data-node-id="821:11906" data-name="Icon · FA location-dot">
@@ -347,7 +347,7 @@ export default function ModulosD10Escalonada() {
         </div>
         <div className="absolute content-stretch flex flex-col gap-[24px] items-start left-[869.33px] top-[30px] w-[410.667px]" data-node-id="821:11926" data-name="Columna 3">
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11927" data-name="Módulo · Agenda de citas">
-            <div className="bg-[#f8f8f9] h-[218px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11928" data-name="Ilustración · Agenda de citas">
+            <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11928" data-name="Ilustración · Agenda de citas">
               <div className="absolute inset-0 content-stretch flex flex-col gap-[12px] items-center justify-center" data-node-id="821:11929" data-name="Mini agenda (ejemplo)">
                 <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#52525b] text-[11px] whitespace-nowrap" data-node-id="821:11930">
                   Diciembre
@@ -413,7 +413,7 @@ export default function ModulosD10Escalonada() {
             </p>
           </div>
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11964" data-name="Módulo · Reseñas en Google">
-            <div className="bg-[#f8f8f9] h-[116px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11965" data-name="Ilustración · Reseñas en Google">
+            <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11965" data-name="Ilustración · Reseñas en Google">
               <div className="-translate-x-1/2 -translate-y-1/2 absolute bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[12px] items-center left-[calc(50%+0.33px)] px-[16px] py-[10px] rounded-[14px] top-1/2" data-node-id="821:11966" data-name="Calificación (ejemplo)">
                 <p className="[word-break:break-word] font-bold leading-[normal] not-italic relative shrink-0 text-[#14110f] text-[30px] tracking-[-0.6px] whitespace-nowrap" data-node-id="821:11967">
                   4.5
@@ -517,7 +517,7 @@ export default function ModulosD10Escalonada() {
               </p>
             </div>
             <div className="h-[6px] relative shrink-0 w-px" data-node-id="821:12021" data-name="Espacio 6" />
-            <p className="[word-break:break-word] font-normal leading-[normal] min-w-full not-italic relative shrink-0 text-[#52525b] text-[15px] w-[min-content]" data-node-id="821:12022">
+            <p className="[word-break:break-word] font-normal leading-[normal] min-w-full not-italic relative shrink-0 text-[#52525b] text-[15px] w-[min-content] whitespace-nowrap" data-node-id="821:12022">
               Instagram, Facebook, TikTok y más en botones claros.
             </p>
           </div>
