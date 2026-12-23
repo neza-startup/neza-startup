@@ -274,6 +274,18 @@ a {
   height: 100%;
 }
 
+@media (min-width: 1080px) {
+  .mp-mosaico .mosaico-tile > [data-name^="Tile ·"] {
+    background: #f4f4f6 !important;
+    border-width: 0 !important;
+    padding: 1px;
+    box-sizing: border-box;
+  }
+  .mp-mosaico .mosaico-tile > [data-name^="Tile ·"] > * {
+    translate: 1px 1px;
+  }
+}
+
 .mp-hero {
   position: relative;
   width: 1440px;
