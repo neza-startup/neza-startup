@@ -470,7 +470,7 @@
     justify-content: center;
     box-sizing: border-box;
   }
-  .mp-m-chips button.is-on span { box-shadow: 0 0 0 2px #111; }
+  .mp-m-chips button.is-on span { box-shadow: none; }
   .mp-m-chips img,
   .mp-m-chips svg { width: 21.333px; height: 21.333px; display: block; object-fit: contain; }
   .mp-m-chips button:not(.is-on) img,

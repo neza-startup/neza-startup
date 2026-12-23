@@ -27,6 +27,7 @@ const BUSINESSES = [
     bg: '#f1f6fe',
     border: '#3b82f638',
     chipBg: '#3b82f624',
+    chipColor: '#3b82f6',
     icon: 'scissors',
     Tile: Barberia,
     box: { w: 422.5, h: 617.5, x: 93.1, y: 199.91, s: 194.714 / 235.047 },
@@ -39,6 +40,7 @@ const BUSINESSES = [
     bg: '#f7f4fe',
     border: '#8b5cf638',
     chipBg: '#8b5cf624',
+    chipColor: '#8b5cf6',
     icon: '/mypage/12-mosaico/fa-clock--2afda60a.svg',
     Tile: Relojeria,
     box: { w: 292.5, h: 300.6, x: 136.47, y: 106.49, s: 194.714 / 133.325 },
@@ -51,6 +53,7 @@ const BUSINESSES = [
     bg: '#fbf4ef',
     border: '#c2621f38',
     chipBg: '#c2621f24',
+    chipColor: '#c2621f',
     icon: '/mypage/12-mosaico/fa-mug-saucer--0fca55ec.svg',
     Tile: Cafe,
     box: { w: 292.5, h: 300.6, x: 136.47, y: 106.49, s: 194.714 / 133.325 },
@@ -63,6 +66,7 @@ const BUSINESSES = [
     bg: '#fcf0f5',
     border: '#db277738',
     chipBg: '#db277724',
+    chipColor: '#db2777',
     icon: '/mypage/12-mosaico/fa-shirt--0650deac.svg',
     Tile: Boutique,
     box: { w: 292.5, h: 300.6, x: 136.47, y: 106.49, s: 194.714 / 133.325 },
@@ -75,6 +79,7 @@ const BUSINESSES = [
     bg: '#eef8f7',
     border: '#0d948838',
     chipBg: '#0d948824',
+    chipColor: '#0d9488',
     icon: '/mypage/12-mosaico/fa-stethoscope--cec28e94.svg',
     Tile: Consultorio,
     box: { w: 292.5, h: 300.6, x: 136.47, y: 106.49, s: 194.714 / 133.325 },
@@ -124,7 +129,10 @@ export default function MosaicoMobile() {
                 className={item.id === id ? 'is-on' : ''}
                 onClick={() => setId(item.id)}
               >
-                <span style={{ background: item.id === id ? item.chipBg : '#f4f4f5' }}><BizIcon icon={item.icon} /></span>
+                <span style={{
+                  background: item.id === id ? item.chipBg : '#f4f4f5',
+                  border: item.id === id ? `1.5px solid ${item.chipColor}` : undefined,
+                }}><BizIcon icon={item.icon} /></span>
                 {item.chip}
               </button>
             ))}
