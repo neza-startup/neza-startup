@@ -1820,11 +1820,12 @@ a {
   .mp-m-mod-ico-x { width: 5px; height: 5px; }
   .mp-m-mod-switch { width: 28px; height: 16px; position: relative; display: block; }
   .mp-m-mod-switch img { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .mp-m-mod-pin { position: relative; width: 72px; height: 72px; }
+  .mp-m-mod-location { gap: 5.6px; }
+  .mp-m-mod-pin { position: relative; width: 41px; height: 41px; }
   .mp-m-mod-pin-dot {
     position: absolute;
-    left: 15.5px;
-    top: 15.5px;
+    left: 0;
+    top: 0;
     width: 41px;
     height: 41px;
     border-radius: 99px;

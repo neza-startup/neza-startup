@@ -33,7 +33,7 @@ export default function ModulosD10Escalonada() {
           Cada módulo, personalizado para tu negocio.
         </p>
       </div>
-      <div className="h-[910px] relative shrink-0 w-full" data-node-id="821:11764" data-name="Módulos · masonry boxy">
+      <div className="h-[940px] relative shrink-0 w-full" data-node-id="821:11764" data-name="Módulos · masonry boxy">
         <div className="absolute content-stretch flex flex-col gap-[24px] items-start left-0 top-[-20px] w-[410.667px]" data-node-id="821:11765" data-name="Columna 1">
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11766" data-name="Módulo · Catálogo de productos">
             <div className="bg-[#f8f8f9] h-[140px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11767" data-name="Ilustración · Catálogo de productos">
@@ -120,7 +120,7 @@ export default function ModulosD10Escalonada() {
               Te escriben con el mensaje ya listo.
             </p>
           </div>
-          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11818" data-name="Módulo · Promociones y cupones">
+          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[15px]" data-node-id="821:11818" data-name="Módulo · Promociones y cupones">
             <div className="bg-[#f8f8f9] h-[155px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11819" data-name="Ilustración · Promociones y cupones">
               <div className="absolute bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center left-[87.83px] overflow-clip rounded-[12px] top-[51px]" data-node-id="821:11820" data-name="Cupón (ejemplo)">
                 <div className="[word-break:break-word] bg-[#fbe9f1] content-stretch flex flex-col items-center justify-center leading-[normal] not-italic px-[14px] py-[8px] relative shrink-0 whitespace-nowrap" data-node-id="821:11821" data-name="Cupón izquierda">
@@ -296,11 +296,11 @@ export default function ModulosD10Escalonada() {
               Tus clientes encuentran lo que buscan en segundos.
             </p>
           </div>
-          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11899" data-name="Módulo · Ubicación y horarios">
+          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[30px]" data-node-id="821:11899" data-name="Módulo · Ubicación y horarios">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11900" data-name="Ilustración · Ubicación y horarios">
-              <div className="absolute inset-x-0 top-[10.5px] content-stretch flex flex-col gap-[10px] items-center" data-node-id="821:11901" data-name="Mini ubicación (ejemplo)">
-                <div className="relative shrink-0 size-[72px]" data-node-id="821:11902" data-name="Pin">
-                  <div className="absolute bg-[#0d9488] content-stretch drop-shadow-[0px_3px_4px_#14120f2e] flex items-center justify-center left-[15.5px] rounded-[99px] size-[41px] top-[15.5px]" data-node-id="821:11905" data-name="Pin círculo">
+              <div className="absolute inset-0 content-stretch flex flex-col gap-[7px] items-center justify-center" data-node-id="821:11901" data-name="Mini ubicación (ejemplo)">
+                <div className="relative shrink-0 size-[41px]" data-node-id="821:11902" data-name="Pin">
+                  <div className="absolute bg-[#0d9488] content-stretch drop-shadow-[0px_3px_4px_#14120f2e] flex items-center justify-center left-0 rounded-[99px] size-[41px] top-0" data-node-id="821:11905" data-name="Pin círculo">
                     <div className="relative shrink-0 size-[19px]" data-node-id="821:11906" data-name="Icon · FA location-dot">
                       <div className="absolute h-[19px] left-[2.4px] top-0 w-[14.2px]" data-node-id="821:11907" data-name="FA · location-dot">
                         <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaLocationDot} />
@@ -470,7 +470,7 @@ export default function ModulosD10Escalonada() {
               Invita a tus clientes a dejarte reseñas en Google.
             </p>
           </div>
-          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11995" data-name="Módulo · Links y redes">
+          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[30px]" data-node-id="821:11995" data-name="Módulo · Links y redes">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11996" data-name="Ilustración · Links y redes">
               <div className="absolute content-stretch flex gap-[10px] items-center left-[97.33px] top-[63.5px]" data-node-id="821:11997" data-name="Mini redes (ejemplo)">
                 <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center justify-center relative rounded-[99px] shrink-0 size-[40px]" data-node-id="821:11998" data-name="Círculo · instagram">

@@ -106,7 +106,7 @@ export default function App() {
           <Section id="inicio" height={1595}><Hero /><HeroMobile /></Section>
           <Section height={76}><Marquee /></Section>
           <Section height={683}><Problema /></Section>
-          <Section id="que-incluye" height={1287}><Modulos /><ModulosMobile /></Section>
+          <Section id="que-incluye" height={1317}><Modulos /><ModulosMobile /></Section>
           <Section id="ejemplos" height={1231}><Carrusel /></Section>
           <Section id="personalizacion" height={799.5}><Personalizada /></Section>
           <Section id="como-funciona" height={1309}><ComoFunciona /></Section>

@@ -144,7 +144,7 @@ function MiniFilters() {
 
 function MiniLocation() {
   return (
-    <div className="mp-m-mod-stack">
+    <div className="mp-m-mod-stack mp-m-mod-location">
       <div className="mp-m-mod-pin">
         <div className="mp-m-mod-pin-dot">
           <span className="mp-m-mod-ico mp-m-mod-ico-pin"><img alt="" src={imgFaLocationDot} /></span>
