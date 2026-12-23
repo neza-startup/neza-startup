@@ -1,12 +1,12 @@
-const imgFaBagShopping = '/mypage/14-modulos-iconos/fa-bag-shopping--fd8b7a2b.svg';
-const imgFaCalendar = '/mypage/14-modulos-iconos/fa-calendar--10641d08.svg';
-const imgFaUtensils = '/mypage/14-modulos-iconos/fa-utensils--af592674.svg';
-const imgFaLink = '/mypage/14-modulos-iconos/fa-link--59b057a9.svg';
-const imgFaLocationDot = '/mypage/14-modulos-iconos/fa-location-dot--edef77e9.svg';
-const imgFaStar = '/mypage/14-modulos-iconos/fa-star--86e11708.svg';
-const imgFaTag = '/mypage/14-modulos-iconos/fa-tag--a8130295.svg';
-const imgFaSliders = '/mypage/14-modulos-iconos/fa-sliders--d2a3feb4.svg';
-const imgFaWhatsapp = '/mypage/14-modulos-iconos/fa-whatsapp--c88481c1.svg';
+const imgFaBagShopping = '/mypage/14-modulos-iconos/fa-bag-shopping-tint.svg';
+const imgFaCalendar = '/mypage/14-modulos-iconos/fa-calendar-tint.svg';
+const imgFaUtensils = '/mypage/14-modulos-iconos/fa-utensils-tint.svg';
+const imgFaLink = '/mypage/14-modulos-iconos/fa-link-tint.svg';
+const imgFaLocationDot = '/mypage/14-modulos-iconos/fa-location-dot-tint.svg';
+const imgFaStar = '/mypage/14-modulos-iconos/fa-star-tint.svg';
+const imgFaTag = '/mypage/14-modulos-iconos/fa-tag-tint.svg';
+const imgFaSliders = '/mypage/14-modulos-iconos/fa-sliders-tint.svg';
+const imgFaWhatsapp = '/mypage/14-modulos-iconos/fa-whatsapp-tint.svg';
 
 export default function ModulosIconos() {
   return (
@@ -22,7 +22,7 @@ export default function ModulosIconos() {
       <div className="content-stretch flex flex-col gap-[52px] items-center relative shrink-0 w-full" data-node-id="823:259" data-name="Módulos · íconos">
         <div className="content-stretch flex gap-[24px] items-start justify-center relative shrink-0" data-node-id="823:260" data-name="Fila 1">
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:261" data-name="Módulo · Catálogo de productos">
-            <div className="bg-[#3b82f6] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:262" data-name="Badge · Catálogo de productos">
+            <div className="bg-[#dae4f6] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:262" data-name="Badge · Catálogo de productos">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:263" data-name="Icon · FA bag-shopping">
                 <div className="absolute h-[49px] left-[3.06px] top-0 w-[42.875px]" data-node-id="823:264" data-name="FA · bag-shopping">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaBagShopping} />
@@ -34,7 +34,7 @@ export default function ModulosIconos() {
             </p>
           </div>
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:267" data-name="Módulo · Agenda de citas">
-            <div className="bg-[#8b5cf6] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:268" data-name="Badge · Agenda de citas">
+            <div className="bg-[#e8dffd] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:268" data-name="Badge · Agenda de citas">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:269" data-name="Icon · FA calendar">
                 <div className="absolute h-[49px] left-[3.06px] top-0 w-[42.875px]" data-node-id="823:270" data-name="FA · calendar">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCalendar} />
@@ -46,7 +46,7 @@ export default function ModulosIconos() {
             </p>
           </div>
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:273" data-name="Módulo · Menú digital">
-            <div className="bg-[#c2621f] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:274" data-name="Badge · Menú digital">
+            <div className="bg-[#f3e0d3] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:274" data-name="Badge · Menú digital">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:275" data-name="Icon · FA utensils">
                 <div className="absolute left-0 size-[49px] top-0" data-node-id="823:276" data-name="FA · utensils">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaUtensils} />
@@ -58,7 +58,7 @@ export default function ModulosIconos() {
             </p>
           </div>
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:279" data-name="Módulo · Links y redes">
-            <div className="bg-[#db2777] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:280" data-name="Badge · Links y redes">
+            <div className="bg-[#f9dce9] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:280" data-name="Badge · Links y redes">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:281" data-name="Icon · FA link">
                 <div className="absolute h-[43.556px] left-0 top-[2.72px] w-[49px]" data-node-id="823:282" data-name="FA · link">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaLink} />
@@ -70,7 +70,7 @@ export default function ModulosIconos() {
             </p>
           </div>
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:285" data-name="Módulo · Ubicación y horarios">
-            <div className="bg-[#0d9488] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:286" data-name="Badge · Ubicación y horarios">
+            <div className="bg-[#cee9e7] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:286" data-name="Badge · Ubicación y horarios">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:287" data-name="Icon · FA location-dot">
                 <div className="absolute h-[49px] left-[6.13px] top-0 w-[36.75px]" data-node-id="823:288" data-name="FA · location-dot">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaLocationDot} />
@@ -84,7 +84,7 @@ export default function ModulosIconos() {
         </div>
         <div className="content-stretch flex gap-[24px] items-start justify-center relative shrink-0" data-node-id="823:291" data-name="Fila 2">
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:292" data-name="Módulo · Reseñas en Google">
-            <div className="bg-[#c2621f] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:293" data-name="Badge · Reseñas en Google">
+            <div className="bg-[#f3e0d3] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:293" data-name="Badge · Reseñas en Google">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:294" data-name="Icon · FA star">
                 <div className="absolute h-[43.556px] left-0 top-[2.72px] w-[49px]" data-node-id="823:295" data-name="FA · star">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaStar} />
@@ -96,7 +96,7 @@ export default function ModulosIconos() {
             </p>
           </div>
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:298" data-name="Módulo · Promociones y cupones">
-            <div className="bg-[#db2777] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:299" data-name="Badge · Promociones y cupones">
+            <div className="bg-[#f9dce9] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:299" data-name="Badge · Promociones y cupones">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:300" data-name="Icon · FA tag">
                 <div className="absolute left-0 size-[49px] top-0" data-node-id="823:301" data-name="FA · tag">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaTag} />
@@ -108,7 +108,7 @@ export default function ModulosIconos() {
             </p>
           </div>
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:304" data-name="Módulo · Búsqueda y filtros">
-            <div className="bg-[#3b82f6] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:305" data-name="Badge · Búsqueda y filtros">
+            <div className="bg-[#dae4f6] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:305" data-name="Badge · Búsqueda y filtros">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:306" data-name="Icon · FA sliders">
                 <div className="absolute left-0 size-[49px] top-0" data-node-id="823:307" data-name="FA · sliders">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaSliders} />
@@ -120,7 +120,7 @@ export default function ModulosIconos() {
             </p>
           </div>
           <div className="content-stretch flex flex-col gap-[18px] items-center relative shrink-0 w-[224px]" data-node-id="823:310" data-name="Módulo · Botón de WhatsApp">
-            <div className="bg-[#16a34a] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:311" data-name="Badge · Botón de WhatsApp">
+            <div className="bg-[#ccebd7] content-stretch flex items-center justify-center relative rounded-[34px] shrink-0 size-[112px]" data-node-id="823:311" data-name="Badge · Botón de WhatsApp">
               <div className="relative shrink-0 size-[49px]" data-node-id="823:312" data-name="Icon · FA whatsapp">
                 <div className="absolute h-[49px] left-[3.06px] top-0 w-[42.875px]" data-node-id="823:313" data-name="FA · whatsapp">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaWhatsapp} />
