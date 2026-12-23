@@ -346,7 +346,7 @@ export default function ModulosD10Escalonada() {
           </div>
         </div>
         <div className="absolute content-stretch flex flex-col gap-[24px] items-start left-[869.33px] top-[30px] w-[410.667px]" data-node-id="821:11926" data-name="Columna 3">
-          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11927" data-name="Módulo · Agenda de citas">
+          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[30px]" data-node-id="821:11927" data-name="Módulo · Agenda de citas">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11928" data-name="Ilustración · Agenda de citas">
               <div className="absolute inset-0 content-stretch flex flex-col gap-[12px] items-center justify-center" data-node-id="821:11929" data-name="Mini agenda (ejemplo)">
                 <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#52525b] text-[11px] whitespace-nowrap" data-node-id="821:11930">
@@ -470,7 +470,7 @@ export default function ModulosD10Escalonada() {
               Invita a tus clientes a dejarte reseñas en Google.
             </p>
           </div>
-          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[30px]" data-node-id="821:11995" data-name="Módulo · Links y redes">
+          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11995" data-name="Módulo · Links y redes">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11996" data-name="Ilustración · Links y redes">
               <div className="absolute content-stretch flex gap-[10px] items-center left-[97.33px] top-[63.5px]" data-node-id="821:11997" data-name="Mini redes (ejemplo)">
                 <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center justify-center relative rounded-[99px] shrink-0 size-[40px]" data-node-id="821:11998" data-name="Círculo · instagram">
