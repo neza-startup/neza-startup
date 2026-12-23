@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { NAV_LINKS } from '../navLinks.js'
+import { NAV_LINKS, NAV_MORE_LINKS, NAV_PRIMARY_LINKS } from '../navLinks.js'
 
 const imgIconLink = '/mypage/01-nav/icon-link--8c96f808.svg';
 const imgFaWhatsapp = '/mypage/01-nav/fa-whatsapp--171d38d5.svg';
@@ -10,7 +10,9 @@ const imgWhatsappGreen = '/mypage/01-nav/fa-whatsapp-green.svg';
 
 export default function Nav() {
   const [open, setOpen] = useState(false)
+  const [moreOpen, setMoreOpen] = useState(false)
   const rootRef = useRef(null)
+  const moreRef = useRef(null)
 
   useEffect(() => {
     if (!open) return undefined
@@ -41,9 +43,39 @@ export default function Nav() {
     }
   }, [open])
 
+  useEffect(() => {
+    if (!moreOpen) return undefined
+
+    function close() {
+      setMoreOpen(false)
+    }
+
+    function onKey(event) {
+      if (event.key === 'Escape') close()
+    }
+
+    function onPointer(event) {
+      if (!moreRef.current?.contains(event.target)) close()
+    }
+
+    function onResize() {
+      if (window.innerWidth < 1080) close()
+    }
+
+    document.addEventListener('keydown', onKey)
+    document.addEventListener('pointerdown', onPointer)
+    window.addEventListener('resize', onResize)
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('pointerdown', onPointer)
+      window.removeEventListener('resize', onResize)
+    }
+  }, [moreOpen])
+
   function goTo(event, href) {
     event.preventDefault()
     setOpen(false)
+    setMoreOpen(false)
     const target = document.querySelector(href)
     if (!target) return
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -54,6 +86,7 @@ export default function Nav() {
   function goTop(event) {
     event.preventDefault()
     setOpen(false)
+    setMoreOpen(false)
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' })
     history.replaceState(null, '', window.location.pathname + window.location.search)
@@ -88,12 +121,36 @@ export default function Nav() {
             <span>myPage</span>
           </a>
         </div>
-        <div className="mp-nav-links -translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex font-medium gap-[6px] items-center leading-[normal] left-[calc(50%-18px)] not-italic text-[#5e5750] text-[11.5px] top-1/2 whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
-          {NAV_LINKS.map(([href, label]) => (
-            <a key={href} href={href} className="relative shrink-0">
+        <div className="mp-nav-links [word-break:break-word] content-stretch flex font-medium gap-[6px] items-center leading-[normal] not-italic text-[#5e5750] text-[11.5px] whitespace-nowrap" data-node-id="651:4397" data-name="Nav links">
+          {NAV_PRIMARY_LINKS.map(([href, label]) => (
+            <a key={href} href={href} className="relative shrink-0" onClick={(event) => goTo(event, href)}>
               {label}
             </a>
           ))}
+          <div className="mp-nav-more" ref={moreRef}>
+            <button
+              type="button"
+              className="mp-nav-more-btn"
+              aria-expanded={moreOpen}
+              aria-controls="mp-nav-more-menu"
+              aria-haspopup="true"
+              onClick={() => setMoreOpen((value) => !value)}
+            >
+              Más
+              <svg className="mp-nav-more-chevron" width="10" height="6" viewBox="0 0 10 6" aria-hidden="true">
+                <path d="M1 1.2 5 4.8 9 1.2" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+            <div
+              id="mp-nav-more-menu"
+              className={moreOpen ? 'mp-nav-more-menu is-open' : 'mp-nav-more-menu'}
+              hidden={!moreOpen}
+            >
+              {NAV_MORE_LINKS.map(([href, label]) => (
+                <a key={href} href={href} onClick={(event) => goTo(event, href)}>{label}</a>
+              ))}
+            </div>
+          </div>
         </div>
         <a href="https://wa.me/527774447232" target="_blank" rel="noreferrer" className="bg-[#111] content-stretch flex gap-[10px] items-center justify-center px-[18px] py-[11px] relative rounded-[999px] shrink-0" data-node-id="651:4403" data-name="Button · Quiero mi página">
           <div className="overflow-clip relative shrink-0 size-[16px]" data-node-id="651:4404" data-name="Icon · FA whatsapp">

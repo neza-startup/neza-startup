@@ -88,6 +88,84 @@ a {
   top: 0;
   z-index: 30;
   background: transparent;
+  overflow: visible;
+}
+
+@media (min-width: 1080px) {
+  .mp-nav > [data-name="Nav"] {
+    justify-content: center;
+  }
+  .mp-nav [data-name="Nav pill"] {
+    flex: 0 0 auto;
+    width: max-content;
+    max-width: 100%;
+    gap: 36px;
+  }
+  .mp-nav-links {
+    position: static;
+    transform: none;
+    left: auto;
+    top: auto;
+    gap: 16px;
+  }
+  .mp-nav-links > a {
+    text-decoration: none;
+    color: inherit;
+  }
+  .mp-nav-more {
+    position: relative;
+    flex: none;
+  }
+  .mp-nav-more-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+  .mp-nav-more-chevron {
+    display: block;
+    flex: none;
+  }
+  .mp-nav-more-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 14px);
+    right: 0;
+    z-index: 50;
+    min-width: 196px;
+    padding: 8px;
+    border: 1px solid #e4e4e7;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(24, 24, 27, 0.12);
+  }
+  .mp-nav-more-menu.is-open {
+    display: flex;
+    flex-direction: column;
+  }
+  .mp-nav-more-menu[hidden] {
+    display: none !important;
+  }
+  .mp-nav-more-menu a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 10px;
+    color: #5e5750;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .mp-nav-more-menu a:hover {
+    background: #f4f4f5;
+  }
 }
 
 .mp-nav-blur {
@@ -568,7 +646,8 @@ a {
     overflow: visible !important;
   }
   [data-name="Nav"] { padding: 14px 16px !important; position: relative; height: auto !important; }
-  [data-name="Nav links"] { display: none; }
+  [data-name="Nav links"],
+  .mp-nav-more { display: none; }
   [data-name="Logo · myPage"],
   [data-name="Button · Quiero mi página"] { display: none !important; }
   [data-name="Nav pill"] {
