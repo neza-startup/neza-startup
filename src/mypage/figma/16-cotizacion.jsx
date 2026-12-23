@@ -4,7 +4,7 @@ const imgFaCheck = '/mypage/09-comparacion/fa-check--083c4229.svg';
 
 export default function Cotizacion() {
   return (
-    <div className="bg-white content-stretch flex flex-col items-center px-[80px] py-[110px] relative size-full" data-node-id="738:253" data-name="Cotización">
+    <div className="bg-white content-stretch flex flex-col items-center px-[80px] py-[72px] relative size-full" data-node-id="738:253" data-name="Cotización">
       <div className="bg-[#111] content-stretch flex gap-[56px] items-center overflow-clip px-[72px] py-[64px] relative rounded-[56px] shadow-[0px_4px_16px_0px_#18181b0d,0px_18px_48px_-12px_#18181b17] shrink-0 w-full" data-node-id="738:254" data-name="CTA card">
         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[20px] items-start min-w-px relative" data-node-id="738:256" data-name="CTA text">
           <p className="[word-break:break-word] font-bold leading-[1.06] min-w-full not-italic relative shrink-0 text-[56px] text-white tracking-[-1.68px] w-[min-content]" data-node-id="738:262">

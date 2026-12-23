@@ -54,7 +54,7 @@ export default function PreguntasFrecuentes() {
   const [open, setOpen] = useState(0)
 
   return (
-    <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="725:253" data-name="Preguntas frecuentes">
+    <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[72px] relative size-full" data-node-id="725:253" data-name="Preguntas frecuentes">
       <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-center not-italic relative shrink-0 text-center w-[980px]" data-node-id="725:254" data-name="Section header">
         <p className=" font-bold leading-[1.08] min-w-full relative shrink-0 text-[#14110f] text-[60px] tracking-[-1.8px] w-[min-content]" data-node-id="725:257">
           Preguntas frecuentes

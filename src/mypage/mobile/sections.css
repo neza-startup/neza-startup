@@ -155,7 +155,7 @@
   }
   .mp-m-chip-cat { left: -12px; top: 114px; transform: rotate(4deg); }
   .mp-m-chip-star { left: -16px; top: 410px; transform: rotate(3deg); }
-  .mp-m-chip-tile { width: 27.285px; height: 27.285px; border-radius: 8.185px; display: flex; align-items: center; justify-content: center; }
+  .mp-m-chip-tile { width: 27.285px; height: 27.285px; border-radius: 999px; display: flex; align-items: center; justify-content: center; }
   .mp-m-chip-gold { background: #ad8e5e; }
   .mp-m-chip-amber { background: #f59e0b; }
   .mp-m-chip-glyph { width: 16.371px; height: 16.371px; object-fit: contain; flex-shrink: 0; }
@@ -175,8 +175,8 @@
   .mp-m-toast-cal, .mp-m-toast-wa { display: flex; align-items: center; justify-content: center; flex: none; }
   .mp-m-toast-cal { width: 25.68px; height: 25.68px; border-radius: 999px; background: #3b82f6; }
   .mp-m-toast-glyph { width: 15.408px; height: 15.408px; object-fit: contain; flex-shrink: 0; }
-  .mp-m-toast-wa { width: 15.408px; height: 15.408px; border-radius: 12.8px; background: #25d366; }
-  .mp-m-toast-wa-glyph { width: 12px; height: 12px; object-fit: contain; flex-shrink: 0; }
+  .mp-m-toast-wa { width: 25.68px; height: 25.68px; border-radius: 999px; background: #25d366; }
+  .mp-m-toast-wa-glyph { width: 13.48px; height: 15.408px; object-fit: contain; flex-shrink: 0; }
   .mp-m-ctas { display: flex; flex-direction: column; gap: 12px; width: 100%; }
   .mp-m-cta {
     display: flex;
@@ -382,15 +382,15 @@
     width: 350px;
     height: 511.54px;
     overflow: hidden;
-    border-style: solid;
-    border-width: 0.673px;
+    border: 0;
+    padding: 1px;
     border-radius: 18.846px;
     box-sizing: border-box;
   }
   .mp-m-biz-chip {
     position: absolute;
-    left: 23.56px;
-    top: 23.56px;
+    left: 24.56px;
+    top: 24.56px;
     width: 29.615px;
     height: 29.615px;
     border-radius: 14.808px;
@@ -402,8 +402,8 @@
   .mp-m-biz-chip svg { width: 13.462px; height: 13.462px; display: block; object-fit: contain; }
   .mp-m-biz h3 {
     position: absolute;
-    left: 23.56px;
-    top: 65.29px;
+    left: 24.56px;
+    top: 66.29px;
     width: 301.54px;
     margin: 0;
     font-size: 26.923px;
@@ -413,8 +413,8 @@
   }
   .mp-m-biz > p {
     position: absolute;
-    left: 23.56px;
-    top: 102.98px;
+    left: 24.56px;
+    top: 103.98px;
     width: 228.85px;
     margin: 0;
     font-size: 12.115px;
@@ -424,8 +424,8 @@
   }
   .mp-m-biz-phone {
     position: absolute;
-    left: 77.13px;
-    top: 165.61px;
+    left: 78.13px;
+    top: 166.61px;
     width: 194.714px;
     height: 403.467px;
     overflow: hidden;
@@ -470,9 +470,11 @@
     justify-content: center;
     box-sizing: border-box;
   }
-  .mp-m-chips button.is-on span { box-shadow: 0 0 0 2px #111; }
+  .mp-m-chips button.is-on span { box-shadow: none; }
   .mp-m-chips img,
   .mp-m-chips svg { width: 21.333px; height: 21.333px; display: block; object-fit: contain; }
+  .mp-m-chips button:not(.is-on) img,
+  .mp-m-chips button:not(.is-on) svg { filter: grayscale(1); opacity: 0.35; }
 
   .mp-m-icon-grid {
     width: min(350px, 100%);
@@ -502,6 +504,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    background: #fff;
+    border: 1px solid #e4e4e7;
+    box-sizing: border-box;
   }
   .mp-m-icon-grid img { width: 31.5px; height: 31.5px; object-fit: contain; }
   .mp-m-icon-note {
@@ -637,11 +642,38 @@
     overflow: visible;
   }
   .mp-m-footer-line img { width: 11.4844px; height: 13.125px; }
+  .mp-m-footer-phone img { width: 15px; height: 15px; }
   .mp-m-footer-mail img { width: 13.125px; height: 13.125px; }
+  .mp-m-footer-web img { width: 15px; height: 15px; }
+  .mp-m-footer-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  .mp-m-footer-social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex: none;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 1px solid #E4E4E7;
+    border-radius: 99px;
+    text-decoration: none;
+  }
+  .mp-m-footer-social-icon img {
+    display: block;
+    flex: none;
+    object-fit: contain;
+  }
   .mp-m-footer-rule {
     width: 100%;
     height: 1px;
-    margin-top: 24px;
+    margin-top: 20px;
     background: #E4E4E7;
   }
   .mp-m-footer .mp-m-footer-copy {
