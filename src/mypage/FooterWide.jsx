@@ -2,7 +2,7 @@ import { NAV_LINKS } from './navLinks.js'
 
 const star = '/mypage/01-nav/icon-star-neza.svg'
 const link = '/mypage/01-nav/icon-link-outline.svg'
-const wa = '/mypage/17-footer/fa-whatsapp-green.svg'
+const wa = '/mypage/17-footer/fa-whatsapp--cb10d445.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
 
 function goTop(event) {
