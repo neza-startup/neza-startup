@@ -24,7 +24,6 @@ const BUSINESSES = [
     chip: 'Barbería',
     title: 'Barbería',
     features: 'Agenda de citas, WhatsApp y Ubicación',
-    border: '#3b82f638',
     chipBg: '#3b82f624',
     chipColor: '#3b82f6',
     icon: 'scissors',
@@ -36,7 +35,6 @@ const BUSINESSES = [
     chip: 'Relojería',
     title: 'Relojería',
     features: 'Catálogo y Pedido por WhatsApp',
-    border: '#8b5cf638',
     chipBg: '#8b5cf624',
     chipColor: '#8b5cf6',
     icon: '/mypage/12-mosaico/fa-clock--2afda60a.svg',
@@ -48,7 +46,6 @@ const BUSINESSES = [
     chip: 'Café',
     title: 'Café / Restaurante',
     features: 'Menú digital, Horarios y Ubicación',
-    border: '#c2621f38',
     chipBg: '#c2621f24',
     chipColor: '#c2621f',
     icon: '/mypage/12-mosaico/fa-mug-saucer--0fca55ec.svg',
@@ -60,7 +57,6 @@ const BUSINESSES = [
     chip: 'Boutique',
     title: 'Tienda / Boutique',
     features: 'Productos, Promociones y Redes',
-    border: '#db277738',
     chipBg: '#db277724',
     chipColor: '#db2777',
     icon: '/mypage/12-mosaico/fa-shirt--0650deac.svg',
@@ -72,7 +68,6 @@ const BUSINESSES = [
     chip: 'Médico',
     title: 'Consultorio',
     features: 'Agenda en línea, WhatsApp y Ubicación',
-    border: '#0d948838',
     chipBg: '#0d948824',
     chipColor: '#0d9488',
     icon: '/mypage/12-mosaico/fa-stethoscope--cec28e94.svg',
@@ -94,7 +89,7 @@ export default function MosaicoMobile() {
       </header>
       <div className="mp-m-mosaic-fit">
         <div className="mp-m-mosaic-scale">
-          <article className="mp-m-biz" style={{ background: '#f4f4f6', borderColor: active.border }}>
+          <article className="mp-m-biz" style={{ background: '#f4f4f6' }}>
             <span className="mp-m-biz-chip" style={{ background: active.chipBg }}>
               <BizIcon icon={active.icon} />
             </span>

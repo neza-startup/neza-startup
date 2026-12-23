@@ -382,15 +382,15 @@
     width: 350px;
     height: 511.54px;
     overflow: hidden;
-    border-style: solid;
-    border-width: 0.673px;
+    border: 0;
+    padding: 1px;
     border-radius: 18.846px;
     box-sizing: border-box;
   }
   .mp-m-biz-chip {
     position: absolute;
-    left: 23.56px;
-    top: 23.56px;
+    left: 24.56px;
+    top: 24.56px;
     width: 29.615px;
     height: 29.615px;
     border-radius: 14.808px;
@@ -402,8 +402,8 @@
   .mp-m-biz-chip svg { width: 13.462px; height: 13.462px; display: block; object-fit: contain; }
   .mp-m-biz h3 {
     position: absolute;
-    left: 23.56px;
-    top: 65.29px;
+    left: 24.56px;
+    top: 66.29px;
     width: 301.54px;
     margin: 0;
     font-size: 26.923px;
@@ -413,8 +413,8 @@
   }
   .mp-m-biz > p {
     position: absolute;
-    left: 23.56px;
-    top: 102.98px;
+    left: 24.56px;
+    top: 103.98px;
     width: 228.85px;
     margin: 0;
     font-size: 12.115px;
@@ -424,8 +424,8 @@
   }
   .mp-m-biz-phone {
     position: absolute;
-    left: 77.13px;
-    top: 165.61px;
+    left: 78.13px;
+    top: 166.61px;
     width: 194.714px;
     height: 403.467px;
     overflow: hidden;
