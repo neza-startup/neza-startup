@@ -190,6 +190,42 @@ a {
   display: none;
 }
 
+@media (min-width: 1080px) {
+  .mp-nav-lockup {
+    display: flex;
+    align-items: center;
+    flex: none;
+  }
+  .mp-nav-neza,
+  .mp-nav-mypage {
+    display: inline-flex;
+    align-items: center;
+    color: #09090B;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 22px;
+    white-space: nowrap;
+  }
+  .mp-nav-neza { gap: 8px; }
+  .mp-nav-mypage { gap: 8px; }
+  .mp-nav-neza img,
+  .mp-nav-mypage img {
+    display: block;
+    flex: none;
+    object-fit: contain;
+  }
+  .mp-nav-neza img { width: 20px; height: 20px; }
+  .mp-nav-mypage img { width: 18px; height: 18px; }
+  .mp-nav-divider {
+    width: 1px;
+    height: 20px;
+    margin: 0 14px;
+    background: #D4D4D8;
+    flex: none;
+  }
+}
+
 .mp-wa-glyph {
   display: block;
   width: 28px;
@@ -648,7 +684,6 @@ a {
   [data-name="Nav"] { padding: 14px 16px !important; position: relative; height: auto !important; }
   [data-name="Nav links"],
   .mp-nav-more { display: none; }
-  [data-name="Logo · myPage"],
   [data-name="Button · Quiero mi página"] { display: none !important; }
   [data-name="Nav pill"] {
     border-radius: 999px;

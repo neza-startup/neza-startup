@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { NAV_LINKS, NAV_MORE_LINKS, NAV_PRIMARY_LINKS } from '../navLinks.js'
 
-const imgIconLink = '/mypage/01-nav/icon-link--8c96f808.svg';
 const imgFaWhatsapp = '/mypage/01-nav/fa-whatsapp--171d38d5.svg';
 const imgStarNeza = '/mypage/01-nav/icon-star-neza.svg';
 const imgLinkOutline = '/mypage/01-nav/icon-link-outline.svg';
@@ -95,22 +94,7 @@ export default function Nav() {
   return (
     <div ref={rootRef} className="content-stretch flex items-start pt-[24px] px-[80px] relative size-full" data-node-id="651:4387" data-name="Nav">
       <div className="bg-white border border-[#e4e4e7] border-solid content-stretch drop-shadow-[0px_18px_24px_#3b2a1a17] flex flex-[1_0_0] items-center justify-between min-w-px pl-[24px] pr-[12px] py-[12px] relative rounded-[999px]" data-node-id="651:4388" data-name="Nav pill">
-        <div className="content-stretch flex gap-[10px] items-center relative shrink-0" data-node-id="651:4389" data-name="Logo · myPage">
-          <div className="bg-[#111] content-stretch flex items-center justify-center relative rounded-[12px] shrink-0 size-[38px]" data-node-id="651:4390" data-name="Logo mark">
-            <div className="relative shrink-0 size-[20px]" data-node-id="651:4391" data-name="Icon · link">
-              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconLink} />
-            </div>
-          </div>
-          <div className="[word-break:break-word] content-stretch flex flex-col items-start leading-[normal] not-italic relative shrink-0 whitespace-nowrap" data-node-id="651:4394" data-name="Wordmark">
-            <p className=" font-bold relative shrink-0 text-[#14110f] text-[22px] tracking-[-0.44px]" data-node-id="651:4395">
-              myPage
-            </p>
-            <p className=" font-normal relative shrink-0 text-[#9a928a] text-[11px]" data-node-id="651:4396">
-              by Neza Startup
-            </p>
-          </div>
-        </div>
-        <div className="mp-nav-lockup">
+        <div className="mp-nav-lockup" data-name="Logo · myPage">
           <a className="mp-nav-neza" href="/" aria-label="Neza Startup">
             <img alt="" src={imgStarNeza} width="18" height="18" />
             <span>Neza</span>
