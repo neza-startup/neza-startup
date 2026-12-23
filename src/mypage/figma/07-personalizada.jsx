@@ -164,7 +164,7 @@ function EditorCardTemaModulosK({ className }) {
 
 export default function PersonalizadaKShots() {
   return (
-    <div className="bg-white content-stretch flex flex-col items-center px-[80px] py-[110px] relative size-full" data-node-id="864:427" data-name="Personalizada K · Shots">
+    <div className="bg-white content-stretch flex flex-col items-center px-[80px] py-[72px] relative size-full" data-node-id="864:427" data-name="Personalizada K · Shots">
       <div className="content-stretch flex gap-[64px] items-center relative shrink-0 w-full" data-node-id="864:428" data-name="Personalizada row">
         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[36px] items-start min-w-px relative" data-node-id="864:429" data-name="Copy">
           <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start not-italic relative shrink-0 w-full" data-node-id="864:430" data-name="Section header">

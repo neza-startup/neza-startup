@@ -59,7 +59,7 @@ function ProductCard({ name, price }) {
 function MiniCatalog() {
   return (
     <div className="mp-m-mod-row">
-      <ProductCard name="Producto uno" price="$299" />
+      <ProductCard name="Tu producto" price="$299" />
     </div>
   )
 }

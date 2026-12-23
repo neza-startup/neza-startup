@@ -59,7 +59,7 @@ export default function ComoFunciona() {
   const [step, setStep] = useState(0);
   const active = MOBILE_STEPS[step];
   return (
-    <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="693:253" data-name="Cómo funciona">
+    <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[72px] relative size-full" data-node-id="693:253" data-name="Cómo funciona">
       <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-center not-italic relative shrink-0 text-center w-[980px]" data-node-id="693:254" data-name="Section header">
         <p className=" font-bold leading-[1.08] min-w-full relative shrink-0 text-[#14110f] text-[60px] tracking-[-1.8px] w-[min-content]" data-node-id="693:257">
           De la idea a tu página en 4 pasos

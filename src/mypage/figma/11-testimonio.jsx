@@ -7,7 +7,7 @@ const imgIndicadorDeslizar = '/mypage/11-testimonio/indicador-deslizar--1fc755fd
 
 export default function TestimoniosElPadrinoRelojero() {
   return (
-    <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="884:486" data-name="Testimonios · El Padrino Relojero">
+    <div className="bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[72px] relative size-full" data-node-id="884:486" data-name="Testimonios · El Padrino Relojero">
       <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-center not-italic overflow-clip relative shrink-0 text-center whitespace-nowrap" data-node-id="884:487" data-name="Section header">
         <p className=" font-bold leading-[1.08] relative shrink-0 text-[#14110f] text-[60px] tracking-[-1.8px]" data-node-id="884:488">
           Lo que dicen nuestros clientes

@@ -338,14 +338,14 @@ a {
 .mp-problema {
   position: relative;
   width: 1440px;
-  height: 683px;
+  height: 607px;
   background: #fff;
 }
 
 .mp-problema-strip {
   position: absolute;
   left: 80px;
-  top: 110px;
+  top: 72px;
   width: 1280px;
   height: 463px;
   border-radius: 32px;
@@ -366,13 +366,13 @@ a {
 .mp-carrusel {
   position: relative;
   width: 1440px;
-  height: 1231px;
+  height: 1155px;
   background: #fff;
 }
 
-.carrusel-header { left: 230px; top: 110px; width: 980px; }
+.carrusel-header { left: 230px; top: 72px; width: 980px; }
 .carrusel-header > * { width: 980px !important; }
-.carrusel-content { position: absolute; left: 80px; top: 271px; width: 1280px; height: 850px; }
+.carrusel-content { position: absolute; left: 80px; top: 233px; width: 1280px; height: 850px; }
 .carrusel-tabs-wrap { position: absolute; left: 222.5px; top: 0; width: max-content; }
 .carrusel-tabs { left: 0; top: 0; }
 .carrusel-tabs-fade { display: none; }
@@ -545,6 +545,13 @@ a {
   .mp-round:hover {
     filter: brightness(0.94);
   }
+}
+
+[data-name="Ilustración · Mini páginas"] [data-name="Button"],
+[data-name="Ilustración · Mini páginas"] [data-name="Button"]:hover {
+  cursor: default;
+  filter: none;
+  pointer-events: none;
 }
 
 .mp-swatch-on {
@@ -874,6 +881,16 @@ a {
     white-space: normal !important;
   }
   .mp-canvas [class*="text-[40px]"] { font-size: 30px !important; white-space: normal !important; }
+  #contacto [data-name="Encabezado"] p:first-child {
+    font-size: 32px !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.96px !important;
+    font-weight: 700;
+  }
+  #contacto [data-name="Encabezado"] p:last-child {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+  }
   .mp-canvas [class*="w-[980px]"],
   .mp-canvas [class*="w-[800px]"],
   .mp-canvas [class*="w-[760px]"],

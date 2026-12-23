@@ -3,7 +3,7 @@ const imgFaCheck1 = '/mypage/10-precios/fa-check--1741527f.svg';
 
 export default function Precios() {
   return (
-    <div className="mp-desk-swap bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[110px] relative size-full" data-node-id="651:8041" data-name="Precios">
+    <div className="mp-desk-swap bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[72px] relative size-full" data-node-id="651:8041" data-name="Precios">
       <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-center not-italic relative shrink-0 text-center w-[980px]" data-node-id="651:8042" data-name="Section header">
         <p className=" font-bold leading-[1.08] min-w-full relative shrink-0 text-[#14110f] text-[60px] tracking-[-1.8px] w-[min-content]" data-node-id="651:8045">
           Elige tu plan
