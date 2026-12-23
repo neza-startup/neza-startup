@@ -2069,6 +2069,19 @@ a {
   }
 }
 
+@media (min-width: 1441px) {
+  .mp-footer-section > .mp-wide-footer {
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+  }
+  .mp-wide-footer-rule {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;
