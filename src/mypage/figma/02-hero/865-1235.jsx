@@ -1,10 +1,10 @@
-const imgFaWhatsapp = '/mypage/02-hero/fa-whatsapp--579efba2.svg';
+const imgFaWhatsapp = '/mypage/02-hero/fa-whatsapp-glyph-white.svg';
 
 export default function ToastNuevoPedidoPorWhatsApp() {
   return (
     <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[12px] items-center overflow-clip pl-[12px] pr-[20px] py-[12px] relative rounded-[20px] shadow-[0px_2px_6px_0px_#1212170d,0px_14px_36px_-6px_#1212171a] size-full" data-node-id="865:1235" data-name="Toast · Nuevo pedido por WhatsApp">
-      <div className="bg-[#25d366] overflow-clip relative rounded-[999px] shrink-0 size-[19.26px]" data-node-id="865:1236" data-name="Icon · FA whatsapp">
-        <div className="absolute h-[17.203px] left-[2.1px] top-[1.03px] w-[15.053px]" data-node-id="865:1237" data-name="FA · whatsapp">
+      <div className="bg-[#25d366] relative rounded-[999px] shrink-0 size-[32.1px]" data-node-id="865:1236" data-name="Icon circle">
+        <div className="absolute left-[6.42px] overflow-clip size-[19.26px] top-[6.42px]" data-node-id="865:1237" data-name="Icon · FA whatsapp">
           <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaWhatsapp} />
         </div>
       </div>
