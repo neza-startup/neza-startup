@@ -155,7 +155,7 @@
   }
   .mp-m-chip-cat { left: -12px; top: 114px; transform: rotate(4deg); }
   .mp-m-chip-star { left: -16px; top: 410px; transform: rotate(3deg); }
-  .mp-m-chip-tile { width: 27.285px; height: 27.285px; border-radius: 8.185px; display: flex; align-items: center; justify-content: center; }
+  .mp-m-chip-tile { width: 27.285px; height: 27.285px; border-radius: 999px; display: flex; align-items: center; justify-content: center; }
   .mp-m-chip-gold { background: #ad8e5e; }
   .mp-m-chip-amber { background: #f59e0b; }
   .mp-m-chip-glyph { width: 16.371px; height: 16.371px; object-fit: contain; flex-shrink: 0; }
@@ -175,7 +175,7 @@
   .mp-m-toast-cal, .mp-m-toast-wa { display: flex; align-items: center; justify-content: center; flex: none; }
   .mp-m-toast-cal { width: 25.68px; height: 25.68px; border-radius: 999px; background: #3b82f6; }
   .mp-m-toast-glyph { width: 15.408px; height: 15.408px; object-fit: contain; flex-shrink: 0; }
-  .mp-m-toast-wa { width: 15.408px; height: 15.408px; border-radius: 12.8px; background: #25d366; }
+  .mp-m-toast-wa { width: 15.408px; height: 15.408px; border-radius: 999px; background: #25d366; }
   .mp-m-toast-wa-glyph { width: 12px; height: 12px; object-fit: contain; flex-shrink: 0; }
   .mp-m-ctas { display: flex; flex-direction: column; gap: 12px; width: 100%; }
   .mp-m-cta {

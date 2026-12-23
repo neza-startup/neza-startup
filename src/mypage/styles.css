@@ -531,12 +531,12 @@ a {
 
 @media (min-width: 1080px) and (max-width: 1439px) {
   .mp-scale {
-    height: calc(var(--mp-h, 14536) * 100vw / 1440px);
-    overflow: hidden;
+    height: auto;
+    overflow: visible;
   }
   .mp-canvas {
-    transform: scale(calc(100vw / 1440px));
-    transform-origin: top left;
+    zoom: calc(100vw / 1440px);
+    transform: none;
   }
 }
 
