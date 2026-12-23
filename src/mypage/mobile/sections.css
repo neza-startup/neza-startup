@@ -474,7 +474,7 @@
   .mp-m-chips img,
   .mp-m-chips svg { width: 21.333px; height: 21.333px; display: block; object-fit: contain; }
   .mp-m-chips button:not(.is-on) img,
-  .mp-m-chips button:not(.is-on) svg { filter: grayscale(1); }
+  .mp-m-chips button:not(.is-on) svg { filter: grayscale(1); opacity: 0.35; }
 
   .mp-m-icon-grid {
     width: min(350px, 100%);

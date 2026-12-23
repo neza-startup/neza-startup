@@ -81,7 +81,7 @@ export default function ComoFunciona() {
               onClick={() => setStep(index)}
             >
               <span className="mp-como-slot">
-                <span className="mp-como-num" style={{ background: step === index ? item.color : '#A1A1AA' }}>{item.n}</span>
+                <span className="mp-como-num" style={{ background: step === index ? item.color : '#d4d4d8' }}>{item.n}</span>
               </span>
               <span className="mp-como-label">{item.label}</span>
             </button>

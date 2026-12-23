@@ -124,7 +124,7 @@ export default function MosaicoMobile() {
                 className={item.id === id ? 'is-on' : ''}
                 onClick={() => setId(item.id)}
               >
-                <span style={{ background: item.id === id ? item.chipBg : '#E4E4E7' }}><BizIcon icon={item.icon} /></span>
+                <span style={{ background: item.id === id ? item.chipBg : '#f4f4f5' }}><BizIcon icon={item.icon} /></span>
                 {item.chip}
               </button>
             ))}

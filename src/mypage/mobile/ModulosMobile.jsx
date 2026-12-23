@@ -278,7 +278,7 @@ export default function ModulosMobile() {
                 onClick={() => go(index)}
               >
                 <span className={index === activeIndex ? 'mp-m-mod-badge-slot is-on' : 'mp-m-mod-badge-slot'}>
-                  <span className="mp-m-mod-badge" style={{ background: index === activeIndex ? item.color : '#A1A1AA' }}>
+                  <span className="mp-m-mod-badge" style={{ background: index === activeIndex ? item.color : '#d4d4d8' }}>
                     <img alt="" src={item.icon} />
                   </span>
                 </span>
