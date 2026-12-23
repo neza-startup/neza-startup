@@ -30,15 +30,15 @@ const imgChevronLeft = '/mypage/05-modulos/f3-chevron-left.svg'
 const imgChevronRight = '/mypage/05-modulos/f3-chevron-right.svg'
 
 const MODULES = [
-  { dock: 'Catálogo', color: '#3B82F6', icon: bag, title: 'Catálogo de productos', body: 'Fotos, precios y botón para pedir por WhatsApp.', scale: 1.18 },
-  { dock: 'WhatsApp', color: '#16A34A', icon: waDock, title: 'Botón de WhatsApp', body: 'Te escriben con el mensaje ya listo.', scale: 1.18 },
-  { dock: 'Promos', color: '#DB2777', icon: tag, title: 'Promociones y cupones', body: 'Descuentos de temporada para que regresen.', scale: 1.18 },
-  { dock: 'Menú', color: '#C2621F', icon: utensils, title: 'Menú digital', body: 'Tu menú por categorías, con fotos y precios.', scale: 1 },
-  { dock: 'Filtros', color: '#3B82F6', icon: sliders, title: 'Búsqueda y filtros', body: 'Tus clientes encuentran lo que buscan en segundos.', scale: 1.02 },
-  { dock: 'Ubicación', color: '#0D9488', icon: pin, title: 'Ubicación y horarios', body: 'Botón directo a Google Maps y tus horarios.', scale: 1.1 },
-  { dock: 'Agenda', color: '#8B5CF6', icon: calendar, title: 'Agenda de citas', body: 'Tus clientes eligen día y hora y apartan su cita.', scale: 1.16 },
-  { dock: 'Reseñas', color: '#C2621F', icon: starDock, title: 'Reseñas en Google', body: 'Invita a tus clientes a dejarte reseñas en Google.', scale: 1.18 },
-  { dock: 'Links', color: '#DB2777', icon: link, title: 'Links y redes', body: 'Instagram, Facebook, TikTok y más en botones claros.', scale: 1.18 },
+  { dock: 'Catálogo', color: '#3B82F6', fill: 'rgba(59, 130, 246, 0.10)', icon: bag, title: 'Catálogo de productos', body: 'Fotos, precios y botón para pedir por WhatsApp.', scale: 1.18 },
+  { dock: 'WhatsApp', color: '#16A34A', fill: 'rgba(22, 163, 74, 0.10)', icon: waDock, title: 'Botón de WhatsApp', body: 'Te escriben con el mensaje ya listo.', scale: 1.18 },
+  { dock: 'Promos', color: '#DB2777', fill: 'rgba(219, 39, 119, 0.10)', icon: tag, title: 'Promociones y cupones', body: 'Descuentos de temporada para que regresen.', scale: 1.18 },
+  { dock: 'Menú', color: '#C2621F', fill: 'rgba(194, 98, 31, 0.10)', icon: utensils, title: 'Menú digital', body: 'Tu menú por categorías, con fotos y precios.', scale: 1 },
+  { dock: 'Filtros', color: '#3B82F6', fill: 'rgba(59, 130, 246, 0.10)', icon: sliders, title: 'Búsqueda y filtros', body: 'Tus clientes encuentran lo que buscan en segundos.', scale: 1.02 },
+  { dock: 'Ubicación', color: '#0D9488', fill: 'rgba(13, 148, 136, 0.10)', icon: pin, title: 'Ubicación y horarios', body: 'Botón directo a Google Maps y tus horarios.', scale: 1.1 },
+  { dock: 'Agenda', color: '#8B5CF6', fill: 'rgba(139, 92, 246, 0.10)', icon: calendar, title: 'Agenda de citas', body: 'Tus clientes eligen día y hora y apartan su cita.', scale: 1.16 },
+  { dock: 'Reseñas', color: '#C2621F', fill: 'rgba(194, 98, 31, 0.10)', icon: starDock, title: 'Reseñas en Google', body: 'Invita a tus clientes a dejarte reseñas en Google.', scale: 1.18 },
+  { dock: 'Links', color: '#DB2777', fill: 'rgba(219, 39, 119, 0.10)', icon: link, title: 'Links y redes', body: 'Instagram, Facebook, TikTok y más en botones claros.', scale: 1.18 },
 ]
 
 function ProductCard({ name, price }) {
@@ -277,12 +277,26 @@ export default function ModulosMobile() {
                 aria-pressed={index === activeIndex}
                 onClick={() => go(index)}
               >
-                <span className={index === activeIndex ? 'mp-m-mod-badge-slot is-on' : 'mp-m-mod-badge-slot'}>
-                  <span className="mp-m-mod-badge" style={{ background: index === activeIndex ? item.color : '#f4f4f5' }}>
-                    <img alt="" src={item.icon} />
+                <span
+                  className={index === activeIndex ? 'mp-m-mod-badge-slot is-on' : 'mp-m-mod-badge-slot'}
+                  style={index === activeIndex ? { background: item.fill, borderColor: item.color } : undefined}
+                >
+                  <span className="mp-m-mod-badge" style={{ background: index === activeIndex ? 'transparent' : '#f4f4f5' }}>
+                    {index === activeIndex ? (
+                      <span
+                        className="mp-m-mod-glyph"
+                        style={{
+                          background: item.color,
+                          WebkitMaskImage: `url(${item.icon})`,
+                          maskImage: `url(${item.icon})`,
+                        }}
+                      />
+                    ) : (
+                      <img alt="" src={item.icon} />
+                    )}
                   </span>
                 </span>
-                <span className="mp-m-mod-label">{item.dock}</span>
+                <span className="mp-m-mod-label" style={index === activeIndex ? { color: item.color } : undefined}>{item.dock}</span>
               </button>
             ))}
           </div>
