@@ -738,8 +738,8 @@
     transform: rotate(4deg);
   }
   .mp-m-chip-star {
-    left: -24.16px;
-    top: 349.694px;
+    left: 10px;
+    top: 316px;
     width: 184.389px;
     height: 40.018px;
     box-sizing: border-box;
@@ -754,8 +754,8 @@
     transform: rotate(5deg);
   }
   .mp-m-toast-cita {
-    left: 147.84px;
-    top: 15.867px;
+    left: 184px;
+    top: 86px;
     width: 161.982px;
     height: 43.712px;
     box-sizing: border-box;
@@ -786,7 +786,7 @@
   }
   .mp-m-toast-order {
     left: 46.996px;
-    top: 435.638px;
+    top: 449.5px;
     width: 218.208px;
     height: 50.4px;
     box-sizing: border-box;
@@ -795,7 +795,7 @@
   .mp-m-hero-wa {
     position: absolute;
     left: 273px;
-    top: 447.508px;
+    top: 461.37px;
     z-index: 4;
     display: flex;
     align-items: center;
