@@ -1742,7 +1742,7 @@ a {
   .mp-m-mod-ico-wa { width: 14px; height: 14px; }
   .mp-m-mod-coupon {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     background: #fff;
     border: 1px solid #e4e4e7;
     border-radius: 12px;
@@ -1752,19 +1752,40 @@ a {
     background: #fbe9f1;
     padding: 8px 14px;
     text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 87px;
+    height: 60px;
   }
-  .mp-m-mod-coupon-left p { margin: 0; white-space: nowrap !important; }
-  .mp-m-mod-coupon-left p:first-child { font-size: 20px; font-weight: 700; color: #db2777; letter-spacing: -0.2px; }
-  .mp-m-mod-coupon-left p:last-child { font-size: 9px; font-weight: 500; color: #52525b; }
+  .mp-m-mod-coupon-left p {
+    margin: 0;
+    white-space: nowrap !important;
+    font-size: 20px;
+    font-weight: 700;
+    color: #db2777;
+    letter-spacing: -0.2px;
+  }
   .mp-m-mod-coupon-cut {
     width: 1px;
     height: 40px;
+    align-self: center;
     background: repeating-linear-gradient(to bottom, #d4d4d8 0 3px, transparent 3px 6px);
   }
-  .mp-m-mod-coupon-right { padding: 0 14px; }
-  .mp-m-mod-coupon-right p { margin: 0; white-space: nowrap !important; }
-  .mp-m-mod-coupon-right p:first-child { font-size: 11.5px; font-weight: 600; color: #14110f; }
-  .mp-m-mod-coupon-right p:last-child { font-size: 9.5px; color: #a1a1aa; margin-top: 2px; }
+  .mp-m-mod-coupon-right {
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .mp-m-mod-coupon-right p {
+    margin: 0;
+    white-space: nowrap !important;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #14110f;
+  }
   .mp-m-mod-menu { display: flex; flex-direction: column; gap: 7px; width: 236px; }
   .mp-m-mod-menu-item {
     display: flex;
