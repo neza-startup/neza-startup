@@ -1749,7 +1749,7 @@ a {
     overflow: hidden;
   }
   .mp-m-mod-coupon-left {
-    background: #fbe9f1;
+    background: #fef9e5;
     padding: 8px 14px;
     text-align: center;
     display: flex;
@@ -1764,7 +1764,7 @@ a {
     white-space: nowrap !important;
     font-size: 20px;
     font-weight: 700;
-    color: #db2777;
+    color: #f5c400;
     letter-spacing: -0.2px;
   }
   .mp-m-mod-coupon-cut {
@@ -1871,7 +1871,7 @@ a {
     width: 41px;
     height: 41px;
     border-radius: 99px;
-    background: #0d9488;
+    background: #dc2626;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1888,12 +1888,12 @@ a {
     color: #14110f;
     white-space: nowrap;
   }
-  .mp-m-mod-open span { color: #16a34a; }
+  .mp-m-mod-open span { color: #dc2626; }
   .mp-m-mod-maps {
     display: flex;
     align-items: center;
     gap: 6px;
-    background: #0d9488;
+    background: #dc2626;
     color: #fff;
     font-size: 11px;
     font-weight: 600;
@@ -1901,7 +1901,6 @@ a {
     border-radius: 99px;
   }
   .mp-m-mod-ico-arrow { width: 10px; height: 10px; }
-  .mp-m-mod-agenda-label { margin: 0; font-size: 11px; font-weight: 600; color: #52525b; }
   .mp-m-mod-days { display: flex; gap: 6px; }
   .mp-m-mod-day {
     width: 46px;
@@ -1918,7 +1917,7 @@ a {
   .mp-m-mod-day p { margin: 0; }
   .mp-m-mod-day p:first-child { font-size: 10px; color: #a1a1aa; }
   .mp-m-mod-day p:last-child { font-size: 16px; font-weight: 600; color: #14110f; }
-  .mp-m-mod-day.is-on { background: #8b5cf6; border-color: #8b5cf6; box-shadow: 0 3px 4px rgba(20, 18, 15, 0.18); }
+  .mp-m-mod-day.is-on { background: #dc2626; border-color: #dc2626; box-shadow: 0 3px 4px rgba(20, 18, 15, 0.18); }
   .mp-m-mod-day.is-on p { color: #fff; }
   .mp-m-mod-hours { display: flex; gap: 6px; }
   .mp-m-mod-hours span {
