@@ -29,11 +29,11 @@ export default function FormRapidoSoloCaja() {
 
   return (
     <form onSubmit={submit} className="bg-white content-stretch flex flex-col gap-[36px] items-center pb-[72px] pt-[56px] px-[80px] relative size-full" data-node-id="882:427" data-name="Form rápido · Solo caja" noValidate>
-      <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-center leading-[normal] not-italic overflow-clip relative shrink-0 text-center" data-node-id="882:428" data-name="Encabezado">
-        <p className=" font-bold relative shrink-0 text-[#14110f] text-[40px] tracking-[-0.6px] w-full" data-node-id="882:429">
+      <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-center not-italic relative shrink-0 text-center" data-node-id="882:428" data-name="Encabezado">
+        <p className=" font-bold leading-[1.08] relative shrink-0 text-[#14110f] text-[56px] tracking-[-1.68px] w-full" data-node-id="882:429">
           ¿Listo? Déjanos tus datos y te contactamos
         </p>
-        <p className=" font-normal relative shrink-0 text-[#5e5750] text-[18px] w-full" data-node-id="882:430">
+        <p className=" font-normal leading-[1.5] relative shrink-0 text-[#5e5750] text-[19px] w-full" data-node-id="882:430">
           Elige tu tipo de negocio, dinos cómo encontrarte y te escribimos.
         </p>
       </div>
@@ -154,7 +154,7 @@ export default function FormRapidoSoloCaja() {
           </p>
         </button>
         <p className="[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#71717a] text-[13px] text-center w-full" data-node-id="882:491">
-          Te contactamos por WhatsApp · Sin compromiso
+          Mándanos mensaje por WhatsApp, sin compromiso
         </p>
       </div>
     </form>

@@ -3,7 +3,7 @@ const imgFaCalendar = '/mypage/02-hero/fa-calendar--2a574af1.svg';
 export default function ToastNuevaCitaAgendada() {
   return (
     <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[12px] items-center overflow-clip pl-[12px] pr-[20px] py-[12px] relative rounded-[20px] shadow-[0px_2px_6px_0px_#1212170d,0px_14px_36px_-6px_#1212171a] size-full" data-node-id="865:1227" data-name="Toast · Nueva cita agendada">
-      <div className="bg-[#3b82f6] relative rounded-[16px] shrink-0 size-[32.1px]" data-node-id="865:1228" data-name="Icon circle">
+      <div className="bg-[#3b82f6] relative rounded-[999px] shrink-0 size-[32.1px]" data-node-id="865:1228" data-name="Icon circle">
         <div className="absolute left-[6.43px] overflow-clip size-[19.26px] top-[6.42px]" data-node-id="865:1229" data-name="Icon · FA calendar">
           <div className="absolute h-[17.334px] left-[2.05px] top-[0.96px] w-[15.167px]" data-node-id="865:1230" data-name="FA · calendar">
             <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCalendar} />

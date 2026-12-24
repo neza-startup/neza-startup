@@ -1,23 +1,23 @@
-const bag = '/mypage/14-modulos-iconos/fa-bag-shopping--fd8b7a2b.svg'
-const calendar = '/mypage/14-modulos-iconos/fa-calendar--10641d08.svg'
-const utensils = '/mypage/14-modulos-iconos/fa-utensils--af592674.svg'
-const link = '/mypage/14-modulos-iconos/fa-link--59b057a9.svg'
-const pin = '/mypage/14-modulos-iconos/fa-location-dot--edef77e9.svg'
-const star = '/mypage/14-modulos-iconos/fa-star--86e11708.svg'
-const tag = '/mypage/14-modulos-iconos/fa-tag--a8130295.svg'
-const sliders = '/mypage/14-modulos-iconos/fa-sliders--d2a3feb4.svg'
-const wa = '/mypage/14-modulos-iconos/fa-whatsapp--c88481c1.svg'
+const bag = '/mypage/14-modulos-iconos/fa-bag-shopping-tint.svg'
+const calendar = '/mypage/14-modulos-iconos/fa-calendar-tint.svg'
+const utensils = '/mypage/14-modulos-iconos/fa-utensils-tint.svg'
+const link = '/mypage/14-modulos-iconos/fa-link-tint.svg'
+const pin = '/mypage/14-modulos-iconos/fa-location-dot-tint.svg'
+const star = '/mypage/14-modulos-iconos/fa-star-tint.svg'
+const tag = '/mypage/14-modulos-iconos/fa-tag-tint.svg'
+const sliders = '/mypage/14-modulos-iconos/fa-sliders-tint.svg'
+const wa = '/mypage/14-modulos-iconos/fa-whatsapp-tint.svg'
 
 const ITEMS = [
-  ['#3b82f6', bag, 'Catálogo de productos'],
-  ['#8b5cf6', calendar, 'Agenda de citas'],
-  ['#c2621f', utensils, 'Menú digital'],
-  ['#db2777', link, 'Links y redes'],
-  ['#0d9488', pin, 'Ubicación y horarios'],
-  ['#c2621f', star, 'Reseñas en Google'],
-  ['#db2777', tag, 'Promociones y cupones'],
-  ['#3b82f6', sliders, 'Búsqueda y filtros'],
-  ['#16a34a', wa, 'Botón de WhatsApp'],
+  [bag, 'Catálogo de productos'],
+  [calendar, 'Agenda de citas'],
+  [utensils, 'Menú digital'],
+  [link, 'Links y redes'],
+  [pin, 'Ubicación y horarios'],
+  [star, 'Reseñas en Google'],
+  [tag, 'Promociones y cupones'],
+  [sliders, 'Búsqueda y filtros'],
+  [wa, 'Botón de WhatsApp'],
 ]
 
 export default function IconosMobile() {
@@ -28,9 +28,9 @@ export default function IconosMobile() {
         <p>Los módulos que sí te sirven, hechos a tu medida.</p>
       </header>
       <ul className="mp-m-icon-grid">
-        {ITEMS.map(([color, src, label]) => (
+        {ITEMS.map(([src, label]) => (
           <li key={label}>
-            <span style={{ background: color }}><img alt="" src={src} /></span>
+            <span><img alt="" src={src} /></span>
             {label}
           </li>
         ))}

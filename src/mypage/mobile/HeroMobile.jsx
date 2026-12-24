@@ -12,7 +12,7 @@ const waSticker = '/mypage/02-hero/fa-whatsapp--6d819d8c.svg'
 const catalogIcon = '/mypage/02-hero/fa-table-cells-large--c9270fd3.svg'
 const star = '/mypage/02-hero/fa-star--2c9dd415.svg'
 const calendar = '/mypage/02-hero/fa-calendar--2a574af1.svg'
-const waToast = '/mypage/02-hero/fa-whatsapp--579efba2.svg'
+const waToast = '/mypage/02-hero/fa-whatsapp-glyph-white.svg'
 
 function Glyph({ src, className }) {
   return <img alt="" className={className} src={src} />
