@@ -123,21 +123,15 @@ export default function ModulosD10Escalonada() {
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[15px]" data-node-id="821:11818" data-name="Módulo · Promociones y cupones">
             <div className="bg-[#f8f8f9] h-[155px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11819" data-name="Ilustración · Promociones y cupones">
               <div className="absolute bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center left-[87.83px] overflow-clip rounded-[12px] top-[51px]" data-node-id="821:11820" data-name="Cupón (ejemplo)">
-                <div className="[word-break:break-word] bg-[#fbe9f1] content-stretch flex flex-col items-center justify-center leading-[normal] not-italic px-[14px] py-[8px] relative shrink-0 whitespace-nowrap" data-node-id="821:11821" data-name="Cupón izquierda">
+                <div className="[word-break:break-word] bg-[#fbe9f1] content-stretch flex flex-col h-[51px] items-center justify-center leading-[normal] not-italic px-[14px] py-[8px] relative shrink-0 w-[87px] whitespace-nowrap" data-node-id="821:11821" data-name="Cupón izquierda">
                   <p className=" font-bold relative shrink-0 text-[#db2777] text-[20px] tracking-[-0.2px]" data-node-id="821:11822">
                     10%
                   </p>
-                  <p className=" font-medium relative shrink-0 text-[#52525b] text-[9px]" data-node-id="821:11823">
-                    de descuento
-                  </p>
                 </div>
                 <div className="h-[40px] relative shrink-0 w-px" style={{ backgroundImage: 'repeating-linear-gradient(to bottom, #d4d4d8 0 3px, transparent 3px 6px)' }} data-node-id="821:11824" data-name="Perforado" />
-                <div className="[word-break:break-word] content-stretch flex flex-col gap-[2px] items-start leading-[normal] not-italic px-[14px] relative shrink-0 whitespace-nowrap" data-node-id="821:11825" data-name="Cupón derecha">
+                <div className="[word-break:break-word] content-stretch flex flex-col items-center justify-center leading-[normal] not-italic px-[14px] relative self-stretch shrink-0 whitespace-nowrap" data-node-id="821:11825" data-name="Cupón derecha">
                   <p className=" font-semibold relative shrink-0 text-[#14110f] text-[11.5px]" data-node-id="821:11826">
                     Código: ABC123
-                  </p>
-                  <p className=" font-normal relative shrink-0 text-[#a1a1aa] text-[9.5px]" data-node-id="821:11827">
-                    Tiempo limitado
                   </p>
                 </div>
               </div>
@@ -157,7 +151,7 @@ export default function ModulosD10Escalonada() {
             </div>
             <div className="h-[6px] relative shrink-0 w-px" data-node-id="821:11835" data-name="Espacio 6" />
             <p className="[word-break:break-word] font-normal leading-[normal] min-w-full not-italic relative shrink-0 text-[#52525b] text-[15px] w-[min-content]" data-node-id="821:11836">
-              Descuentos de temporada para que regresen.
+              Descuentos por tiempo limitado para que regresen.
             </p>
           </div>
         </div>

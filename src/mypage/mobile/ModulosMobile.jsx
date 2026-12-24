@@ -30,7 +30,7 @@ const imgChevronRight = '/mypage/05-modulos/f3-chevron-right.svg'
 const MODULES = [
   { dock: 'Catálogo', color: '#3B82F6', fill: 'rgba(59, 130, 246, 0.10)', icon: bag, title: 'Catálogo de productos', body: 'Fotos, precios y botón para pedir por WhatsApp.', scale: 1.18 },
   { dock: 'WhatsApp', color: '#16A34A', fill: 'rgba(22, 163, 74, 0.10)', icon: waDock, title: 'Botón de WhatsApp', body: 'Te escriben con el mensaje ya listo.', scale: 1.18 },
-  { dock: 'Promos', color: '#DB2777', fill: 'rgba(219, 39, 119, 0.10)', icon: tag, title: 'Promociones y cupones', body: 'Descuentos de temporada para que regresen.', scale: 1.18 },
+  { dock: 'Promos', color: '#DB2777', fill: 'rgba(219, 39, 119, 0.10)', icon: tag, title: 'Promociones y cupones', body: 'Descuentos por tiempo limitado para que regresen.', scale: 1.18 },
   { dock: 'Menú', color: '#C2621F', fill: 'rgba(194, 98, 31, 0.10)', icon: utensils, title: 'Menú digital', body: 'Tu menú por categorías, con fotos y precios.', scale: 1 },
   { dock: 'Filtros', color: '#3B82F6', fill: 'rgba(59, 130, 246, 0.10)', icon: sliders, title: 'Búsqueda y filtros', body: 'Tus clientes encuentran lo que buscan en segundos.', scale: 1.02 },
   { dock: 'Ubicación', color: '#0D9488', fill: 'rgba(13, 148, 136, 0.10)', icon: pin, title: 'Ubicación y horarios', body: 'Botón directo a Google Maps y tus horarios.', scale: 1.1 },
@@ -81,12 +81,10 @@ function MiniPromos() {
     <div className="mp-m-mod-coupon">
       <div className="mp-m-mod-coupon-left">
         <p>10%</p>
-        <p>de descuento</p>
       </div>
       <div className="mp-m-mod-coupon-cut" />
       <div className="mp-m-mod-coupon-right">
         <p>Código: ABC123</p>
-        <p>Tiempo limitado</p>
       </div>
     </div>
   )
