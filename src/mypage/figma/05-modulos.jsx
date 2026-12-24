@@ -131,7 +131,7 @@ export default function ModulosD10Escalonada() {
                     de descuento
                   </p>
                 </div>
-                <div className="bg-[#d4d4d8] h-[40px] relative shrink-0 w-px" data-node-id="821:11824" data-name="Perforado" />
+                <div className="h-[40px] relative shrink-0 w-px" style={{ backgroundImage: 'repeating-linear-gradient(to bottom, #d4d4d8 0 3px, transparent 3px 6px)' }} data-node-id="821:11824" data-name="Perforado" />
                 <div className="[word-break:break-word] content-stretch flex flex-col gap-[2px] items-start leading-[normal] not-italic px-[14px] relative shrink-0 whitespace-nowrap" data-node-id="821:11825" data-name="Cupón derecha">
                   <p className=" font-semibold relative shrink-0 text-[#14110f] text-[11.5px]" data-node-id="821:11826">
                     Código: ABC123

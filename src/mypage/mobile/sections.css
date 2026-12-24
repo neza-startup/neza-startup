@@ -196,6 +196,7 @@
   .mp-m-cta-dark { background: #111; color: #fff; }
   .mp-m-cta-light { background: #fff; color: #14110f; border: 1px solid #e4e4e7; height: 57px; }
   .mp-m-cta-icon, .mp-m-cta-arrow { width: 20px; height: 20px; object-fit: contain; flex-shrink: 0; }
+  .mp-m-hero-wa { display: none; }
 
   .mp-m-block, .mp-m-icons {
     background: #fff;
@@ -684,5 +685,134 @@
     line-height: normal;
     text-align: center;
     white-space: nowrap !important;
+  }
+}
+
+/* Compact one-phone hero from Figma 1167:1435. Tablet (768–1079) keeps the three-phone hero. */
+@media (max-width: 767px) {
+  .mp-m-hero {
+    padding: 20px 20px 24px;
+  }
+  .mp-m-dots-tile {
+    opacity: 0.14;
+  }
+  .mp-m-hero-col {
+    gap: 14px;
+  }
+  .mp-m-trust {
+    /* Current headline/subline render ~2.81px shorter than the Figma copy block. */
+    margin-top: 2.8125px;
+  }
+  .mp-m-stage-fit {
+    max-width: 308px;
+    aspect-ratio: 308 / 533.5076904296875;
+  }
+  .mp-m-stage {
+    width: 308px;
+    height: 533.5076904296875px;
+    transform: scale(calc(100cqw / 308px));
+    overflow: visible;
+  }
+  .mp-m-ph-left,
+  .mp-m-ph-right {
+    display: none;
+  }
+  .mp-m-ph-center {
+    left: 59.84px;
+    top: 51.04px;
+    width: 188.92262268066406px;
+    height: 391.4677429199219px;
+  }
+  .mp-m-ph-mid {
+    transform: scale(0.580800057);
+  }
+  .mp-m-hero [data-name="Logo (placeholder)"] {
+    background: #0f172a !important;
+  }
+  .mp-m-chip-cat {
+    left: -20.16px;
+    top: 107.04px;
+    width: 117.389px;
+    height: 40.018px;
+    box-sizing: border-box;
+    transform: rotate(4deg);
+  }
+  .mp-m-chip-star {
+    left: -29px;
+    top: 316px;
+    width: 184.389px;
+    height: 40.018px;
+    box-sizing: border-box;
+    transform: rotate(3deg);
+  }
+  .mp-m-wa {
+    left: 228.03px;
+    top: 273.04px;
+    width: 120.113px;
+    height: 35.19px;
+    box-sizing: border-box;
+    transform: rotate(5deg);
+  }
+  .mp-m-toast-cita {
+    left: 184px;
+    top: 86px;
+    width: 161.982px;
+    height: 43.712px;
+    box-sizing: border-box;
+    border-width: 0.704px;
+    border-radius: 14.08px;
+    padding: 8.448px 14.08px 8.448px 8.448px;
+    gap: 8.448px;
+    box-shadow: 0 1.408px 4.224px #1212170d, 0 9.856px 25.344px -4.224px #1212171a;
+    transform: rotate(-3deg);
+  }
+  .mp-m-toast-cita span {
+    gap: 1.408px;
+  }
+  .mp-m-toast-cita strong {
+    font-size: 10.56px;
+    letter-spacing: -0.1056px;
+  }
+  .mp-m-toast-cita em {
+    font-size: 9.152px;
+  }
+  .mp-m-toast-cita .mp-m-toast-cal {
+    width: 22.598px;
+    height: 22.598px;
+  }
+  .mp-m-toast-cita .mp-m-toast-glyph {
+    width: 13.559px;
+    height: 13.559px;
+  }
+  .mp-m-toast-order {
+    left: 46.996px;
+    top: 449.5px;
+    width: 218.208px;
+    height: 50.4px;
+    box-sizing: border-box;
+    transform: rotate(2.5deg);
+  }
+  .mp-m-hero-wa {
+    position: absolute;
+    left: 273px;
+    top: 461.37px;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    background: #25d366;
+    box-shadow: 0 12px 17px #00000024;
+    text-decoration: none;
+  }
+  .mp-m-hero-wa svg {
+    display: block;
+    width: 24.514px;
+    height: 28.016px;
+  }
+  .mp-float {
+    display: none;
   }
 }
