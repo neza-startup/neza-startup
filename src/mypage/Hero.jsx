@@ -1,4 +1,3 @@
-import DotGrid from './figma/02-hero/865-502.jsx'
 import Pill from './figma/02-hero/865-506.jsx'
 import H1 from './figma/02-hero/865-511.jsx'
 import Subline from './figma/02-hero/865-515.jsx'
@@ -7,7 +6,6 @@ import Micro from './figma/02-hero/865-527.jsx'
 import PhoneRelojeria from './figma/02-hero/865-646.jsx'
 import PhoneCafe from './figma/02-hero/865-863.jsx'
 import PhoneBarberia from './figma/02-hero/865-1068.jsx'
-import Conectores from './figma/02-hero/865-1179.jsx'
 import StickerWhatsApp from './figma/02-hero/865-1192.jsx'
 import StickerAgenda from './figma/02-hero/865-1197.jsx'
 import StickerCatalogo from './figma/02-hero/865-1203.jsx'
@@ -26,7 +24,6 @@ function Slot({ className, children }) {
 export default function Hero() {
   return (
     <div className="mp-hero mp-desk-swap" data-name="Hero · Shots">
-      <Slot className="slot slot-dots"><DotGrid /></Slot>
       <Slot className="slot slot-auto slot-pill"><Pill /></Slot>
       <Slot className="slot slot-h1"><H1 /></Slot>
       <Slot className="slot slot-auto slot-sub"><Subline /></Slot>
@@ -35,7 +32,6 @@ export default function Hero() {
       <div className="slot slot-stage">
         <Slot className="slot slot-phone phone-side phone-left mp-float-a"><PhoneRelojeria /></Slot>
         <Slot className="slot slot-phone phone-side phone-right mp-float-b"><PhoneCafe /></Slot>
-        <Slot className="slot slot-connectors"><Conectores /></Slot>
         <Slot className="slot slot-phone phone-center mp-float-c"><PhoneBarberia /></Slot>
         <Slot className="slot slot-auto sticker sticker-whatsapp mp-pop"><StickerWhatsApp /></Slot>
         <Slot className="slot slot-auto sticker sticker-agenda mp-pop"><StickerAgenda /></Slot>
