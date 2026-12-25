@@ -478,7 +478,7 @@ export default function ModulosD10Escalonada() {
                 </div>
               </div>
               </div>
-              <ModuleCornerIcon src={imgFaLink} color="#db2777" name="Badge · Links y redes" nodeId="821:12014" scale={1.22} />
+              <ModuleCornerIcon src={imgFaLink} color="#db2777" name="Badge · Links y redes" nodeId="821:12014" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:12018" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:12019" data-name="Fila · título">
