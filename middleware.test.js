@@ -297,6 +297,7 @@ test('mypage host serves the landing and leaves other hosts alone', () => {
   assert.equal(mypageRewritePath('mypage.nezastartup.com', '/assets/app.js'), null)
   assert.equal(mypageRewritePath('mypage.nezastartup.com', '/api/contact'), null)
   assert.equal(mypageRewritePath('mypage.nezastartup.com', '/mypage/favicon.svg'), null)
+  assert.equal(mypageRewritePath('mypage.nezastartup.com', '/mypage/og.png'), null)
   assert.equal(mypageRewritePath('mypage.nezastartup.com', '/favicon.svg'), null)
   assert.equal(mypageRewritePath('mypage.nezastartup.com', '/mypage.html'), null)
   assert.equal(mypageRewritePath('mysellos.nezastartup.com', '/'), null)
@@ -323,6 +324,7 @@ test('main-site hosts hide /mypage and preview hosts expose it', () => {
     }
     assert.equal(mypageHiddenOnMainSite(host, '/'), false)
     assert.equal(mypageHiddenOnMainSite(host, '/mypage/favicon.svg'), false)
+    assert.equal(mypageHiddenOnMainSite(host, '/mypage/og.png'), false)
   }
   assert.equal(mypageHiddenOnMainSite('mypage.nezastartup.com', '/mypage'), false)
   assert.equal(mypageHiddenOnMainSite('www.mypage.nezastartup.com', '/'), false)
