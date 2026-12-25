@@ -576,12 +576,83 @@ a {
 [data-tab="modulos"] .mp-modules {
   display: flex;
   flex-direction: column;
-  gap: 8px;
   width: 100%;
 }
-.mp-module-row { display: flex; align-items: center; gap: 8px; }
-.mp-module-row span { width: 8px; height: 8px; border-radius: 999px; flex: none; }
-.mp-module-row p { margin: 0; font-size: 12px; font-weight: 600; color: #14110f; line-height: 1.3; }
+.mp-modules-lead {
+  margin: 0 0 10px;
+  max-width: 196px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #9ca3af;
+}
+.mp-module-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 0;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid #f1f1f3;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.mp-module-row:last-child { border-bottom: 0; }
+.mp-module-chip {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: #f4f4f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.mp-module-icon {
+  width: 16px;
+  height: 16px;
+  display: block;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+.mp-module-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #111827;
+}
+.mp-module-row.is-off .mp-module-name { color: #6b7280; }
+.mp-module-toggle {
+  width: 36px;
+  height: 22px;
+  border-radius: 999px;
+  background: #111111;
+  position: relative;
+  flex: none;
+}
+.mp-module-toggle::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #fff;
+}
+.mp-module-row.is-off .mp-module-toggle { background: #e5e7eb; }
+.mp-module-row.is-off .mp-module-toggle::after {
+  right: auto;
+  left: 3px;
+}
 [data-tab="modulos"] [data-name="Pestaña · Tema · activa"] { background: transparent; filter: none; }
 [data-tab="modulos"] [data-name="Pestaña · Tema · activa"] p { color: #52525b; }
 [data-tab="modulos"] [data-name="Pestaña · Módulos · inactiva"] {
@@ -619,6 +690,10 @@ a {
 [data-shape="square"] [data-name="Confirm"] { border-radius: 2px !important; }
 [data-agenda="off"] [data-name="Agenda card"] { display: none !important; }
 [data-agenda="off"] [data-node-id="830:558"] { justify-content: flex-start; background: #e4e4e7; }
+[data-mod-agenda="off"] [data-name="Pantalla · Tu Negocio (editable)"] [data-name="Link · Agendar cita"],
+[data-mod-agenda="off"] [data-name="Pantalla · Tu Negocio (editable)"] [data-name="Módulo · Agenda tu cita (compacto)"] { display: none !important; }
+[data-mod-whatsapp="off"] [data-name="Pantalla · Tu Negocio (editable)"] [data-name="Link · Escríbenos por WhatsApp"] { display: none !important; }
+[data-mod-ubicacion="off"] [data-name="Pantalla · Tu Negocio (editable)"] [data-name="Link · Cómo llegar"] { display: none !important; }
 
 @keyframes mp-marquee {
   from { transform: translateX(0); }
