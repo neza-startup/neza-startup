@@ -317,7 +317,7 @@ a {
   z-index: 3;
   rotate: 6deg;
 }
-.phone-center { left: 504.36px; top: 65.55px; width: 325.28px; height: 674.015px; z-index: 4; }
+.phone-center { left: 512.36px; top: 65.55px; width: 325.28px; height: 674.015px; z-index: 4; }
 [data-name="Dots"] > div {
   background-size: 28px 28px !important;
   background-repeat: repeat !important;
@@ -333,7 +333,7 @@ a {
 .toast-cita { left: 202px; top: 67px; z-index: 6; }
 .toast-pedido { left: 877.7px; top: 9px; z-index: 6; }
 .toast-catalogo { left: 0; top: 758px; z-index: 6; }
-.toast-resena { left: 539.25px; top: 806px; z-index: 6; }
+.toast-resena { left: 547.25px; top: 806px; z-index: 6; }
 
 .mp-problema {
   position: relative;
