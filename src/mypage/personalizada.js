@@ -1,13 +1,52 @@
 const MODULES = [
-  ['#3B82F6', 'Catálogo de productos'],
-  ['#C2621F', 'Menú digital'],
-  ['#8B5CF6', 'Agenda de citas'],
-  ['#16A34A', 'Botón de WhatsApp'],
-  ['#3B82F6', 'Búsqueda y filtros'],
-  ['#C2621F', 'Reseñas en Google'],
-  ['#DB2777', 'Promociones y cupones'],
-  ['#0D9488', 'Ubicación y horarios'],
-  ['#DB2777', 'Links y redes'],
+  {
+    id: 'catalogo',
+    label: 'Catálogo de productos',
+    color: '#2F6BFF',
+    icon: '/mypage/05-modulos/fa-bag-shopping--d0cf00be.svg',
+    scale: 1.18,
+    on: true,
+  },
+  {
+    id: 'agenda',
+    label: 'Agenda de citas',
+    color: '#8B5CF6',
+    icon: '/mypage/05-modulos/fa-calendar--1ca0f528.svg',
+    scale: 1.16,
+    on: true,
+  },
+  {
+    id: 'menu',
+    label: 'Menú digital',
+    color: '#C2621F',
+    icon: '/mypage/05-modulos/fa-utensils--52470b0e.svg',
+    scale: 1,
+    on: false,
+  },
+  {
+    id: 'ubicacion',
+    label: 'Ubicación y horarios',
+    color: '#0D9488',
+    icon: '/mypage/05-modulos/fa-location-dot--8415f9b5.svg',
+    scale: 1.1,
+    on: true,
+  },
+  {
+    id: 'whatsapp',
+    label: 'Botón de WhatsApp',
+    color: '#16A34A',
+    icon: '/mypage/05-modulos/fa-whatsapp--7c988bfa.svg',
+    scale: 1.18,
+    on: true,
+  },
+  {
+    id: 'resenas',
+    label: 'Reseñas en Google',
+    color: '#C2621F',
+    icon: '/mypage/05-modulos/fa-star--ad3e60fe.svg',
+    scale: 1.18,
+    on: true,
+  },
 ]
 
 const FONTS = {
@@ -22,6 +61,27 @@ const SHAPES = {
   'Shape · Rectos': 'square',
 }
 
+function moduleRow(mod) {
+  const state = mod.on ? '' : ' is-off'
+  const pressed = mod.on ? 'true' : 'false'
+  return `<button type="button" class="mp-module-row${state}" data-module="${mod.id}" aria-pressed="${pressed}">
+    <span class="mp-module-chip" aria-hidden="true">
+      <span class="mp-module-icon" style="background:${mod.color};-webkit-mask-image:url('${mod.icon}');mask-image:url('${mod.icon}');transform:scale(${mod.scale})"></span>
+    </span>
+    <span class="mp-module-name">${mod.label}</span>
+    <span class="mp-module-toggle" aria-hidden="true"></span>
+  </button>`
+}
+
+function setModuleState(section, id, on) {
+  section.dataset[`mod${id[0].toUpperCase()}${id.slice(1)}`] = on ? 'on' : 'off'
+  const row = section.querySelector(`.mp-module-row[data-module="${id}"]`)
+  if (!row) return
+  row.classList.toggle('is-off', !on)
+  row.setAttribute('aria-pressed', on ? 'true' : 'false')
+  if (id === 'agenda') section.dataset.agenda = on ? 'on' : 'off'
+}
+
 export function bindPersonalizada(root) {
   const section = root.querySelector('[data-name="Personalizada K · Shots"]')
   if (!section || section.dataset.bound === '1') return () => {}
@@ -30,18 +90,21 @@ export function bindPersonalizada(root) {
   section.dataset.font = 'moderna'
   section.dataset.shape = ''
   section.dataset.agenda = 'on'
+  MODULES.forEach((mod) => setModuleState(section, mod.id, mod.on))
   section.style.setProperty('--mp-accent', '#2F6BFF')
 
   const card = section.querySelector('[data-node-id="832:297"]')
   if (card && !card.querySelector('.mp-modules')) {
-    ;[...card.children].slice(1).forEach((el) => el.classList.add('mp-tema'))
+    const save = card.querySelector('[data-name="Save"]')
+    ;[...card.children].slice(1).forEach((el) => {
+      if (el !== save) el.classList.add('mp-tema')
+    })
     const panel = document.createElement('div')
     panel.className = 'mp-modules'
     panel.dataset.name = 'Lista · módulos'
-    panel.innerHTML = MODULES.map(([color, label]) => (
-      `<div class="mp-module-row"><span style="background:${color}"></span><p>${label}</p></div>`
-    )).join('')
-    card.appendChild(panel)
+    panel.innerHTML = `<p class="mp-modules-lead">Prende solo los módulos que te sirvan.</p>${MODULES.map(moduleRow).join('')}`
+    if (save) card.insertBefore(panel, save)
+    else card.appendChild(panel)
   }
 
   const swatchRow = section.querySelector('[data-node-id="830:576"]')
@@ -76,7 +139,13 @@ export function bindPersonalizada(root) {
     }
 
     if (event.target.closest('[data-node-id="830:558"]')) {
-      section.dataset.agenda = section.dataset.agenda === 'off' ? 'on' : 'off'
+      setModuleState(section, 'agenda', section.dataset.agenda === 'off')
+      return
+    }
+
+    const row = event.target.closest('.mp-module-row')
+    if (row && section.contains(row)) {
+      setModuleState(section, row.dataset.module, row.classList.contains('is-off'))
       return
     }
 
