@@ -15,7 +15,7 @@ const PLANS = {
       'Links y redes en botones grandes',
       'Botón directo de WhatsApp',
       'Tus colores, logo y estilo',
-      'Hecha a tu medida',
+      'Hecha a tus necesidades',
       'Lista para compartir en tu bio',
     ],
   },

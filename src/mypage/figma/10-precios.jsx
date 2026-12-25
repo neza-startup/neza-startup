@@ -76,7 +76,7 @@ export default function Precios() {
                 Tus colores, logo y estilo
               </p>
             </div>
-            <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-node-id="651:8070" data-name="Check · Hecha a tu medida">
+            <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-node-id="651:8070" data-name="Check · Hecha a tus necesidades">
               <div className="bg-[#111] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:8071" data-name="Check">
                 <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:8072" data-name="Icon · FA check">
                   <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:431" data-name="FA · check">
@@ -85,7 +85,7 @@ export default function Precios() {
                 </div>
               </div>
               <p className="[word-break:break-word] flex-[1_0_0] font-medium leading-[normal] min-w-px not-italic relative text-[#14110f] text-[16px]" data-node-id="651:8074">
-                Hecha a tu medida
+                Hecha a tus necesidades
               </p>
             </div>
             <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-node-id="651:8075" data-name="Check · Lista para compartir en tu bio">
