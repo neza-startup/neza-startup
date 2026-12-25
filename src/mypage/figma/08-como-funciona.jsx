@@ -248,7 +248,7 @@ export default function ComoFunciona() {
                 </div>
                 <div className="bg-[#f4f4f6] content-stretch flex items-start justify-center px-[10.863px] py-[9.777px] relative rounded-[13.036px] shrink-0 w-full" data-node-id="693:341" data-name="Button">
                   <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[13.036px] whitespace-nowrap" data-node-id="693:342">
-                    Ver catálogo
+                    Agendar cita
                   </p>
                 </div>
                 <div className="bg-[#f4f4f6] content-stretch flex items-start justify-center px-[10.863px] py-[9.777px] relative rounded-[13.036px] shrink-0 w-full" data-node-id="693:343" data-name="Button">
@@ -308,7 +308,7 @@ export default function ComoFunciona() {
                 </div>
                 <div className="bg-[#f4f4f6] content-stretch flex items-start justify-center px-[10.863px] py-[9.777px] relative rounded-[13.036px] shrink-0 w-full" data-node-id="693:367" data-name="Button">
                   <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[13.036px] whitespace-nowrap" data-node-id="693:368">
-                    Ver catálogo
+                    Ver menú
                   </p>
                 </div>
                 <div className="bg-[#f4f4f6] content-stretch flex items-start justify-center px-[10.863px] py-[9.777px] relative rounded-[13.036px] shrink-0 w-full" data-node-id="693:369" data-name="Button">
@@ -368,7 +368,7 @@ export default function ComoFunciona() {
                 </div>
                 <div className="bg-[#f4f4f6] content-stretch flex items-start justify-center px-[10.863px] py-[9.777px] relative rounded-[13.036px] shrink-0 w-full" data-node-id="693:393" data-name="Button">
                   <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#111] text-[13.036px] whitespace-nowrap" data-node-id="693:394">
-                    Ver catálogo
+                    Agendar cita
                   </p>
                 </div>
                 <div className="bg-[#f4f4f6] content-stretch flex items-start justify-center px-[10.863px] py-[9.777px] relative rounded-[13.036px] shrink-0 w-full" data-node-id="693:395" data-name="Button">
