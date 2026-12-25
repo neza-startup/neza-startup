@@ -3,7 +3,6 @@ import PhoneCafe from '../figma/02-hero/865-863.jsx'
 import PhoneBarberia from '../figma/02-hero/865-1068.jsx'
 import { WHATSAPP_URL } from '../contact.js'
 
-const dots = '/mypage/02-hero/dots--5fe02047.png'
 const pin = '/mypage/02-hero/fa-location-dot--da124ef0.svg'
 const palette = '/mypage/02-hero/fa-palette--f9f3605c.svg'
 const grid = '/mypage/02-hero/fa-table-cells-large--d54fee4a.svg'
@@ -22,11 +21,6 @@ function Glyph({ src, className }) {
 export default function HeroMobile() {
   return (
     <div className="mp-m-only mp-m-hero">
-      <div className="mp-m-dots" aria-hidden="true">
-        <div className="mp-m-dots-tile" style={{ backgroundImage: `url("${dots}")` }} />
-        <div className="mp-m-dots-fade" />
-        <div className="mp-m-dots-bottom" />
-      </div>
       <div className="mp-m-hero-col">
         <div className="mp-m-pill">
           <p className="mp-m-nowrap">Link en bio personalizado</p>
