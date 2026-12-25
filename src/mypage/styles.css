@@ -1187,7 +1187,8 @@ a {
     width: 36px;
     height: 36px;
     border-radius: 9999px;
-    color: #fff;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
     font-size: 15px;
     font-weight: 700;
     display: flex;
@@ -1195,7 +1196,6 @@ a {
     justify-content: center;
     box-sizing: border-box;
   }
-  .mp-como-tabs button:not(.is-on) .mp-como-num { color: #a1a1aa; }
   .mp-como-label {
     font-size: 12px;
     line-height: 16px;

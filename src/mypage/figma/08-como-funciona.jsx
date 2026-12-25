@@ -84,8 +84,8 @@ export default function ComoFunciona() {
                 <span
                   className="mp-como-num"
                   style={step === index
-                    ? { background: item.fill, border: `1.5px solid ${item.color}`, color: item.color }
-                    : { background: '#f4f4f5' }}
+                    ? { background: '#ffffff', border: `1.5px solid ${item.color}`, color: item.color }
+                    : { background: '#ffffff', border: '1px solid #e5e7eb', color: item.color }}
                 >{item.n}</span>
               </span>
               <span className="mp-como-label">{item.label}</span>
@@ -102,8 +102,8 @@ export default function ComoFunciona() {
         <div className="absolute bg-[#e4e4e7] h-[2px] left-[24px] top-[23px] w-[984px]" data-node-id="693:260" data-name="Línea · riel gris" />
         <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative rounded-[28px] self-stretch" data-node-id="693:261" data-name="Paso 1">
           <div className="content-stretch flex items-center overflow-clip relative shrink-0 w-full" data-node-id="693:262" data-name="Fila · número y línea">
-            <div className="bg-[#16a34a] content-stretch flex items-center justify-center overflow-clip relative rounded-[24px] shrink-0 size-[48px]" data-node-id="693:263" data-name="Círculo · 1">
-              <p className="[word-break:break-word] font-bold leading-none not-italic relative shrink-0 text-[20px] text-white whitespace-nowrap" data-node-id="693:264">
+            <div className="bg-white border border-[#e5e7eb] border-solid content-stretch flex items-center justify-center overflow-clip relative z-[1] rounded-[24px] shrink-0 size-[48px]" data-node-id="693:263" data-name="Círculo · 1">
+              <p className="[word-break:break-word] font-bold leading-none not-italic relative shrink-0 text-[#16a34a] text-[20px] whitespace-nowrap" data-node-id="693:264">
                 1
               </p>
             </div>
@@ -130,8 +130,8 @@ export default function ComoFunciona() {
         </div>
         <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative rounded-[28px] self-stretch" data-node-id="693:276" data-name="Paso 2">
           <div className="content-stretch flex items-center overflow-clip relative shrink-0 w-full" data-node-id="693:277" data-name="Fila · número y línea">
-            <div className="bg-[#c2621f] content-stretch flex items-center justify-center overflow-clip relative rounded-[24px] shrink-0 size-[48px]" data-node-id="693:278" data-name="Círculo · 2">
-              <p className="[word-break:break-word] font-bold leading-none not-italic relative shrink-0 text-[20px] text-white whitespace-nowrap" data-node-id="693:279">
+            <div className="bg-white border border-[#e5e7eb] border-solid content-stretch flex items-center justify-center overflow-clip relative z-[1] rounded-[24px] shrink-0 size-[48px]" data-node-id="693:278" data-name="Círculo · 2">
+              <p className="[word-break:break-word] font-bold leading-none not-italic relative shrink-0 text-[#c2621f] text-[20px] whitespace-nowrap" data-node-id="693:279">
                 2
               </p>
             </div>
@@ -153,8 +153,8 @@ export default function ComoFunciona() {
         </div>
         <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative rounded-[28px] self-stretch" data-node-id="693:292" data-name="Paso 3">
           <div className="content-stretch flex items-center overflow-clip relative shrink-0 w-full" data-node-id="693:293" data-name="Fila · número y línea">
-            <div className="bg-[#3b82f6] content-stretch flex items-center justify-center overflow-clip relative rounded-[24px] shrink-0 size-[48px]" data-node-id="693:294" data-name="Círculo · 3">
-              <p className="[word-break:break-word] font-bold leading-none not-italic relative shrink-0 text-[20px] text-white whitespace-nowrap" data-node-id="693:295">
+            <div className="bg-white border border-[#e5e7eb] border-solid content-stretch flex items-center justify-center overflow-clip relative z-[1] rounded-[24px] shrink-0 size-[48px]" data-node-id="693:294" data-name="Círculo · 3">
+              <p className="[word-break:break-word] font-bold leading-none not-italic relative shrink-0 text-[#3b82f6] text-[20px] whitespace-nowrap" data-node-id="693:295">
                 3
               </p>
             </div>
@@ -186,8 +186,8 @@ export default function ComoFunciona() {
         </div>
         <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative rounded-[28px] self-stretch" data-node-id="693:306" data-name="Paso 4">
           <div className="content-stretch flex items-center overflow-clip relative shrink-0 w-full" data-node-id="693:307" data-name="Fila · número y línea">
-            <div className="bg-[#8b5cf6] content-stretch flex items-center justify-center overflow-clip relative rounded-[24px] shrink-0 size-[48px]" data-node-id="693:308" data-name="Círculo · 4">
-              <p className="[word-break:break-word] font-bold leading-none not-italic relative shrink-0 text-[20px] text-white whitespace-nowrap" data-node-id="693:309">
+            <div className="bg-white border border-[#e5e7eb] border-solid content-stretch flex items-center justify-center overflow-clip relative z-[1] rounded-[24px] shrink-0 size-[48px]" data-node-id="693:308" data-name="Círculo · 4">
+              <p className="[word-break:break-word] font-bold leading-none not-italic relative shrink-0 text-[#8b5cf6] text-[20px] whitespace-nowrap" data-node-id="693:309">
                 4
               </p>
             </div>
