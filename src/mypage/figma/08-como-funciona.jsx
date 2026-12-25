@@ -227,7 +227,7 @@ export default function ComoFunciona() {
           </p>
         </div>
       </div>
-      <div className="bg-[#f4f4f6] border border-[#e4e4e7] border-solid content-stretch flex h-[600px] items-center justify-center overflow-clip relative rounded-[28px] shrink-0 w-full" data-node-id="693:330" data-name="Ilustración · Mini páginas">
+      <div className="bg-[#f4f4f6] border border-[#e4e4e7] border-solid content-stretch flex h-[420px] items-center justify-center overflow-clip relative rounded-[28px] shrink-0 w-full" data-node-id="693:330" data-name="Ilustración · Mini páginas">
         <div className="content-stretch flex gap-[19.2px] items-start relative shrink-0" data-node-id="693:331" data-name="Mini pages">
           <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="693:332" data-name="Mini wrap">
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:333" data-name="Mini page · Barbería (ejemplo)">
@@ -259,7 +259,7 @@ export default function ComoFunciona() {
               </div>
             </div>
           </div>
-          <div className="content-stretch flex flex-col items-start pt-[43.2px] relative shrink-0" data-node-id="693:345" data-name="Mini wrap">
+          <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="693:345" data-name="Mini wrap">
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:346" data-name="Mini page · Relojería (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:347" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(173, 142, 94) 8.3333%, rgb(30, 41, 59) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:348" data-name="Body">
@@ -289,7 +289,7 @@ export default function ComoFunciona() {
               </div>
             </div>
           </div>
-          <div className="content-stretch flex flex-col items-start pt-[86.4px] relative shrink-0" data-node-id="693:358" data-name="Mini wrap">
+          <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="693:358" data-name="Mini wrap">
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:359" data-name="Mini page · Café (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:360" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(194, 98, 31) 8.3333%, rgb(240, 160, 64) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:361" data-name="Body">
@@ -319,7 +319,7 @@ export default function ComoFunciona() {
               </div>
             </div>
           </div>
-          <div className="content-stretch flex flex-col items-start pt-[129.6px] relative shrink-0" data-node-id="693:371" data-name="Mini wrap">
+          <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="693:371" data-name="Mini wrap">
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:372" data-name="Mini page · Boutique (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:373" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(219, 39, 119) 8.3333%, rgb(249, 168, 212) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:374" data-name="Body">
@@ -349,7 +349,7 @@ export default function ComoFunciona() {
               </div>
             </div>
           </div>
-          <div className="content-stretch flex flex-col items-start pt-[172.8px] relative shrink-0" data-node-id="693:384" data-name="Mini wrap">
+          <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="693:384" data-name="Mini wrap">
             <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[30.417px] shadow-[0px_2px_6px_0px_#0000000d,0px_12px_28px_0px_#1111111a] shrink-0 w-[206.4px]" data-node-id="693:385" data-name="Mini page · Consultorio (ejemplo)">
               <div className="h-[93.423px] relative shrink-0 w-full" data-node-id="693:386" style={{ backgroundImage: "linear-gradient(155.43673340537106deg, rgb(13, 148, 136) 8.3333%, rgb(94, 234, 212) 91.667%)" }} data-name="Cover" />
               <div className="content-stretch flex flex-col gap-[8.691px] items-center pb-[19.554px] px-[17.381px] relative shrink-0 w-full" data-node-id="693:387" data-name="Body">

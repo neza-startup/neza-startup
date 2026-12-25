@@ -36,7 +36,7 @@ const MODULES = [
   { dock: 'Ubicación', color: '#0D9488', fill: 'rgba(13, 148, 136, 0.10)', icon: pin, title: 'Ubicación y horarios', body: 'Botón directo a Google Maps y tus horarios.', scale: 1.1 },
   { dock: 'Agenda', color: '#8B5CF6', fill: 'rgba(139, 92, 246, 0.10)', icon: calendar, title: 'Agenda de citas', body: 'Tus clientes eligen día y hora y apartan su cita.', scale: 1.16 },
   { dock: 'Reseñas', color: '#C2621F', fill: 'rgba(194, 98, 31, 0.10)', icon: starDock, title: 'Reseñas en Google', body: 'Invita a tus clientes a dejarte reseñas en Google.', scale: 1.18 },
-  { dock: 'Links', color: '#DB2777', fill: 'rgba(219, 39, 119, 0.10)', icon: link, title: 'Links y redes', body: 'Instagram, Facebook, TikTok y más en botones claros.', scale: 1.18 },
+  { dock: 'Links', color: '#DB2777', fill: 'rgba(219, 39, 119, 0.10)', icon: link, title: 'Links y redes', body: 'Instagram, Facebook, TikTok y más en botones claros.', scale: 1.18, iconScale: 1.22 },
 ]
 
 function ProductCard({ name, price }) {
@@ -312,6 +312,8 @@ export default function ModulosMobile() {
                 background: active.color,
                 WebkitMaskImage: `url(${active.icon})`,
                 maskImage: `url(${active.icon})`,
+                transform: active.iconScale ? `scale(${active.iconScale})` : undefined,
+                transformOrigin: 'center',
               }}
             />
             <div className="mp-m-mod-art" style={{ transform: `scale(${active.scale})` }}>

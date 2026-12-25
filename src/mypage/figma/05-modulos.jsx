@@ -23,7 +23,7 @@ const imgFaWhatsapp2 = '/mypage/05-modulos/fa-whatsapp--30ea43ce.svg';
 const imgFaLink = '/mypage/05-modulos/fa-link--4a3c0cc2.svg';
 
 
-function ModuleCornerIcon({ src, color, name, nodeId }) {
+function ModuleCornerIcon({ src, color, name, nodeId, scale = 1 }) {
   return (
     <span
       aria-hidden="true"
@@ -40,6 +40,8 @@ function ModuleCornerIcon({ src, color, name, nodeId }) {
         maskPosition: 'center',
         WebkitMaskSize: 'contain',
         maskSize: 'contain',
+        transform: scale === 1 ? undefined : `scale(${scale})`,
+        transformOrigin: 'center',
       }}
     />
   );
@@ -476,7 +478,7 @@ export default function ModulosD10Escalonada() {
                 </div>
               </div>
               </div>
-              <ModuleCornerIcon src={imgFaLink} color="#db2777" name="Badge · Links y redes" nodeId="821:12014" />
+              <ModuleCornerIcon src={imgFaLink} color="#db2777" name="Badge · Links y redes" nodeId="821:12014" scale={1.22} />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:12018" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:12019" data-name="Fila · título">
