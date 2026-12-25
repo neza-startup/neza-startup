@@ -10,7 +10,7 @@ const imgFaWhatsapp = '/mypage/08-como-funciona/fa-whatsapp--851f16f3.svg';
 
 const MOBILE_STEPS = [
   { n: '1', label: '1. Idea', color: '#16a34a', fill: '#e8f6ed', title: 'Nos cuentas de tu negocio', body: 'Platicamos por WhatsApp sobre lo que vendes, redes y lo que quieres lograr.' },
-  { n: '2', label: '2. Diseño', color: '#c2621f', fill: '#f9efe9', title: 'Diseñamos tu página', body: 'Armamos tu página personalizada con tus colores, tu logo y tus módulos.' },
+  { n: '2', label: '2. Diseño', color: '#c2621f', fill: '#f9efe9', title: 'Diseñamos tu página', body: 'Hacemos tu página personalizada con tus colores, tu logo y tus módulos.' },
   { n: '3', label: '3. Revisión', color: '#3b82f6', fill: '#ebf3fe', title: 'La revisamos juntos', body: 'Ves cómo va quedando y hacemos los ajustes que sean necesarios.' },
   { n: '4', label: '4. Publicar', color: '#8b5cf6', fill: '#f3effe', title: 'La publicas y la compartes', body: 'Pones tu link en tu bio, en WhatsApp o donde tus clientes te encuentren.' },
 ];
@@ -148,7 +148,7 @@ export default function ComoFunciona() {
           </p>
           <div className="relative shrink-0 size-[10px]" data-node-id="693:290" data-name="Espacio" />
           <p className="[word-break:break-word] font-normal leading-[1.5] min-w-full not-italic relative shrink-0 text-[#5e5750] text-[15.5px] w-[min-content]" data-node-id="693:291">
-            Armamos tu página personalizada con tus colores, tu logo y tus módulos.
+            Hacemos tu página personalizada con tus colores, tu logo y tus módulos.
           </p>
         </div>
         <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px relative rounded-[28px] self-stretch" data-node-id="693:292" data-name="Paso 3">

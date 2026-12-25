@@ -5,7 +5,7 @@ export default function SectionHeader() {
         Una página para cada tipo de negocio
       </p>
       <p className=" font-normal leading-[1.5] min-w-full relative shrink-0 text-[#5e5750] text-[19px] w-[min-content]" data-node-id="860:1998">
-        Estos son ejemplos con datos de muestra. La tuya la armamos personalizada para ti.
+        Estos son ejemplos con datos de muestra. La tuya la hacemos personalizada para ti.
       </p>
     </div>
   );

@@ -13,7 +13,7 @@ const MYPAGE = [
   ['#db2777', 'Módulos', 'Catálogo, agenda y menú según tu giro'],
   ['#0d9488', 'Quién la arma', 'Te la diseñamos y configuramos nosotros'],
   ['#2f6bff', 'Atención', 'En persona en Cuernavaca y CDMX'],
-  ['#ad8e5e', 'Tarjetas NFC', 'Conexión con tarjetas NFC y myReviews'],
+  ['#ad8e5e', 'Tarjetas NFC', 'Conexión con tarjetas NFC y QR'],
   ['#c2621f', 'Dominio', 'Tu propio dominio'],
 ]
 
