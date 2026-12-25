@@ -22,6 +22,29 @@ const imgFaTiktok = '/mypage/05-modulos/fa-tiktok--c282ae8c.svg';
 const imgFaWhatsapp2 = '/mypage/05-modulos/fa-whatsapp--30ea43ce.svg';
 const imgFaLink = '/mypage/05-modulos/fa-link--4a3c0cc2.svg';
 
+
+function ModuleCornerIcon({ src, color, name, nodeId }) {
+  return (
+    <span
+      aria-hidden="true"
+      data-node-id={nodeId}
+      data-name={name}
+      className="absolute left-[16px] top-[16px] size-[22px]"
+      style={{
+        backgroundColor: color,
+        WebkitMaskImage: `url("${src}")`,
+        maskImage: `url("${src}")`,
+        WebkitMaskRepeat: 'no-repeat',
+        maskRepeat: 'no-repeat',
+        WebkitMaskPosition: 'center',
+        maskPosition: 'center',
+        WebkitMaskSize: 'contain',
+        maskSize: 'contain',
+      }}
+    />
+  );
+}
+
 export default function ModulosD10Escalonada() {
   return (
     <div className="mp-desk-swap bg-white content-stretch flex flex-col gap-[56px] items-center px-[80px] py-[72px] relative size-full" data-node-id="821:11758" data-name="Módulos · D10 escalonada">
@@ -63,13 +86,7 @@ export default function ModulosD10Escalonada() {
                   </div>
                 </div>
               </div>
-              <div className="absolute bg-[#3b82f6] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11790" data-name="Badge · Catálogo de productos">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11791" data-name="Icon · FA bag-shopping">
-                  <div className="absolute h-[15.211px] left-[0.95px] top-0 w-[13.309px]" data-node-id="821:11792" data-name="FA · bag-shopping">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaBagShopping1} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaBagShopping1} color="#3b82f6" name="Badge · Catálogo de productos" nodeId="821:11790" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:11794" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:11795" data-name="Fila · título">
@@ -103,13 +120,7 @@ export default function ModulosD10Escalonada() {
                 </div>
               </div>
               </div>
-              <div className="absolute bg-[#16a34a] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11809" data-name="Badge · Botón de WhatsApp">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11810" data-name="Icon · FA whatsapp">
-                  <div className="absolute h-[15.211px] left-[0.95px] top-0 w-[13.309px]" data-node-id="821:11811" data-name="FA · whatsapp">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaWhatsapp1} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaWhatsapp1} color="#16a34a" name="Badge · Botón de WhatsApp" nodeId="821:11809" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:11813" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:11814" data-name="Fila · título">
@@ -139,13 +150,7 @@ export default function ModulosD10Escalonada() {
                 </div>
               </div>
               </div>
-              <div className="absolute bg-[#db2777] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11828" data-name="Badge · Promociones y cupones">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11829" data-name="Icon · FA tag">
-                  <div className="absolute left-0 size-[15.211px] top-0" data-node-id="821:11830" data-name="FA · tag">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaTag} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaTag} color="#db2777" name="Badge · Promociones y cupones" nodeId="821:11828" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:11832" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:11833" data-name="Fila · título">
@@ -208,13 +213,7 @@ export default function ModulosD10Escalonada() {
                 </div>
               </div>
               </div>
-              <div className="absolute bg-[#c2621f] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11871" data-name="Badge · Menú digital">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11872" data-name="Icon · FA utensils">
-                  <div className="absolute left-0 size-[15.211px] top-0" data-node-id="821:11873" data-name="FA · utensils">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaUtensils} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaUtensils} color="#c2621f" name="Badge · Menú digital" nodeId="821:11871" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:11875" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:11876" data-name="Fila · título">
@@ -229,13 +228,7 @@ export default function ModulosD10Escalonada() {
           </div>
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="884:253" data-name="Módulo · Búsqueda y filtros">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="884:254" data-name="Ilustración · Búsqueda y filtros">
-              <div className="absolute bg-[#3b82f6] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="884:263" data-name="Badge · Búsqueda y filtros">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="884:264" data-name="Icon · FA sliders">
-                  <div className="absolute left-0 size-[15.211px] top-0" data-node-id="884:265" data-name="FA · sliders">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaSliders} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaSliders} color="#3b82f6" name="Badge · Búsqueda y filtros" nodeId="884:263" />
               <div className="absolute inset-0 content-stretch flex flex-col gap-[10px] items-center justify-center">
               <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[8px] h-[38px] items-center px-[12px] relative rounded-[99px] shrink-0 w-[304px]" data-node-id="884:255" data-name="Buscador · reloj (ejemplo)">
                 <div className="relative shrink-0 size-[13px]" data-node-id="884:256" data-name="Icon · FA magnifying-glass">
@@ -325,13 +318,7 @@ export default function ModulosD10Escalonada() {
                   </div>
                 </div>
               </div>
-              <div className="absolute bg-[#0d9488] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11917" data-name="Badge · Ubicación y horarios">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11918" data-name="Icon · FA location-dot">
-                  <div className="absolute h-[15.211px] left-[1.91px] top-0 w-[11.408px]" data-node-id="821:11919" data-name="FA · location-dot">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaLocationDot1} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaLocationDot1} color="#0d9488" name="Badge · Ubicación y horarios" nodeId="821:11917" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:11921" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:11922" data-name="Fila · título">
@@ -390,13 +377,7 @@ export default function ModulosD10Escalonada() {
                   </div>
                 </div>
               </div>
-              <div className="absolute bg-[#8b5cf6] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11955" data-name="Badge · Agenda de citas">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11956" data-name="Icon · FA calendar">
-                  <div className="absolute h-[15.211px] left-[0.95px] top-0 w-[13.309px]" data-node-id="821:11957" data-name="FA · calendar">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCalendar} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaCalendar} color="#8b5cf6" name="Badge · Agenda de citas" nodeId="821:11955" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:11959" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:11960" data-name="Fila · título">
@@ -448,13 +429,7 @@ export default function ModulosD10Escalonada() {
                   </p>
                 </div>
               </div>
-              <div className="absolute bg-[#c2621f] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11986" data-name="Badge · Reseñas en Google">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11987" data-name="Icon · FA star">
-                  <div className="absolute h-[13.52px] left-0 top-[0.85px] w-[15.211px]" data-node-id="821:11988" data-name="FA · star">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaStar1} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaStar1} color="#c2621f" name="Badge · Reseñas en Google" nodeId="821:11986" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:11990" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:11991" data-name="Fila · título">
@@ -501,13 +476,7 @@ export default function ModulosD10Escalonada() {
                 </div>
               </div>
               </div>
-              <div className="absolute bg-[#db2777] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:12014" data-name="Badge · Links y redes">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="821:12015" data-name="Icon · FA link">
-                  <div className="absolute h-[13.52px] left-0 top-[0.85px] w-[15.211px]" data-node-id="821:12016" data-name="FA · link">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaLink} />
-                  </div>
-                </div>
-              </div>
+              <ModuleCornerIcon src={imgFaLink} color="#db2777" name="Badge · Links y redes" nodeId="821:12014" />
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="821:12018" data-name="Espacio 20" />
             <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="821:12019" data-name="Fila · título">
