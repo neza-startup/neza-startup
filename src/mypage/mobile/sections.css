@@ -306,6 +306,12 @@
     flex: none;
   }
   .mp-m-dot img { width: 15px; height: 15px; }
+  .mp-m-check {
+    width: 15px;
+    height: 15px;
+    -webkit-mask: url('/mypage/09-comparacion/fa-check--083c4229.svg') center / contain no-repeat;
+    mask: url('/mypage/09-comparacion/fa-check--083c4229.svg') center / contain no-repeat;
+  }
 
   .mp-m-plan {
     position: relative;

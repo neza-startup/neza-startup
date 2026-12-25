@@ -1,20 +1,19 @@
 import { useState } from 'react'
 
-const check = '/mypage/09-comparacion/fa-check--083c4229.svg'
 const checkMuted = '/mypage/09-comparacion/fa-check--be541e1d.svg'
 const minus = '/mypage/09-comparacion/fa-minus--a46ff2b5.svg'
 const xmark = '/mypage/09-comparacion/fa-xmark--aa0ae72e.svg'
 const link = '/mypage/09-comparacion/icon-link--2c3adba4.svg'
 
 const MYPAGE = [
-  ['#2f6bff', 'Links y WhatsApp', 'Tus links y WhatsApp, a un toque'],
-  ['#ad8e5e', 'Redes sociales', 'Íconos de tus redes con tu estilo'],
-  ['#c2621f', 'Diseño', 'Hecho a la medida de tu marca'],
-  ['#db2777', 'Módulos', 'Catálogo, agenda y menú según tu giro'],
-  ['#0d9488', 'Quién la arma', 'Te la diseñamos y configuramos nosotros'],
-  ['#2f6bff', 'Atención', 'En persona en Cuernavaca y CDMX'],
-  ['#ad8e5e', 'Tarjetas NFC', 'Conexión con tarjetas NFC y myReviews'],
-  ['#c2621f', 'Dominio', 'Tu propio dominio'],
+  ['rgba(47, 107, 255, 0.18)', '#7AA2FF', 'Links y WhatsApp', 'Tus links y WhatsApp, a un toque'],
+  ['rgba(173, 142, 94, 0.18)', '#D4B47C', 'Redes sociales', 'Íconos de tus redes con tu estilo'],
+  ['rgba(194, 98, 31, 0.18)', '#E8955A', 'Diseño', 'Hecho a la medida de tu marca'],
+  ['rgba(219, 39, 119, 0.18)', '#F472B6', 'Módulos', 'Catálogo, agenda y menú según tu giro'],
+  ['rgba(13, 148, 136, 0.18)', '#2DD4BF', 'Quién la arma', 'Te la diseñamos y configuramos nosotros'],
+  ['rgba(47, 107, 255, 0.18)', '#7AA2FF', 'Atención', 'En persona en Cuernavaca y CDMX'],
+  ['rgba(173, 142, 94, 0.18)', '#D4B47C', 'Tarjetas NFC', 'Conexión con tarjetas NFC y myReviews'],
+  ['rgba(194, 98, 31, 0.18)', '#E8955A', 'Dominio', 'Tu propio dominio'],
 ]
 
 const LINK = [
@@ -53,9 +52,11 @@ export default function ComparacionMobile() {
             <span className="mp-m-logo"><img alt="" src={link} /></span>
             <h3 className="mp-m-nowrap">myPage</h3>
           </header>
-          {MYPAGE.map(([color, label, value]) => (
+          {MYPAGE.map(([fill, checkColor, label, value]) => (
             <div className="mp-m-row" key={label}>
-              <span className="mp-m-dot" style={{ background: color }}><img alt="" src={check} /></span>
+              <span className="mp-m-dot" style={{ background: fill }}>
+                <span className="mp-m-check" style={{ background: checkColor }} aria-hidden="true" />
+              </span>
               <span>
                 <small>{label}</small>
                 <strong>{value}</strong>
