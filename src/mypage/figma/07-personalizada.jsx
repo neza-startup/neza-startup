@@ -175,7 +175,7 @@ export default function PersonalizadaKShots() {
               Nada de plantillas iguales a las de todos. Tu página se ve y se siente como tu negocio.
             </p>
             <p className=" font-semibold leading-[1.5] min-w-full relative shrink-0 text-[#14110f] text-[19px] w-[min-content]" data-node-id="864:435">
-              Colores, tipografía, logo, dominio y módulos: todo a tus necesidades.
+              Colores, tipografía, logo, dominio y módulos: todo según tus necesidades.
             </p>
           </div>
           <div className="content-start flex flex-wrap gap-[12px] items-start relative shrink-0 w-full" data-node-id="864:436" data-name="Features">

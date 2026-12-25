@@ -9,7 +9,7 @@ const link = '/mypage/09-comparacion/icon-link--2c3adba4.svg'
 const MYPAGE = [
   ['#2f6bff', 'Links y WhatsApp', 'Tus links y WhatsApp, a un toque'],
   ['#ad8e5e', 'Redes sociales', 'Íconos de tus redes con tu estilo'],
-  ['#c2621f', 'Diseño', 'Hecho a tus necesidades'],
+  ['#c2621f', 'Diseño', 'Hecho a las necesidades de tu marca'],
   ['#db2777', 'Módulos', 'Catálogo, agenda y menú según tu giro'],
   ['#0d9488', 'Quién la arma', 'Te la diseñamos y configuramos nosotros'],
   ['#2f6bff', 'Atención', 'En persona en Cuernavaca y CDMX'],

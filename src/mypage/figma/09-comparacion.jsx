@@ -229,7 +229,7 @@ export default function Comparacion() {
                   Diseño
                 </p>
                 <p className="min-w-full relative shrink-0 text-[19px] text-white w-[min-content]" data-node-id="651:7999">
-                  Hecho a tus necesidades
+                  Hecho a las necesidades de tu marca
                 </p>
               </div>
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:8000" data-name="Divisor" />
