@@ -350,13 +350,8 @@ a {
   height: 463px;
   border-radius: 32px;
   overflow: hidden;
-}
-
-.mp-problema-bg {
-  position: absolute;
-  inset: 0;
-  width: 1280px;
-  height: 463px;
+  border: 1px solid #e4e4e7;
+  background: linear-gradient(180deg, #f7f7f8, #f1f1f3);
 }
 
 .slot-hoy { left: 37px; top: 75.5px; width: 544px; height: 312px; z-index: 1; }
@@ -925,7 +920,6 @@ a {
     border: 1px solid #e4e4e7;
     background: linear-gradient(180deg, #f7f7f8, #f1f1f3);
   }
-  .mp-problema-bg { display: none; }
   .mp-problema .slot-hoy,
   .mp-problema .slot-arrow,
   .mp-problema .slot-solucion { position: relative; left: auto; top: auto; width: 100%; height: auto; }
