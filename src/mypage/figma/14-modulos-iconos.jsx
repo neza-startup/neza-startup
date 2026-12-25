@@ -16,7 +16,7 @@ export default function ModulosIconos() {
           Todo lo que tu negocio necesita
         </p>
         <p className=" font-normal leading-[1.5] min-w-full relative shrink-0 text-[#52525b] text-[19px] w-[min-content]" data-node-id="823:258">
-          Los módulos que sí te sirven, hechos a tu medida.
+          Los módulos que sí te sirven, hechos a tus necesidades.
         </p>
       </div>
       <div className="content-stretch flex flex-col gap-[52px] items-center relative shrink-0 w-full" data-node-id="823:259" data-name="Módulos · íconos">

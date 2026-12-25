@@ -11,7 +11,7 @@ const ITEMS = [
   },
   {
     q: '¿En qué se diferencia de un link en bio normal?',
-    a: 'Un link en bio junta tus redes. myPage se diseña a la medida de tu negocio: catálogo, agenda, menú, reseñas, ubicación y WhatsApp, con tus colores y tu estilo. También se conecta con tarjetas NFC y QR.',
+    a: 'Un link en bio junta tus redes. myPage se diseña a tus necesidades: catálogo, agenda, menú, reseñas, ubicación y WhatsApp, con tus colores y tu estilo. También se conecta con tarjetas NFC y QR.',
   },
   {
     q: '¿Puedo pedir algo que no veo en la lista?',

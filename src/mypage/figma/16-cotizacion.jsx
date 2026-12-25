@@ -76,7 +76,7 @@ export default function Cotizacion() {
               Cuándo la quieres lista
             </p>
           </div>
-          <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-[247px]" data-node-id="738:296" data-name="Check · Tu cotización a tu medid">
+          <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-[350px]" data-node-id="738:296" data-name="Check · Tu cotización según tus necesidades">
             <div className="bg-[#111] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="738:297" data-name="Check">
               <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="738:298" data-name="Icon · FA check">
                 <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="738:299" data-name="FA · check">
@@ -85,7 +85,7 @@ export default function Cotizacion() {
               </div>
             </div>
             <p className="[word-break:break-word] flex-[1_0_0] font-medium leading-[normal] min-w-px not-italic relative text-[#14110f] text-[17px]" data-node-id="738:301">
-              Tu cotización a tu medida
+              Tu cotización según tus necesidades
             </p>
           </div>
         </div>
