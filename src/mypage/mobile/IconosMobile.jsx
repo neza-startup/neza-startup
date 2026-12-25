@@ -25,7 +25,7 @@ export default function IconosMobile() {
     <div className="mp-m-only mp-m-icons">
       <header className="mp-m-head">
         <h2>Todo lo que tu negocio necesita</h2>
-        <p>Los módulos que sí te sirven, hechos a tu medida.</p>
+        <p>Los módulos que sí te sirven, hechos a tus necesidades.</p>
       </header>
       <ul className="mp-m-icon-grid">
         {ITEMS.map(([src, label]) => (

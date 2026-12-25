@@ -30,7 +30,7 @@ export default function HeroMobile() {
           <span className="mp-m-highlight mp-m-nowrap">una sola página</span>
         </h1>
         <p className="mp-m-sub">
-          Todos tus links, catálogo y agenda en una página hecha a tu medida.
+          Tu página personalizada con todos tus links, tu catálogo, tu agenda y lo que tu negocio necesite.
         </p>
         <div className="mp-m-trust">
           <div>
