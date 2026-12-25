@@ -97,10 +97,10 @@ function ColorPrincipalSwatchesK({ className }) {
           </div>
         </div>
       </div>
-      <button className="bg-[#ad8e5e] block cursor-pointer relative rounded-[999px] shrink-0 size-[32px]" data-node-id="830:572" data-name="Swatch · Dorado #AD8E5E" />
-      <button className="bg-[#c2621f] block cursor-pointer relative rounded-[999px] shrink-0 size-[32px]" data-node-id="830:573" data-name="Swatch · Cobre #C2621F" />
-      <button className="bg-[#db2777] block cursor-pointer relative rounded-[999px] shrink-0 size-[32px]" data-node-id="830:574" data-name="Swatch · Rosa #DB2777" />
-      <button className="bg-[#0d9488] block cursor-pointer relative rounded-[999px] shrink-0 size-[32px]" data-node-id="830:575" data-name="Swatch · Verde azulado #0D9488" />
+      <button className="bg-[#ad8e5e] content-stretch cursor-pointer flex items-center justify-center relative rounded-[999px] shrink-0 size-[32px]" data-node-id="830:572" data-name="Swatch · Dorado #AD8E5E" />
+      <button className="bg-[#c2621f] content-stretch cursor-pointer flex items-center justify-center relative rounded-[999px] shrink-0 size-[32px]" data-node-id="830:573" data-name="Swatch · Cobre #C2621F" />
+      <button className="bg-[#db2777] content-stretch cursor-pointer flex items-center justify-center relative rounded-[999px] shrink-0 size-[32px]" data-node-id="830:574" data-name="Swatch · Rosa #DB2777" />
+      <button className="bg-[#0d9488] content-stretch cursor-pointer flex items-center justify-center relative rounded-[999px] shrink-0 size-[32px]" data-node-id="830:575" data-name="Swatch · Verde azulado #0D9488" />
     </div>
   );
 }

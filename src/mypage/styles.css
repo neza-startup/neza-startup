@@ -552,6 +552,15 @@ a {
 .mp-swatch-on {
   box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--mp-accent, #2f6bff);
 }
+[data-name^="Swatch"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+[data-name^="Swatch"] [data-name="Icon · FA check"] {
+  pointer-events: none;
+}
 [data-name="Pantalla · Tu Negocio (editable)"] [class*="bg-[#2f6bff]"] {
   background-color: var(--mp-accent, #2f6bff) !important;
 }
