@@ -33,10 +33,10 @@ export default function ModulosD10Escalonada() {
           Cada módulo, personalizado para tu negocio.
         </p>
       </div>
-      <div className="h-[940px] relative shrink-0 w-full" data-node-id="821:11764" data-name="Módulos · masonry boxy">
-        <div className="absolute content-stretch flex flex-col gap-[24px] items-start left-0 top-[-20px] w-[410.667px]" data-node-id="821:11765" data-name="Columna 1">
+      <div className="content-stretch flex gap-[24px] items-start relative shrink-0 w-full" data-node-id="821:11764" data-name="Módulos · masonry boxy">
+        <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-[410.667px]" data-node-id="821:11765" data-name="Columna 1">
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11766" data-name="Módulo · Catálogo de productos">
-            <div className="bg-[#f8f8f9] h-[140px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11767" data-name="Ilustración · Catálogo de productos">
+            <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11767" data-name="Ilustración · Catálogo de productos">
               <div className="absolute inset-0 content-stretch flex items-center justify-center" data-node-id="821:11768" data-name="Mini catálogo (ejemplo)">
                 <div className="content-stretch flex items-start relative shrink-0" data-node-id="821:11769" data-name="Fila 1">
                   <div className="bg-white border border-[#e4e4e7] border-solid content-stretch drop-shadow-[0px_2px_4px_#14120f0a] flex flex-col gap-[6px] items-start p-[8px] relative rounded-[12px] shrink-0 w-[110px]" data-node-id="821:11770" data-name="Producto · Producto uno (ejemplo)">
@@ -83,8 +83,9 @@ export default function ModulosD10Escalonada() {
             </p>
           </div>
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11799" data-name="Módulo · Botón de WhatsApp">
-            <div className="bg-[#f8f8f9] h-[155px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11800" data-name="Ilustración · Botón de WhatsApp">
-              <div className="absolute content-stretch flex flex-col gap-[8px] items-center left-[114.33px] top-[43px]" data-node-id="821:11801" data-name="Mini chat (ejemplo)">
+            <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11800" data-name="Ilustración · Botón de WhatsApp">
+              <div className="absolute inset-0 content-stretch flex items-center justify-center" data-node-id="821:11801" data-name="Mini chat (ejemplo)">
+              <div className="content-stretch flex flex-col gap-[8px] items-center relative shrink-0">
                 <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center px-[12px] py-[6px] relative rounded-[14px] shrink-0" data-node-id="821:11802" data-name="Mensaje de ejemplo">
                   <p className="[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#14110f] text-[11.5px] whitespace-nowrap" data-node-id="821:11803">
                     Hola, ¿tienen lugar hoy?
@@ -100,6 +101,7 @@ export default function ModulosD10Escalonada() {
                     Abrir WhatsApp
                   </p>
                 </div>
+              </div>
               </div>
               <div className="absolute bg-[#16a34a] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11809" data-name="Badge · Botón de WhatsApp">
                 <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11810" data-name="Icon · FA whatsapp">
@@ -121,8 +123,9 @@ export default function ModulosD10Escalonada() {
             </p>
           </div>
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11818" data-name="Módulo · Promociones y cupones">
-            <div className="bg-[#f8f8f9] h-[155px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11819" data-name="Ilustración · Promociones y cupones">
-              <div className="absolute bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center left-[87.83px] overflow-clip rounded-[12px] top-[51px]" data-node-id="821:11820" data-name="Cupón (ejemplo)">
+            <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11819" data-name="Ilustración · Promociones y cupones">
+              <div className="absolute inset-0 content-stretch flex items-center justify-center">
+              <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center overflow-clip relative rounded-[12px] shrink-0" data-node-id="821:11820" data-name="Cupón (ejemplo)">
                 <div className="[word-break:break-word] bg-[#fbe9f1] content-stretch flex flex-col h-[51px] items-center justify-center leading-[normal] not-italic px-[14px] py-[8px] relative shrink-0 w-[87px] whitespace-nowrap" data-node-id="821:11821" data-name="Cupón izquierda">
                   <p className=" font-bold relative shrink-0 text-[#db2777] text-[20px] tracking-[-0.2px]" data-node-id="821:11822">
                     10%
@@ -134,6 +137,7 @@ export default function ModulosD10Escalonada() {
                     Código: ABC123
                   </p>
                 </div>
+              </div>
               </div>
               <div className="absolute bg-[#db2777] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:11828" data-name="Badge · Promociones y cupones">
                 <div className="relative shrink-0 size-[15.211px]" data-node-id="821:11829" data-name="Icon · FA tag">
@@ -155,7 +159,7 @@ export default function ModulosD10Escalonada() {
             </p>
           </div>
         </div>
-        <div className="absolute content-stretch flex flex-col gap-[24px] items-start left-[434.67px] top-[20px] w-[410.667px]" data-node-id="821:11837" data-name="Columna 2">
+        <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-[410.667px]" data-node-id="821:11837" data-name="Columna 2">
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11838" data-name="Módulo · Menú digital">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11839" data-name="Ilustración · Menú digital">
               <div className="absolute inset-0 content-stretch flex items-center justify-center" data-node-id="821:11840" data-name="Mini menú (ejemplo)">
@@ -225,7 +229,15 @@ export default function ModulosD10Escalonada() {
           </div>
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="884:253" data-name="Módulo · Búsqueda y filtros">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="884:254" data-name="Ilustración · Búsqueda y filtros">
-              <div className="absolute bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[8px] h-[38px] items-center left-[66px] px-[12px] rounded-[99px] top-[45px] w-[304px]" data-node-id="884:255" data-name="Buscador · reloj (ejemplo)">
+              <div className="absolute bg-[#3b82f6] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="884:263" data-name="Badge · Búsqueda y filtros">
+                <div className="relative shrink-0 size-[15.211px]" data-node-id="884:264" data-name="Icon · FA sliders">
+                  <div className="absolute left-0 size-[15.211px] top-0" data-node-id="884:265" data-name="FA · sliders">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaSliders} />
+                  </div>
+                </div>
+              </div>
+              <div className="absolute inset-0 content-stretch flex flex-col gap-[10px] items-center justify-center">
+              <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[8px] h-[38px] items-center px-[12px] relative rounded-[99px] shrink-0 w-[304px]" data-node-id="884:255" data-name="Buscador · reloj (ejemplo)">
                 <div className="relative shrink-0 size-[13px]" data-node-id="884:256" data-name="Icon · FA magnifying-glass">
                   <div className="absolute left-0 size-[13px] top-0" data-node-id="884:257" data-name="FA · magnifying-glass">
                     <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaMagnifyingGlass} />
@@ -241,14 +253,7 @@ export default function ModulosD10Escalonada() {
                   </p>
                 </div>
               </div>
-              <div className="absolute bg-[#3b82f6] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="884:263" data-name="Badge · Búsqueda y filtros">
-                <div className="relative shrink-0 size-[15.211px]" data-node-id="884:264" data-name="Icon · FA sliders">
-                  <div className="absolute left-0 size-[15.211px] top-0" data-node-id="884:265" data-name="FA · sliders">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaSliders} />
-                  </div>
-                </div>
-              </div>
-              <div className="absolute content-stretch flex gap-[8px] h-[28px] items-center left-[66px] overflow-clip top-[93px] w-[304px]" data-node-id="884:267" data-name="Filtros · fila">
+              <div className="content-stretch flex gap-[8px] h-[28px] items-center overflow-clip relative shrink-0 w-[304px]" data-node-id="884:267" data-name="Filtros · fila">
                 <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[5px] h-[28px] items-center justify-center overflow-clip pl-[7.2px] pr-[8.8px] relative rounded-[99px] shrink-0" data-node-id="884:268" data-name="Chip · Precio · dropdown">
                   <p className="[word-break:break-word] font-medium leading-[normal] not-italic relative shrink-0 text-[#27272a] text-[12px] whitespace-nowrap" data-node-id="884:269">
                     Precio
@@ -277,6 +282,7 @@ export default function ModulosD10Escalonada() {
                     <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSwitchOn} />
                   </div>
                 </div>
+              </div>
               </div>
             </div>
             <div className="h-[16px] relative shrink-0 w-px" data-node-id="884:294" data-name="Espacio 20" />
@@ -339,8 +345,8 @@ export default function ModulosD10Escalonada() {
             </p>
           </div>
         </div>
-        <div className="absolute content-stretch flex flex-col gap-[24px] items-start left-[869.33px] top-[30px] w-[410.667px]" data-node-id="821:11926" data-name="Columna 3">
-          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[30px]" data-node-id="821:11927" data-name="Módulo · Agenda de citas">
+        <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-[410.667px]" data-node-id="821:11926" data-name="Columna 3">
+          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11927" data-name="Módulo · Agenda de citas">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11928" data-name="Ilustración · Agenda de citas">
               <div className="absolute inset-0 content-stretch flex flex-col gap-[12px] items-center justify-center" data-node-id="821:11929" data-name="Mini agenda (ejemplo)">
                 <div className="[word-break:break-word] content-stretch flex gap-[6px] items-center leading-[normal] not-italic relative shrink-0 whitespace-nowrap" data-node-id="821:11931" data-name="Días">
@@ -463,7 +469,8 @@ export default function ModulosD10Escalonada() {
           </div>
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11995" data-name="Módulo · Links y redes">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11996" data-name="Ilustración · Links y redes">
-              <div className="absolute content-stretch flex gap-[10px] items-center left-[97.33px] top-[63.5px]" data-node-id="821:11997" data-name="Mini redes (ejemplo)">
+              <div className="absolute inset-0 content-stretch flex items-center justify-center" data-node-id="821:11997" data-name="Mini redes (ejemplo)">
+              <div className="content-stretch flex gap-[10px] items-center relative shrink-0">
                 <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center justify-center relative rounded-[99px] shrink-0 size-[40px]" data-node-id="821:11998" data-name="Círculo · instagram">
                   <div className="relative shrink-0 size-[17px]" data-node-id="821:11999" data-name="Icon · FA instagram">
                     <div className="absolute h-[17px] left-[1.06px] top-0 w-[14.875px]" data-node-id="821:12000" data-name="FA · instagram">
@@ -492,6 +499,7 @@ export default function ModulosD10Escalonada() {
                     </div>
                   </div>
                 </div>
+              </div>
               </div>
               <div className="absolute bg-[#db2777] content-stretch flex items-center justify-center left-[15px] rounded-[8.947px] size-[34px] top-[15px]" data-node-id="821:12014" data-name="Badge · Links y redes">
                 <div className="relative shrink-0 size-[15.211px]" data-node-id="821:12015" data-name="Icon · FA link">
