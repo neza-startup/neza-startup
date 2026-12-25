@@ -4,32 +4,7 @@ const imgFaCheck1 = '/mypage/09-comparacion/fa-check--ba2cee8c.svg';
 const imgFaMinus = '/mypage/09-comparacion/fa-minus--a46ff2b5.svg';
 const imgIconLink = '/mypage/09-comparacion/icon-link--2c3adba4.svg';
 const imgFaCheck2 = '/mypage/09-comparacion/fa-check--083c4229.svg';
-
-function SoftCheck({ fill, check, nodeId, iconNodeId, glyphNodeId, name }) {
-  return (
-    <div className="content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" style={{ background: fill }} data-node-id={nodeId} data-name={name}>
-      <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id={iconNodeId} data-name="Icon · FA check">
-        <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id={glyphNodeId} data-name="FA · check">
-          <span
-            aria-hidden="true"
-            className="absolute block inset-0"
-            style={{
-              backgroundColor: check,
-              WebkitMaskImage: `url("${imgFaCheck2}")`,
-              maskImage: `url("${imgFaCheck2}")`,
-              WebkitMaskRepeat: 'no-repeat',
-              maskRepeat: 'no-repeat',
-              WebkitMaskPosition: 'center',
-              maskPosition: 'center',
-              WebkitMaskSize: 'contain',
-              maskSize: 'contain',
-            }}
-          />
-        </div>
-      </div>
-    </div>
-  );
-}
+const imgFaCheck3 = '/mypage/09-comparacion/fa-check--55aac74d.svg';
 
 export default function Comparacion() {
   return (
@@ -206,7 +181,13 @@ export default function Comparacion() {
               </div>
             </div>
             <div className="content-stretch flex gap-[16px] items-center py-[14px] relative shrink-0 w-full" data-node-id="651:7977" data-name="Fila · Links y WhatsApp">
-              <SoftCheck fill="rgba(47, 107, 255, 0.18)" check="#7AA2FF" nodeId="651:7978" iconNodeId="651:7979" glyphNodeId="703:409" name="Check · #2F6BFF" />
+              <div className="bg-[#2f6bff] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:7978" data-name="Check · #2F6BFF">
+                <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:7979" data-name="Icon · FA check">
+                  <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:409" data-name="FA · check">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCheck2} />
+                  </div>
+                </div>
+              </div>
               <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-semibold gap-[3px] items-start leading-[normal] min-w-px not-italic relative" data-node-id="651:7981" data-name="Texto">
                 <p className="relative shrink-0 text-[#a1a1aa] text-[13px] whitespace-nowrap" data-node-id="651:7982">
                   Links y WhatsApp
@@ -218,7 +199,13 @@ export default function Comparacion() {
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:7984" data-name="Divisor · encabezado" />
             </div>
             <div className="content-stretch flex gap-[16px] items-center py-[14px] relative shrink-0 w-full" data-node-id="651:7985" data-name="Fila · Redes sociales">
-              <SoftCheck fill="rgba(173, 142, 94, 0.18)" check="#D4B47C" nodeId="651:7986" iconNodeId="651:7987" glyphNodeId="703:411" name="Check · #AD8E5E" />
+              <div className="bg-[#ad8e5e] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:7986" data-name="Check · #AD8E5E">
+                <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:7987" data-name="Icon · FA check">
+                  <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:411" data-name="FA · check">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCheck3} />
+                  </div>
+                </div>
+              </div>
               <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-semibold gap-[3px] items-start leading-[normal] min-w-px not-italic relative" data-node-id="651:7989" data-name="Texto">
                 <p className="relative shrink-0 text-[#a1a1aa] text-[13px] whitespace-nowrap" data-node-id="651:7990">
                   Redes sociales
@@ -230,7 +217,13 @@ export default function Comparacion() {
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:7992" data-name="Divisor" />
             </div>
             <div className="content-stretch flex gap-[16px] items-center py-[14px] relative shrink-0 w-full" data-node-id="651:7993" data-name="Fila · Diseño">
-              <SoftCheck fill="rgba(194, 98, 31, 0.18)" check="#E8955A" nodeId="651:7994" iconNodeId="651:7995" glyphNodeId="703:413" name="Check · #C2621F" />
+              <div className="bg-[#c2621f] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:7994" data-name="Check · #C2621F">
+                <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:7995" data-name="Icon · FA check">
+                  <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:413" data-name="FA · check">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCheck2} />
+                  </div>
+                </div>
+              </div>
               <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-semibold gap-[3px] items-start leading-[normal] min-w-px not-italic relative" data-node-id="651:7997" data-name="Texto">
                 <p className="relative shrink-0 text-[#a1a1aa] text-[13px] whitespace-nowrap" data-node-id="651:7998">
                   Diseño
@@ -242,7 +235,13 @@ export default function Comparacion() {
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:8000" data-name="Divisor" />
             </div>
             <div className="content-stretch flex gap-[16px] items-center py-[14px] relative shrink-0 w-full" data-node-id="651:8001" data-name="Fila · Módulos">
-              <SoftCheck fill="rgba(219, 39, 119, 0.18)" check="#F472B6" nodeId="651:8002" iconNodeId="651:8003" glyphNodeId="703:415" name="Check · #DB2777" />
+              <div className="bg-[#db2777] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:8002" data-name="Check · #DB2777">
+                <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:8003" data-name="Icon · FA check">
+                  <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:415" data-name="FA · check">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCheck2} />
+                  </div>
+                </div>
+              </div>
               <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-semibold gap-[3px] items-start leading-[normal] min-w-px not-italic relative" data-node-id="651:8005" data-name="Texto">
                 <p className="relative shrink-0 text-[#a1a1aa] text-[13px] whitespace-nowrap" data-node-id="651:8006">
                   Módulos
@@ -254,7 +253,13 @@ export default function Comparacion() {
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:8008" data-name="Divisor" />
             </div>
             <div className="content-stretch flex gap-[16px] items-center py-[14px] relative shrink-0 w-full" data-node-id="651:8009" data-name="Fila · Quién la arma">
-              <SoftCheck fill="rgba(13, 148, 136, 0.18)" check="#2DD4BF" nodeId="651:8010" iconNodeId="651:8011" glyphNodeId="703:417" name="Check · #0D9488" />
+              <div className="bg-[#0d9488] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:8010" data-name="Check · #0D9488">
+                <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:8011" data-name="Icon · FA check">
+                  <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:417" data-name="FA · check">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCheck2} />
+                  </div>
+                </div>
+              </div>
               <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-semibold gap-[3px] items-start leading-[normal] min-w-px not-italic relative" data-node-id="651:8013" data-name="Texto">
                 <p className="relative shrink-0 text-[#a1a1aa] text-[13px] whitespace-nowrap" data-node-id="651:8014">
                   Quién la arma
@@ -266,7 +271,13 @@ export default function Comparacion() {
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:8016" data-name="Divisor" />
             </div>
             <div className="content-stretch flex gap-[16px] items-center py-[14px] relative shrink-0 w-full" data-node-id="651:8017" data-name="Fila · Atención">
-              <SoftCheck fill="rgba(47, 107, 255, 0.18)" check="#7AA2FF" nodeId="651:8018" iconNodeId="651:8019" glyphNodeId="703:419" name="Check · #2F6BFF" />
+              <div className="bg-[#2f6bff] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:8018" data-name="Check · #2F6BFF">
+                <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:8019" data-name="Icon · FA check">
+                  <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:419" data-name="FA · check">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCheck2} />
+                  </div>
+                </div>
+              </div>
               <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-semibold gap-[3px] items-start leading-[normal] min-w-px not-italic relative" data-node-id="651:8021" data-name="Texto">
                 <p className="relative shrink-0 text-[#a1a1aa] text-[13px] whitespace-nowrap" data-node-id="651:8022">
                   Atención
@@ -278,7 +289,13 @@ export default function Comparacion() {
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:8024" data-name="Divisor" />
             </div>
             <div className="content-stretch flex gap-[16px] items-center py-[14px] relative shrink-0 w-full" data-node-id="651:8025" data-name="Fila · Tarjetas NFC">
-              <SoftCheck fill="rgba(173, 142, 94, 0.18)" check="#D4B47C" nodeId="651:8026" iconNodeId="651:8027" glyphNodeId="703:421" name="Check · #AD8E5E" />
+              <div className="bg-[#ad8e5e] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:8026" data-name="Check · #AD8E5E">
+                <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:8027" data-name="Icon · FA check">
+                  <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:421" data-name="FA · check">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCheck2} />
+                  </div>
+                </div>
+              </div>
               <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-semibold gap-[3px] items-start leading-[normal] min-w-px not-italic relative" data-node-id="651:8029" data-name="Texto">
                 <p className="relative shrink-0 text-[#a1a1aa] text-[13px] whitespace-nowrap" data-node-id="651:8030">
                   Tarjetas NFC
@@ -290,7 +307,13 @@ export default function Comparacion() {
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:8032" data-name="Divisor" />
             </div>
             <div className="content-stretch flex gap-[16px] items-center py-[14px] relative shrink-0 w-full" data-node-id="651:8033" data-name="Fila · Dominio">
-              <SoftCheck fill="rgba(194, 98, 31, 0.18)" check="#E8955A" nodeId="651:8034" iconNodeId="651:8035" glyphNodeId="703:423" name="Check · #C2621F" />
+              <div className="bg-[#c2621f] content-stretch flex items-center justify-center relative rounded-[999px] shrink-0 size-[26px]" data-node-id="651:8034" data-name="Check · #C2621F">
+                <div className="overflow-clip relative shrink-0 size-[15px]" data-node-id="651:8035" data-name="Icon · FA check">
+                  <div className="absolute h-[11.875px] left-[2.3px] top-[1.56px] w-[10.391px]" data-node-id="703:423" data-name="FA · check">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaCheck2} />
+                  </div>
+                </div>
+              </div>
               <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-semibold gap-[3px] items-start leading-[normal] min-w-px not-italic relative" data-node-id="651:8037" data-name="Texto">
                 <p className="relative shrink-0 text-[#a1a1aa] text-[13px] whitespace-nowrap" data-node-id="651:8038">
                   Dominio
