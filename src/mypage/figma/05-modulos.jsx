@@ -120,7 +120,7 @@ export default function ModulosD10Escalonada() {
               Te escriben con el mensaje ya listo.
             </p>
           </div>
-          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[15px]" data-node-id="821:11818" data-name="Módulo · Promociones y cupones">
+          <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full" data-node-id="821:11818" data-name="Módulo · Promociones y cupones">
             <div className="bg-[#f8f8f9] h-[155px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11819" data-name="Ilustración · Promociones y cupones">
               <div className="absolute bg-white border border-[#e4e4e7] border-solid content-stretch flex items-center left-[87.83px] overflow-clip rounded-[12px] top-[51px]" data-node-id="821:11820" data-name="Cupón (ejemplo)">
                 <div className="[word-break:break-word] bg-[#fbe9f1] content-stretch flex flex-col h-[51px] items-center justify-center leading-[normal] not-italic px-[14px] py-[8px] relative shrink-0 w-[87px] whitespace-nowrap" data-node-id="821:11821" data-name="Cupón izquierda">
@@ -343,9 +343,6 @@ export default function ModulosD10Escalonada() {
           <div className="bg-white border border-[#e4e4e7] border-solid content-stretch flex flex-col items-start overflow-clip pb-[24px] pt-[16px] px-[12px] relative rounded-[20px] shadow-[0px_8px_24px_0px_#14120f0a] shrink-0 w-full mt-[30px]" data-node-id="821:11927" data-name="Módulo · Agenda de citas">
             <div className="bg-[#f8f8f9] h-[167px] relative rounded-[12px] shrink-0 w-full" data-node-id="821:11928" data-name="Ilustración · Agenda de citas">
               <div className="absolute inset-0 content-stretch flex flex-col gap-[12px] items-center justify-center" data-node-id="821:11929" data-name="Mini agenda (ejemplo)">
-                <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#52525b] text-[11px] whitespace-nowrap" data-node-id="821:11930">
-                  Diciembre
-                </p>
                 <div className="[word-break:break-word] content-stretch flex gap-[6px] items-center leading-[normal] not-italic relative shrink-0 whitespace-nowrap" data-node-id="821:11931" data-name="Días">
                   <div className="bg-white border border-[#e4e4e7] border-solid content-stretch drop-shadow-[0px_2px_3px_#14120f0a] flex flex-col h-[54px] items-center justify-center relative rounded-[12px] shrink-0 w-[46px]" data-node-id="821:11932" data-name="Día · Lun">
                     <p className=" font-normal relative shrink-0 text-[#a1a1aa] text-[10px]" data-node-id="821:11933">

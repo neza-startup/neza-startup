@@ -161,7 +161,6 @@ function MiniAgenda() {
   const days = [['Lun', '14'], ['Mar', '15', true], ['Mié', '16']]
   return (
     <div className="mp-m-mod-stack">
-      <p className="mp-m-mod-agenda-label">Diciembre</p>
       <div className="mp-m-mod-days">
         {days.map(([label, num, on]) => (
           <div key={label} className={on ? 'mp-m-mod-day is-on' : 'mp-m-mod-day'}>
