@@ -301,7 +301,7 @@ export default function Comparacion() {
                   Tarjetas NFC
                 </p>
                 <p className="min-w-full relative shrink-0 text-[19px] text-white w-[min-content]" data-node-id="651:8031">
-                  Conexión con tarjetas NFC y myReviews
+                  Conexión con tarjetas NFC y QR
                 </p>
               </div>
               <div className="absolute bg-[#2a2a2a] h-px left-0 right-0 top-0" data-node-id="651:8032" data-name="Divisor" />
