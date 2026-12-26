@@ -80,6 +80,7 @@ export default function ComparacionMobile() {
           ))}
         </article>
       )}
+      <p className="mp-m-note">Las funciones y módulos pueden variar según el plan y las necesidades de tu negocio.</p>
     </div>
   )
 }
