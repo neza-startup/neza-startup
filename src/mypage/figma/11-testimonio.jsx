@@ -1,3 +1,5 @@
+import ExternalArrow from '../ExternalArrow.jsx';
+
 const imgLogoElPadrinoRelojero = '/mypage/11-testimonio/logo-el-padrino-relojero--fa0a90f7.png';
 const imgIconFaBrandsInstagram = '/mypage/11-testimonio/icon-fa-brands-instagram--f637aa8f.svg';
 const imgIconFaArrowUpRightFromSquare = '/mypage/11-testimonio/icon-fa-arrow-up-right-from-square--5f7b16ec.svg';
@@ -70,8 +72,9 @@ export default function TestimoniosElPadrinoRelojero() {
                   <span className="mp-giro-sitio-sep" data-node-id="891:546" aria-hidden="true">
                     |
                   </span>
-                  <a href="https://elpadrinorelojero.com" target="_blank" rel="noreferrer" className="[text-underline-position:from-font] decoration-from-font decoration-solid font-medium relative shrink-0 text-[#14110f] underline" data-node-id="891:547">
-                    elpadrinorelojero.com&#8599;
+                  <a href="https://elpadrinorelojero.com" target="_blank" rel="noreferrer" className="mp-giro-sitio-url font-medium relative shrink-0 text-[#14110f]" data-node-id="891:547">
+                    <span className="mp-giro-sitio-url-text">elpadrinorelojero.com</span>
+                    <ExternalArrow />
                   </a>
                 </span>
               </div>

@@ -92,8 +92,8 @@ export default function HeroMobile() {
         </div>
         <div className="mp-m-ctas">
           <a className="mp-m-cta mp-m-cta-dark" href="https://wa.me/527774447232" target="_blank" rel="noreferrer">
-            <Glyph src={wa} className="mp-m-cta-icon" />
             <span className="mp-m-nowrap">Quiero mi página</span>
+            <Glyph src={wa} className="mp-m-cta-icon" />
           </a>
           <a className="mp-m-cta mp-m-cta-light" href="#ejemplos">
             <span className="mp-m-nowrap">Ver ejemplos</span>

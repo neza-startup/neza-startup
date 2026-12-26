@@ -1,10 +1,13 @@
 import { NAV_LINKS } from '../navLinks.js'
+import { MAPS_URL } from '../contact.js'
+import ExternalArrow from '../ExternalArrow.jsx'
 
 const star = '/mypage/01-nav/icon-star-neza.svg'
 const link = '/mypage/01-nav/icon-link-outline.svg'
 const phone = '/mypage/17-footer/icon-phone-outline.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
 const globe = '/mypage/17-footer/icon-globe-outline.svg'
+const pin = '/mypage/17-footer/icon-pin-outline.svg'
 const instagram = '/mypage/17-footer/fa-instagram-gray.svg'
 const facebook = '/mypage/17-footer/fa-facebook-gray.svg'
 const whatsapp = '/mypage/17-footer/fa-whatsapp-social-gray.svg'
@@ -33,7 +36,7 @@ function LinkRow({ links }) {
   return (
     <div className="mp-m-footer-row">
       {links.map(([href, label]) => (
-        <a key={href} href={href}>{label}</a>
+        <a key={href} href={href} data-label={label}>{label}</a>
       ))}
     </div>
   )
@@ -67,24 +70,29 @@ export default function FooterMobile() {
       <div className="mp-m-footer-section">
         <p className="mp-m-footer-heading">Neza Startup</p>
         <div className="mp-m-footer-info">
-          <p className="mp-m-footer-place">Cuernavaca y CDMX, México</p>
+          <a className="mp-m-footer-line mp-m-footer-place mp-m-footer-map" href={MAPS_URL} target="_blank" rel="noreferrer">
+            <span className="mp-m-footer-icon">
+              <img alt="" src={pin} width="15" height="15" />
+            </span>
+            <span className="mp-ext-label"><span className="mp-ext-text" data-label="Cuernavaca y CDMX, México">Cuernavaca y CDMX, México</span><ExternalArrow /></span>
+          </a>
           <a className="mp-m-footer-line mp-m-footer-phone" href="tel:+527774447232">
             <span className="mp-m-footer-icon">
               <img alt="" src={phone} width="15" height="15" />
             </span>
-            <span>+52 777 444 7232 &#8599;</span>
+            <span className="mp-ext-label"><span className="mp-ext-text" data-label="+52 777 444 7232">+52 777 444 7232</span><ExternalArrow /></span>
           </a>
           <a className="mp-m-footer-line mp-m-footer-mail" href="mailto:contact@nezastartup.com">
             <span className="mp-m-footer-icon">
               <img alt="" src={mail} width="13.125" height="13.125" />
             </span>
-            <span>contact@nezastartup.com &#8599;</span>
+            <span className="mp-ext-label"><span className="mp-ext-text" data-label="contact@nezastartup.com">contact@nezastartup.com</span><ExternalArrow /></span>
           </a>
           <a className="mp-m-footer-line mp-m-footer-web" href="https://www.nezastartup.com" target="_blank" rel="noopener noreferrer">
             <span className="mp-m-footer-icon">
               <img alt="" src={globe} width="15" height="15" />
             </span>
-            <span>nezastartup.com &#8599;</span>
+            <span className="mp-ext-label"><span className="mp-ext-text" data-label="nezastartup.com">nezastartup.com</span><ExternalArrow /></span>
           </a>
         </div>
       </div>

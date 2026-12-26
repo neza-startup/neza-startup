@@ -104,14 +104,14 @@ export default function PreguntasFrecuentes() {
           ¿Tienes otra duda?
         </p>
         <a href="https://wa.me/527774447232" target="_blank" rel="noreferrer" className="bg-[#1faf55] content-stretch flex gap-[10px] items-center px-[24px] py-[15px] relative rounded-[999px] shrink-0" data-node-id="725:306" data-name="Button · Escríbenos por WhatsApp">
+          <p className="[word-break:break-word] font-semibold leading-[1.25] not-italic relative shrink-0 text-[16px] text-white whitespace-nowrap" data-node-id="725:310">
+            Escríbenos por WhatsApp
+          </p>
           <div className="relative shrink-0 size-[20px]" data-node-id="725:307" data-name="Icon · FA whatsapp">
             <div className="absolute h-[18px] left-[2.13px] top-px w-[15.75px]" data-node-id="725:308" data-name="FA · whatsapp">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaWhatsapp} />
             </div>
           </div>
-          <p className="[word-break:break-word] font-semibold leading-[1.25] not-italic relative shrink-0 text-[16px] text-white whitespace-nowrap" data-node-id="725:310">
-            Escríbenos por WhatsApp
-          </p>
         </a>
       </div>
     </div>
