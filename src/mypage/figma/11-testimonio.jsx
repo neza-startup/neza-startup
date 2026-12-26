@@ -71,7 +71,7 @@ export default function TestimoniosElPadrinoRelojero() {
                     |
                   </span>
                   <a href="https://elpadrinorelojero.com" target="_blank" rel="noreferrer" className="[text-underline-position:from-font] decoration-from-font decoration-solid font-medium relative shrink-0 text-[#14110f] underline" data-node-id="891:547">
-                    elpadrinorelojero.com↗
+                    elpadrinorelojero.com&#8599;
                   </a>
                 </span>
               </div>
