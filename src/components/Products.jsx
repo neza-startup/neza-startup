@@ -10,37 +10,37 @@ const Products = () => {
       <div className={styles.productList}>
         <div className={styles.productItem}>
           <h3>{/* —  */}myCover{/*  — */}</h3>
-          <span>“Where Party Starts”</span>
+          <span>"Where Party Starts"</span>
           <p>Easily share, create and save unique and personalized digital tickets</p>
           <a href="#contact"/* "https://mycover.nezastartup.com"  */ /* target="_blank" rel="noopener noreferrer" */>More info{/* Visit myCover */}</a>
         </div>
         <div className={styles.productItem}>
-          <h3>{/* —  */}myLinks{/*  — */}</h3>
-          <span>“All your links in one page”</span>
+          <h3>{/* —  */}myPage{/*  — */}</h3>
+          <span>"All your links in one page"</span>
           <p>Your page with all your links, centralizing your digital presence in one place.</p>
-          <a href="#contact"/* "https://mycustomlinks.nezastartup.com" target="_blank" rel="noopener noreferrer" */>More info{/* Visit myCustomLinks */}</a>
+          <a href="https://mypage.nezastartup.com" target="_blank" rel="noopener noreferrer" >More info{/* Visit myPage */}</a>
         </div>
         <div className={styles.productItem}>
           <h3>{/* —  */}myReviews{/*  — */}</h3>
-          <span>“Desk business banner maps”</span>
+          <span>"Desk business banner maps"</span>
           <p>Create and manage your business banner maps with ease.</p>
           <a href="https://myreviews.nezastartup.com" target="_blank" rel="noopener noreferrer">More info{/* Visit myReviews */}</a>
         </div>
         <div className={styles.productItem}>
           <h3>{/* —  */}mySellos{/*  — */}</h3>
-          <span>“Digital loyalty cards"</span>
+          <span>"Digital loyalty cards"</span>
           <p>Reward your customers and keep your business connected with the community.</p>
           <a href="https://mysellos.nezastartup.com" target="_blank" rel="noopener noreferrer">More info{/* Visit mySellos */}</a>
         </div>
         <div className={styles.productItem}>
           <h3>{/* —  */}DrinkIn{/*  — */}</h3>
-          <span>“Order drinks from your phone”</span>
+          <span>"Order drinks from your phone"</span>
           <p>Order drinks from your phone in a night club, no need to wait for a server.</p>
           <a href="https://drinkin.nezastartup.com" target="_blank" rel="noopener noreferrer">More info{/* Visit DrinkIn */}</a>
         </div>
         {/* <div className={styles.productItem}>
           <h3>myCustomLinks</h3>
-          <span>“Business physical cards”</span>
+          <span>"Business physical cards"</span>
           <p>Create and manage your business physical cards with ease.</p>
           <a href="#contact">More info</a>
         </div> */}
