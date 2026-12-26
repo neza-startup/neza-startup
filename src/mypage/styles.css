@@ -453,6 +453,25 @@ a {
 [data-node-id="891:533"] { position: relative; width: 38px; height: 106px; }
 .mp-quote { display: block; position: absolute; top: 4px; left: 0; width: 29.31px; height: 23px; }
 
+.mp-giro-sitio-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.mp-giro-sitio-sep {
+  color: #a1a1aa;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1em;
+  user-select: none;
+}
+
 .mp-mosaico { position: relative; width: 1440px; height: 922.5px; background: #fff; }
 .mosaico-header { left: 230px; top: 80px; width: 980px; }
 .mosaico-header > * { width: 980px !important; }
@@ -1415,12 +1434,24 @@ a {
   [data-name="Cliente · El Padrino Relojero"] [data-name="Nombre"] { grid-column: 1 / -1; grid-row: 2; }
   [data-name="Nombre"],
   [data-name="Nombre"] p { white-space: normal !important; }
-  [data-name="Nombre"] { width: 100%; overflow: visible; }
+  [data-name="Nombre"] { width: 100%; overflow: visible; container-type: inline-size; }
   [data-name="Giro y sitio"] {
     flex-wrap: wrap;
     gap: 4px 8px;
     width: 100%;
     overflow: visible;
+  }
+  .mp-giro-sitio-link {
+    flex-wrap: nowrap;
+    max-width: 100%;
+  }
+  @container (max-width: 290px) {
+    [data-name="Giro y sitio"] {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+    }
+    .mp-giro-sitio-sep { display: none; }
   }
   [data-name="Comilla y etiqueta"] { overflow: visible; }
   [data-name="Testimonio · El Padrino Relojero (frente)"] {
