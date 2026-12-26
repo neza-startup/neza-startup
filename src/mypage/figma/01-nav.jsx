@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { NAV_LINKS, NAV_MORE_LINKS, NAV_PRIMARY_LINKS } from '../navLinks.js'
+import RightArrow from '../RightArrow.jsx'
 
 const imgFaWhatsapp = '/mypage/01-nav/fa-whatsapp--171d38d5.svg';
 const imgStarNeza = '/mypage/01-nav/icon-star-neza.svg';
@@ -131,7 +132,10 @@ export default function Nav() {
               hidden={!moreOpen}
             >
               {NAV_MORE_LINKS.map(([href, label]) => (
-                <a key={href} href={href} onClick={(event) => goTo(event, href)}>{label}</a>
+                <a key={href} href={href} onClick={(event) => goTo(event, href)}>
+                  <span>{label}</span>
+                  <RightArrow />
+                </a>
               ))}
             </div>
           </div>
@@ -178,7 +182,10 @@ export default function Nav() {
         hidden={!open}
       >
         {NAV_LINKS.map(([href, label]) => (
-          <a key={href} href={href} onClick={(event) => goTo(event, href)}>{label}</a>
+          <a key={href} href={href} onClick={(event) => goTo(event, href)}>
+            <span>{label}</span>
+            <RightArrow />
+          </a>
         ))}
       </div>
     </div>

@@ -1,4 +1,5 @@
 import { NAV_LINKS } from './navLinks.js'
+import { MAPS_URL } from './contact.js'
 import ExternalArrow from './ExternalArrow.jsx'
 
 const star = '/mypage/01-nav/icon-star-neza.svg'
@@ -6,6 +7,7 @@ const link = '/mypage/01-nav/icon-link-outline.svg'
 const phone = '/mypage/17-footer/icon-phone-outline.svg'
 const mail = '/mypage/17-footer/fa-envelope-muted.svg'
 const globe = '/mypage/17-footer/icon-globe-outline.svg'
+const pin = '/mypage/17-footer/icon-pin-outline.svg'
 const instagram = '/mypage/17-footer/fa-instagram-gray.svg'
 const facebook = '/mypage/17-footer/fa-facebook-gray.svg'
 const whatsapp = '/mypage/17-footer/fa-whatsapp-social-gray.svg'
@@ -51,7 +53,12 @@ export default function FooterWide() {
             </div>
             <div className="mp-wide-footer-col">
               <p className="mp-wide-footer-heading">Neza Startup</p>
-              <p className="mp-wide-footer-place">Cuernavaca y CDMX, México</p>
+              <a className="mp-wide-footer-line mp-wide-footer-place mp-wide-footer-map" href={MAPS_URL} target="_blank" rel="noreferrer">
+                <span className="mp-wide-footer-icon">
+                  <img alt="" src={pin} width="15" height="15" />
+                </span>
+                <span className="mp-ext-label">Cuernavaca y CDMX, México<ExternalArrow /></span>
+              </a>
               <a className="mp-wide-footer-line mp-wide-footer-phone" href="tel:+527774447232">
                 <span className="mp-wide-footer-icon">
                   <img alt="" src={phone} width="15" height="15" />

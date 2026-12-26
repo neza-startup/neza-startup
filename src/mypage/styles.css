@@ -138,7 +138,7 @@ a {
     top: calc(100% + 14px);
     right: 0;
     z-index: 50;
-    min-width: 196px;
+    min-width: 220px;
     padding: 8px;
     border: 1px solid #e4e4e7;
     border-radius: 16px;
@@ -153,7 +153,12 @@ a {
     display: none !important;
   }
   .mp-nav-more-menu a {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    box-sizing: border-box;
     padding: 10px 12px;
     border-radius: 10px;
     color: #5e5750;
@@ -480,6 +485,15 @@ a {
   flex: none;
   overflow: visible;
   vertical-align: middle;
+  pointer-events: none;
+}
+
+.mp-right-arrow {
+  display: block;
+  width: 0.85em;
+  height: 0.85em;
+  flex: none;
+  overflow: visible;
   pointer-events: none;
 }
 
@@ -991,6 +1005,12 @@ a.mp-giro-sitio-url {
   .mp-nav-panel.is-open { display: flex; }
   .mp-nav-panel[hidden] { display: none !important; }
   .mp-nav-panel a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
     padding: 12px 14px;
     color: #14110f;
     font-size: 15px;
@@ -2259,6 +2279,7 @@ a.mp-giro-sitio-url {
   .mp-wide-footer-phone img { width: 15px; height: 15px; }
   .mp-wide-footer-mail img { width: 13.125px; height: 13.125px; }
   .mp-wide-footer-web img { width: 15px; height: 15px; }
+  .mp-wide-footer-map img { width: 15px; height: 15px; }
   .mp-wide-footer-social {
     display: flex;
     flex-direction: column;
