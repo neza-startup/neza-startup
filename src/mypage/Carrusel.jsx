@@ -79,9 +79,14 @@ export default function Carrusel() {
             const slot = SLOTS[slotIndex]
             const scale = slot.w / entry.w
             return (
-              <div
+              <button
                 key={entry.id}
+                type="button"
                 className={`carrusel-phone ${offset === 0 ? 'is-active' : ''}`}
+                aria-label={`Ver ejemplo de ${entry.name}`}
+                aria-pressed={offset === 0}
+                data-item={entry.id}
+                onClick={() => setActive(index)}
                 style={{
                   left: slot.left,
                   top: slot.top,
@@ -95,7 +100,7 @@ export default function Carrusel() {
                 }}
               >
                 <entry.Phone />
-              </div>
+              </button>
             )
           })}
           <div className="carrusel-caption" data-name="Caption · negocio activo">

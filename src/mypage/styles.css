@@ -383,7 +383,33 @@ a {
 }
 .carrusel-phone {
   transform-origin: top left;
-  transition: left 400ms ease, top 400ms ease, transform 400ms ease;
+  transition: left 400ms ease, top 400ms ease, transform 400ms ease, filter 180ms ease;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+}
+.carrusel-phone:not(.is-active):hover {
+  filter: drop-shadow(0 12px 22px rgba(17, 17, 17, 0.2));
+}
+.carrusel-phone:focus {
+  outline: none;
+}
+.carrusel-phone:focus-visible {
+  outline: 3px solid #2f6bff;
+  outline-offset: 6px;
+  border-radius: 42px;
+}
+.carrusel-phone.is-active {
+  cursor: default;
+}
+.carrusel-phone > * {
+  pointer-events: none;
 }
 .carrusel-caption {
   position: absolute;
