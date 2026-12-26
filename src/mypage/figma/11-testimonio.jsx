@@ -66,12 +66,14 @@ export default function TestimoniosElPadrinoRelojero() {
                 <p className=" font-normal relative shrink-0 text-[#71717a]" data-node-id="891:545">
                   Relojería · CDMX
                 </p>
-                <p className=" font-normal relative shrink-0 text-[#a1a1aa]" data-node-id="891:546">
-                  ·
-                </p>
-                <a href="https://elpadrinorelojero.com" target="_blank" rel="noreferrer" className="[text-underline-position:from-font] decoration-from-font decoration-solid font-medium relative shrink-0 text-[#14110f] underline" data-node-id="891:547">
-                  elpadrinorelojero.com↗
-                </a>
+                <span className="mp-giro-sitio-link">
+                  <span className="mp-giro-sitio-sep" data-node-id="891:546" aria-hidden="true">
+                    |
+                  </span>
+                  <a href="https://elpadrinorelojero.com" target="_blank" rel="noreferrer" className="[text-underline-position:from-font] decoration-from-font decoration-solid font-medium relative shrink-0 text-[#14110f] underline" data-node-id="891:547">
+                    elpadrinorelojero.com↗
+                  </a>
+                </span>
               </div>
             </div>
             <a href="https://elpadrinorelojero.com" target="_blank" rel="noreferrer" className="bg-white border border-[#e4e4e7] border-solid content-stretch flex gap-[8px] h-[36px] items-center justify-center overflow-clip px-[16px] relative rounded-[999px] shrink-0" data-node-id="894:262" data-name="Botón · Ver página (El Padrino Relojero)">
