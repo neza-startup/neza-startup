@@ -1807,20 +1807,6 @@ a.mp-giro-sitio-url {
     box-sizing: border-box;
     touch-action: pan-y;
   }
-  .mp-m-mod-corner {
-    position: absolute;
-    left: 14px;
-    top: 14px;
-    z-index: 2;
-    width: 22px;
-    height: 22px;
-    -webkit-mask-repeat: no-repeat;
-    mask-repeat: no-repeat;
-    -webkit-mask-position: center;
-    mask-position: center;
-    -webkit-mask-size: contain;
-    mask-size: contain;
-  }
   .mp-m-mod-art {
     transform-origin: center center;
   }
