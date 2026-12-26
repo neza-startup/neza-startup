@@ -27,7 +27,7 @@ export default defineConfig([
     },
   },
   {
-    files: ['api/**/*.js', 'middleware.js', 'vite.config.js', '**/*.test.js'],
+    files: ['vite.config.js'],
     languageOptions: {
       globals: globals.node,
     },
