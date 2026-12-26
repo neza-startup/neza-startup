@@ -144,14 +144,14 @@ export default function FormRapidoSoloCaja() {
           {errors.telefono ? <p className="mp-error" role="alert">{errors.telefono}</p> : null}
         </div>
         <button type="submit" className="bg-[#1faf55] content-stretch flex gap-[10px] h-[56px] items-center justify-center px-[28px] relative rounded-[999px] shrink-0 w-full" data-node-id="882:486" data-name="Button · Quiero mi página">
+          <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[16px] text-white whitespace-nowrap" data-node-id="882:490">
+            Quiero mi página
+          </p>
           <div className="relative shrink-0 size-[20px]" data-node-id="882:487" data-name="Icon · WhatsApp">
             <div className="absolute h-[18px] left-[2.13px] top-px w-[15.75px]" data-node-id="882:488" data-name="FA · whatsapp">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaWhatsapp} />
             </div>
           </div>
-          <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[16px] text-white whitespace-nowrap" data-node-id="882:490">
-            Quiero mi página
-          </p>
         </button>
         <p className="[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#71717a] text-[13px] text-center w-full" data-node-id="882:491">
           Mándanos mensaje por WhatsApp, sin compromiso

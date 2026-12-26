@@ -618,6 +618,13 @@
     line-height: normal;
     white-space: nowrap !important;
   }
+  .mp-m-footer .mp-m-footer-row a:hover,
+  .mp-m-footer .mp-m-footer-row a:focus-visible,
+  .mp-m-footer-line:hover .mp-ext-text,
+  .mp-m-footer-line:focus-visible .mp-ext-text {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
   .mp-m-footer-row a {
     font-size: 13.5px;
     font-weight: 500;

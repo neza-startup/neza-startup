@@ -74,25 +74,25 @@ export default function FooterMobile() {
             <span className="mp-m-footer-icon">
               <img alt="" src={pin} width="15" height="15" />
             </span>
-            <span className="mp-ext-label">Cuernavaca y CDMX, México<ExternalArrow /></span>
+            <span className="mp-ext-label"><span className="mp-ext-text">Cuernavaca y CDMX, México</span><ExternalArrow /></span>
           </a>
           <a className="mp-m-footer-line mp-m-footer-phone" href="tel:+527774447232">
             <span className="mp-m-footer-icon">
               <img alt="" src={phone} width="15" height="15" />
             </span>
-            <span className="mp-ext-label">+52 777 444 7232<ExternalArrow /></span>
+            <span className="mp-ext-label"><span className="mp-ext-text">+52 777 444 7232</span><ExternalArrow /></span>
           </a>
           <a className="mp-m-footer-line mp-m-footer-mail" href="mailto:contact@nezastartup.com">
             <span className="mp-m-footer-icon">
               <img alt="" src={mail} width="13.125" height="13.125" />
             </span>
-            <span className="mp-ext-label">contact@nezastartup.com<ExternalArrow /></span>
+            <span className="mp-ext-label"><span className="mp-ext-text">contact@nezastartup.com</span><ExternalArrow /></span>
           </a>
           <a className="mp-m-footer-line mp-m-footer-web" href="https://www.nezastartup.com" target="_blank" rel="noopener noreferrer">
             <span className="mp-m-footer-icon">
               <img alt="" src={globe} width="15" height="15" />
             </span>
-            <span className="mp-ext-label">nezastartup.com<ExternalArrow /></span>
+            <span className="mp-ext-label"><span className="mp-ext-text">nezastartup.com</span><ExternalArrow /></span>
           </a>
         </div>
       </div>
