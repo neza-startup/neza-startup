@@ -327,6 +327,9 @@ export default function Comparacion() {
           </div>
         </div>
       </div>
+      <p className="[word-break:break-word] font-normal leading-[normal] not-italic relative shrink-0 text-[#9a928a] text-[16px] text-center whitespace-nowrap">
+        Las funciones, módulos e integraciones pueden variar según el plan y las necesidades de tu negocio.
+      </p>
     </div>
   );
 }
