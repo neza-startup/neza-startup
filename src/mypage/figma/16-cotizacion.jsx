@@ -15,14 +15,14 @@ export default function Cotizacion() {
           </p>
           <div className="content-stretch flex gap-[12px] items-start relative shrink-0" data-node-id="738:264" data-name="CTA buttons">
             <a className="bg-white content-stretch cursor-pointer flex gap-[10px] items-center justify-center px-[28px] py-[17px] relative rounded-[999px] shrink-0" href="https://wa.me/527774447232" data-node-id="738:265" target="_blank" rel="noreferrer" data-name="Button · Escribir por WhatsApp">
+              <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#14110f] text-[17px] text-left whitespace-nowrap" data-node-id="738:270">
+                Escríbenos por WhatsApp
+              </p>
               <div className="overflow-clip relative shrink-0 size-[22px]" data-node-id="738:266" data-name="Icon · WhatsApp filled">
                 <div className="absolute h-[25.143px] left-0 top-[-1.57px] w-[22px]" data-node-id="738:267" data-name="FA · whatsapp">
                   <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaWhatsapp} />
                 </div>
               </div>
-              <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[#14110f] text-[17px] text-left whitespace-nowrap" data-node-id="738:270">
-                Escríbenos por WhatsApp
-              </p>
             </a>
             <a href="#ejemplos" className="border-[1.5px] border-solid border-white content-stretch flex gap-[10px] items-center justify-center px-[28px] py-[17px] relative rounded-[999px] shrink-0" data-node-id="738:271" data-name="Button · Ver ejemplos">
               <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[17px] text-white whitespace-nowrap" data-node-id="738:275">

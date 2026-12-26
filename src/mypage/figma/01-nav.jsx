@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { NAV_LINKS, NAV_MORE_LINKS, NAV_PRIMARY_LINKS } from '../navLinks.js'
+import RightArrow from '../RightArrow.jsx'
 
 const imgFaWhatsapp = '/mypage/01-nav/fa-whatsapp--171d38d5.svg';
 const imgStarNeza = '/mypage/01-nav/icon-star-neza.svg';
@@ -10,8 +11,56 @@ const imgWhatsappGreen = '/mypage/01-nav/fa-whatsapp-green.svg';
 export default function Nav() {
   const [open, setOpen] = useState(false)
   const [moreOpen, setMoreOpen] = useState(false)
+  const [morePinned, setMorePinned] = useState(false)
   const rootRef = useRef(null)
   const moreRef = useRef(null)
+  const moreCloseTimer = useRef(null)
+  const morePinnedRef = useRef(false)
+
+  function clearMoreCloseTimer() {
+    if (!moreCloseTimer.current) return
+    window.clearTimeout(moreCloseTimer.current)
+    moreCloseTimer.current = null
+  }
+
+  function setPinned(value) {
+    morePinnedRef.current = value
+    setMorePinned(value)
+  }
+
+  function openMore() {
+    clearMoreCloseTimer()
+    setMoreOpen(true)
+  }
+
+  function closeMore() {
+    clearMoreCloseTimer()
+    setPinned(false)
+    setMoreOpen(false)
+  }
+
+  function scheduleCloseMore() {
+    if (morePinnedRef.current) return
+    clearMoreCloseTimer()
+    moreCloseTimer.current = window.setTimeout(() => {
+      moreCloseTimer.current = null
+      if (!morePinnedRef.current) setMoreOpen(false)
+    }, 160)
+  }
+
+  function toggleMore() {
+    clearMoreCloseTimer()
+    if (!moreOpen) {
+      setPinned(true)
+      setMoreOpen(true)
+      return
+    }
+    if (!morePinned) {
+      setPinned(true)
+      return
+    }
+    closeMore()
+  }
 
   useEffect(() => {
     if (!open) return undefined
@@ -46,6 +95,12 @@ export default function Nav() {
     if (!moreOpen) return undefined
 
     function close() {
+      if (moreCloseTimer.current) {
+        window.clearTimeout(moreCloseTimer.current)
+        moreCloseTimer.current = null
+      }
+      morePinnedRef.current = false
+      setMorePinned(false)
       setMoreOpen(false)
     }
 
@@ -71,10 +126,12 @@ export default function Nav() {
     }
   }, [moreOpen])
 
+  useEffect(() => () => clearMoreCloseTimer(), [])
+
   function goTo(event, href) {
     event.preventDefault()
     setOpen(false)
-    setMoreOpen(false)
+    closeMore()
     const target = document.querySelector(href)
     if (!target) return
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -85,7 +142,7 @@ export default function Nav() {
   function goTop(event) {
     event.preventDefault()
     setOpen(false)
-    setMoreOpen(false)
+    closeMore()
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' })
     history.replaceState(null, '', window.location.pathname + window.location.search)
@@ -111,14 +168,23 @@ export default function Nav() {
               {label}
             </a>
           ))}
-          <div className="mp-nav-more" ref={moreRef}>
+          <div
+            className="mp-nav-more"
+            ref={moreRef}
+            onPointerEnter={(event) => {
+              if (event.pointerType === 'mouse') openMore()
+            }}
+            onPointerLeave={(event) => {
+              if (event.pointerType === 'mouse') scheduleCloseMore()
+            }}
+          >
             <button
               type="button"
               className="mp-nav-more-btn"
               aria-expanded={moreOpen}
               aria-controls="mp-nav-more-menu"
               aria-haspopup="true"
-              onClick={() => setMoreOpen((value) => !value)}
+              onClick={toggleMore}
             >
               Más
               <svg className="mp-nav-more-chevron" width="10" height="6" viewBox="0 0 10 6" aria-hidden="true">
@@ -131,20 +197,23 @@ export default function Nav() {
               hidden={!moreOpen}
             >
               {NAV_MORE_LINKS.map(([href, label]) => (
-                <a key={href} href={href} onClick={(event) => goTo(event, href)}>{label}</a>
+                <a key={href} href={href} onClick={(event) => goTo(event, href)}>
+                  <span>{label}</span>
+                  <RightArrow />
+                </a>
               ))}
             </div>
           </div>
         </div>
         <a href="https://wa.me/527774447232" target="_blank" rel="noreferrer" className="bg-[#111] content-stretch flex gap-[10px] items-center justify-center px-[18px] py-[11px] relative rounded-[999px] shrink-0" data-node-id="651:4403" data-name="Button · Quiero mi página">
+          <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[15px] text-white whitespace-nowrap" data-node-id="651:4407">
+            Quiero mi página
+          </p>
           <div className="overflow-clip relative shrink-0 size-[16px]" data-node-id="651:4404" data-name="Icon · FA whatsapp">
             <div className="absolute h-[14.005px] left-[1.87px] top-px w-[12.255px]" data-node-id="703:283" data-name="FA · whatsapp">
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFaWhatsapp} />
             </div>
           </div>
-          <p className="[word-break:break-word] font-semibold leading-[normal] not-italic relative shrink-0 text-[15px] text-white whitespace-nowrap" data-node-id="651:4407">
-            Quiero mi página
-          </p>
         </a>
         <a
           className="mp-nav-wa"
@@ -178,7 +247,10 @@ export default function Nav() {
         hidden={!open}
       >
         {NAV_LINKS.map(([href, label]) => (
-          <a key={href} href={href} onClick={(event) => goTo(event, href)}>{label}</a>
+          <a key={href} href={href} onClick={(event) => goTo(event, href)}>
+            <span>{label}</span>
+            <RightArrow />
+          </a>
         ))}
       </div>
     </div>
