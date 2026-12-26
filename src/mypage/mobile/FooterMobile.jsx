@@ -72,19 +72,19 @@ export default function FooterMobile() {
             <span className="mp-m-footer-icon">
               <img alt="" src={phone} width="15" height="15" />
             </span>
-            <span>+52 777 444 7232</span>
+            <span>+52 777 444 7232 &#8599;</span>
           </a>
           <a className="mp-m-footer-line mp-m-footer-mail" href="mailto:contact@nezastartup.com">
             <span className="mp-m-footer-icon">
               <img alt="" src={mail} width="13.125" height="13.125" />
             </span>
-            <span>contact@nezastartup.com</span>
+            <span>contact@nezastartup.com &#8599;</span>
           </a>
           <a className="mp-m-footer-line mp-m-footer-web" href="https://www.nezastartup.com" target="_blank" rel="noopener noreferrer">
             <span className="mp-m-footer-icon">
               <img alt="" src={globe} width="15" height="15" />
             </span>
-            <span>nezastartup.com</span>
+            <span>nezastartup.com &#8599;</span>
           </a>
         </div>
       </div>
